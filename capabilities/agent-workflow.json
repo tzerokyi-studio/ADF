@@ -1,0 +1,703 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "agent-workflow",
+  "entries": [
+    {
+      "id": "analyze.mission-path",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Choose a grounded next effect or consequential dependency order.",
+      "entry": {
+        "label": "composition contract",
+        "target": "COMPOSITION.md#analyzemission-path-金"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "advance",
+          "scope": "Choose one prebound unmet effect using actual scoped gate results and trusted host preflight; no automatic classification, dispatch or permission"
+        }
+      ],
+      "domain": "agent-workflow"
+    },
+    {
+      "id": "analyze.premise-review",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Group comparable repeated failures under a declared shared premise.",
+      "entry": {
+        "label": "contract",
+        "target": "tools/analyze/PREMISE_REVIEW.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "cli",
+          "path": "tools/analyze/premise_review.py",
+          "symbol": "main",
+          "argv": [
+            "python3",
+            "tools/analyze/premise_review.py"
+          ]
+        }
+      ],
+      "domain": "agent-workflow"
+    },
+    {
+      "id": "verify.context-coverage",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Calculate judged final-context chunk coverage, per-topic gaps and source mix; no answer grading.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "tools/verify/CONTEXT_COVERAGE.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/verify/context_coverage.py",
+          "symbol": "context_coverage"
+        }
+      ],
+      "domain": "agent-workflow"
+    },
+    {
+      "id": "verify.execution-trace",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Check execution-trace eligibility before grading; not task correctness.",
+      "entry": {
+        "label": "contract",
+        "target": "tools/verify/EXECUTION_TRACE.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "cli",
+          "path": "tools/verify/execution_trace.py",
+          "symbol": "main",
+          "argv": [
+            "python3",
+            "tools/verify/execution_trace.py"
+          ]
+        }
+      ],
+      "domain": "agent-workflow"
+    },
+    {
+      "id": "verify.mission-obligations",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Resolve inherited gate routes and closure from scoped classified facts and evidence; missing applicability blocks closure.",
+      "entry": {
+        "label": "contract data",
+        "target": "tools/verify/inherited_obligations.json"
+      },
+      "implementation": {
+        "label": "stdlib adapter",
+        "target": "tools/verify/mission_gate.py"
+      },
+      "quarks": [
+        "tools/verify/inherited_obligations.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/verify/mission_gate.py",
+          "symbol": "evaluate"
+        },
+        {
+          "language": "python",
+          "mode": "cli",
+          "path": "tools/verify/mission_gate.py",
+          "symbol": "main",
+          "argv": [
+            "python3",
+            "tools/verify/mission_gate.py"
+          ]
+        }
+      ],
+      "domain": "agent-workflow"
+    },
+    {
+      "id": "verify.intake-admission",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Check new absorbed history against canonical owner entries and applicable proof; no semantic grading or source lookup.",
+      "entry": {
+        "label": "contract",
+        "target": "tools/verify/INTAKE_ADMISSION.md"
+      },
+      "quarks": [
+        "experiments/source-intake.json",
+        "capabilities.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "cli",
+          "path": "tools/verify/intake_admission.py",
+          "symbol": "main",
+          "argv": [
+            "python3",
+            "tools/verify/intake_admission.py"
+          ]
+        }
+      ],
+      "domain": "agent-workflow"
+    },
+    {
+      "id": "verify.skill-parity",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Compare supplied paired criterion verdicts; no agent execution or grading.",
+      "entry": {
+        "label": "contract",
+        "target": "tools/verify/SKILL_PARITY.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "cli",
+          "path": "tools/verify/skill_parity.py",
+          "symbol": "main",
+          "argv": [
+            "python3",
+            "tools/verify/skill_parity.py"
+          ]
+        }
+      ],
+      "domain": "agent-workflow"
+    },
+    {
+      "id": "verify.trace-order",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Check labeled phase boundaries with integrated strict trace eligibility (single parse).",
+      "entry": {
+        "label": "Candidate",
+        "target": "tools/verify/TRACE_ORDER.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/verify/trace_order.py",
+          "symbol": "evaluate"
+        }
+      ],
+      "domain": "agent-workflow"
+    },
+    {
+      "id": "preset.agent-cost-burn-audit",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Trace expensive effects, shared-budget races and output reconciliation before bounded repair.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/agent-cost-burn-audit.md"
+      },
+      "route": "presets/agent-cost-burn-audit.json",
+      "quarks": [
+        "presets/agent-cost-burn-audit.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only explicitly classified missing effects; remaining semantic, provider and authorization obligations stay at their owners"
+        }
+      ],
+      "domain": "agent-workflow"
+    },
+    {
+      "id": "preset.context-handoff",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Cacher: preserve relevant checkpoints, reconcile current project/agent state and resume or report remaining work.",
+      "entry": {
+        "label": "Cacher",
+        "target": "presets/context-handoff.md"
+      },
+      "intent": "resume",
+      "quarks": [
+        "presets/context-handoff.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select missing continuity effects"
+        },
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "continuity",
+          "scope": "Compare supplied current and checkpoint observation identities"
+        },
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "local_content_continuity",
+          "scope": "Compare retained checkpoint against actual scoped tracked content using existing Git observer; independent provider state remains unresolved"
+        }
+      ],
+      "route": "presets/context-handoff.json",
+      "domain": "agent-workflow"
+    },
+    {
+      "id": "preset.contract-first-coordination",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Coordinate independent provider/consumer work through a shared authoritative contract before implementation and actual integration proof.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/contract-first-coordination.md"
+      },
+      "route": "presets/contract-first-coordination.json",
+      "quarks": [
+        "presets/contract-first-coordination.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only explicitly classified missing effects; remaining semantic, provider and authorization obligations stay at their owners"
+        }
+      ],
+      "domain": "agent-workflow"
+    },
+    {
+      "id": "preset.cooker",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Compare existing routes and preserve only a distinct useful reusable composition; route residual effects to their owners.",
+      "entry": {
+        "label": "Cooker candidate",
+        "target": "presets/cooker.md"
+      },
+      "intent": "compose-reusable",
+      "quarks": [
+        "presets/cooker.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only applicable existing candidate effects from explicitly classified conditions; no independent execution or admission"
+        }
+      ],
+      "route": "presets/cooker.json",
+      "domain": "agent-workflow"
+    },
+    {
+      "id": "preset.critic",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Challenge the validity of a consequential proposal, design or claim and return evidence-scoped criticism and actionable alternatives without editing.",
+      "entry": {
+        "label": "Critic candidate",
+        "target": "presets/critic.md"
+      },
+      "intent": "critique",
+      "route": "presets/critic.json",
+      "quarks": [
+        "presets/critic.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only explicitly classified missing effects; semantic critique, evidence and authority stay at their owners"
+        }
+      ],
+      "domain": "agent-workflow"
+    },
+    {
+      "id": "preset.disher",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Reconcile proposed retirement of redundant/obsolete capability entries across actual consumers; preserve behavior, history and authority.",
+      "entry": {
+        "label": "Disher candidate",
+        "target": "presets/disher.md"
+      },
+      "intent": "retire",
+      "quarks": [
+        "presets/disher.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only applicable existing candidate effects from explicitly classified conditions; no independent execution or admission"
+        },
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "retirement_check",
+          "scope": "Apply fixed retained-behavior, consumer and history obligations to the existing mission verdict; never grants deletion"
+        },
+        {
+          "language": "python",
+          "mode": "cli",
+          "path": "tools/verify/mission_gate.py",
+          "symbol": "main",
+          "argv": [
+            "python3",
+            "tools/verify/mission_gate.py"
+          ],
+          "scope": "Explicit --retirement-phase before/after consumes existing fixed eligibility conditions; no deletion authority"
+        }
+      ],
+      "route": "presets/disher.json",
+      "domain": "agent-workflow"
+    },
+    {
+      "id": "preset.eureka",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Challenge a naturally encountered consequential improvement signal; no routine scan.",
+      "entry": {
+        "label": "recipe",
+        "target": "presets/eureka.md"
+      },
+      "intent": "explore-improvement",
+      "route": "presets/eureka.json",
+      "quarks": [
+        "presets/eureka.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        }
+      ],
+      "domain": "agent-workflow"
+    },
+    {
+      "id": "preset.intent-clarification",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Resolve consequential owner decisions or an explicit interview; not routine entry.",
+      "entry": {
+        "label": "recipe",
+        "target": "presets/intent-clarification.md"
+      },
+      "domain": "agent-workflow",
+      "quarks": [
+        "presets/intent-clarification.json"
+      ],
+      "route": "presets/intent-clarification.json",
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing interview effects only; no question generation, consent, dispatch or authority"
+        }
+      ]
+    },
+    {
+      "id": "preset.parallel-coverage-proof",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Reconcile independent required verification slices; retain failures and gaps.",
+      "entry": {
+        "label": "recipe",
+        "target": "presets/parallel-coverage-proof.md"
+      },
+      "route": "presets/parallel-coverage-proof.json",
+      "quarks": [
+        "presets/parallel-coverage-proof.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only classified missing registered effects; actual scope, behavior, authority and other owner obligations remain separate"
+        },
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "coverage_mission",
+          "scope": "Reconcile one approved read-only coverage gate against current revision, snapshot and frozen unit contract; retain failed/missing coverage without closing unrelated parent conditions"
+        },
+        {
+          "language": "python",
+          "mode": "cli",
+          "path": "tools/analyze/batch_plan.py",
+          "symbol": "main",
+          "argv": [
+            "python3",
+            "tools/analyze/batch_plan.py"
+          ],
+          "scope": "Explicit --mission, gate, approved contract and current identities reconcile one coverage condition through the existing parent gate; no worker execution"
+        }
+      ],
+      "domain": "agent-workflow"
+    },
+    {
+      "id": "preset.premise-recovery",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Challenge a common premise behind repeated distinct failed fixes.",
+      "entry": {
+        "label": "recipe",
+        "target": "presets/premise-recovery.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/premise_review.py",
+          "symbol": "analyze",
+          "scope": "Classify comparable repeated gate failures; probe selection and repair remain separate"
+        }
+      ],
+      "domain": "agent-workflow"
+    },
+    {
+      "id": "preset.project-entry",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Obtain missing observations/map/path for broad or unfamiliar work, without intake.",
+      "entry": {
+        "label": "recipe",
+        "target": "presets/project-entry.md"
+      },
+      "intent": "discover-structure",
+      "quarks": [
+        "presets/project-entry.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select missing candidate effects from classified conditions"
+        }
+      ],
+      "route": "presets/project-entry.json",
+      "domain": "agent-workflow"
+    },
+    {
+      "id": "preset.retrieval-context-proof",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Trace actual retrieval assembly and verify final context against scoped judgments.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/retrieval-context-proof.md"
+      },
+      "route": "presets/retrieval-context-proof.json",
+      "quarks": [
+        "presets/retrieval-context-proof.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only explicitly classified missing effects; remaining semantic, provider and authorization obligations stay at their owners"
+        }
+      ],
+      "domain": "agent-workflow"
+    },
+    {
+      "id": "preset.return-reconciliation",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Coordinate independent physical disposition, customer payment remediation and vendor recovery; no refund authority.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/return-reconciliation.md"
+      },
+      "route": {
+        "when": "relevant_transit_custody_exception",
+        "select": [
+          "preset.logistics-exception-reconciliation"
+        ]
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        }
+      ],
+      "domain": "agent-workflow"
+    },
+    {
+      "id": "preset.shortcut-debt",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Record or review deliberate bounded implementation shortcuts with upgrade conditions; preserve required obligations.",
+      "entry": {
+        "label": "existing candidate",
+        "target": "presets/shortcut-debt.md"
+      },
+      "route": {
+        "when": "quantitative_claim_needs_proof",
+        "select": [
+          "preset.measured-improvement"
+        ]
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        }
+      ],
+      "domain": "agent-workflow"
+    },
+    {
+      "id": "preset.skill-compliance",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Inspector: compare actual skill activation and mandatory behavior across prompt-pressure variants.",
+      "entry": {
+        "label": "Inspector",
+        "target": "presets/skill-compliance.md"
+      },
+      "intent": "inspect-compliance",
+      "quarks": [
+        "presets/skill-compliance.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only applicable existing candidate effects from explicitly classified conditions; no independent execution or admission"
+        }
+      ],
+      "route": "presets/skill-compliance.json",
+      "domain": "agent-workflow"
+    },
+    {
+      "id": "preset.skill-taster",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Distill source effects into canonical ADF owners with preservation evidence; delegate distinct reusable assembly to Cooker.",
+      "entry": {
+        "label": "Taster",
+        "target": "presets/skill-taster.md"
+      },
+      "intent": "distill",
+      "route": "presets/skill-taster-route.json",
+      "quarks": [
+        "experiments/source-intake.json",
+        "presets/skill-taster.json",
+        "presets/skill-taster-route.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "taster_preflight",
+          "scope": "Guarded source preflight lookup",
+          "effect_id": "preset.skill-taster:source-preflight"
+        },
+        {
+          "language": "python",
+          "mode": "cli",
+          "path": "tools/analyze/source_intake.py",
+          "symbol": "main",
+          "argv": [
+            "python3",
+            "tools/analyze/source_intake.py"
+          ],
+          "scope": "Direct authorized source preflight; explicit --adf-revision binds the existing guarded local Git lookup and scoped mission result"
+        }
+      ],
+      "domain": "agent-workflow"
+    },
+    {
+      "id": "preset.spec-scope",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Map multiple independently verifiable capabilities and direct dependencies before applicable approval.",
+      "entry": {
+        "label": "recipe",
+        "target": "presets/spec-scope.md"
+      },
+      "route": {
+        "when": "declared_unit_order_needs_check",
+        "select": [
+          "analyze.batch-plan"
+        ]
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only explicitly classified missing effects; remaining semantic, provider and authorization obligations stay at their owners"
+        }
+      ],
+      "domain": "agent-workflow"
+    }
+  ]
+}

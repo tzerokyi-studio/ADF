@@ -1,0 +1,42 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.intent-clarification",
+  "rules": [
+    {
+      "when": "decision_dependency_unclear",
+      "select": [
+        "analyze.mission-path"
+      ]
+    },
+    {
+      "when": "local_behavior_fact_missing",
+      "select": [
+        "observe.execution-path"
+      ]
+    },
+    {
+      "when": "external_mechanism_fact_missing",
+      "select": [
+        "preset.discovery-research"
+      ]
+    },
+    {
+      "when": "decision_scope_map_missing",
+      "select": [
+        "preset.project-entry"
+      ]
+    },
+    {
+      "when": "experience_evidence_needed",
+      "select": [
+        "preset.design-alternatives"
+      ]
+    },
+    {
+      "when": "continuity_needed",
+      "select": [
+        "preset.context-handoff"
+      ]
+    }
+  ]
+}

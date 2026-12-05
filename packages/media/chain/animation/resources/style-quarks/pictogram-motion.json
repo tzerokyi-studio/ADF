@@ -1,0 +1,24 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "pictogram-motion",
+  "effect": "Grid-based sign animation",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/pictogram-motion/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Build a repeating geometric module field with discrete rotations; use simple, readable object silhouettes",
+    "Keep near/far limb layers distinguishable and confine environment elements to assigned content region"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "radialCopies"
+    }
+  ],
+  "acceptance": "Check icon recognition at target small scale.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

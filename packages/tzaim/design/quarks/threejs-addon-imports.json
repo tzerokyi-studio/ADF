@@ -1,0 +1,6 @@
+{
+  "source_release": "0.185.1 (pinned source example, not required current version)",
+  "core": "three",
+  "orbit": "three/addons/controls/OrbitControls.js",
+  "gltf": "three/addons/loaders/GLTFLoader.js"
+}

@@ -1,0 +1,11 @@
+# Wall time resolution — scoped analysis candidate
+
+Internal continuation of the existing publication schedule/zone obligation in media-distribution and ECC social-publisher/short-video-distribution review in the intake record, base 46ed198c96ffb01eb2b1e630ae0bb877dd2a9cf0. No fresh upstream review or provider action.
+
+`wall_time.resolve(local, zone)` takes a naive datetime with default fold and an IANA zone available to the host standard-library ZoneInfo provider. Test both fold interpretations by round-tripping through UTC, retaining only distinct valid instants. UNIQUE returns one instant, GAP returns none, AMBIGUOUS returns two ordered choices, UNKNOWN means unsupported input or unavailable timezone data. Never automatically select a fold or move a nonexistent time forward. Caller owns chosen instant, approved timezone-data identity, applicable schedule intent and delivery authority. Only the Python datetime/ZoneInfo two-fold model is claimed. No recurrence solver, timezone database, provider scheduler or new preset.
+
+Comparison: assigning a zone directly can accept a nonexistent wall time or silently choose the first interpretation; offset arithmetic cannot resolve transitions from the wall time alone. Existing media frame clocks address a different input/effect. Use an equivalent native timezone resolver when available.
+
+Actual isolated local execution: Python 3.13.5, host tzdata 2025b, six unittest methods passed: Seoul, New York gap/fold, Lord Howe half-hour fold, Apia skipped day and unsupported inputs. Tested Git blobs b176ef0b612d7c1e66b9b2249a2ea4adce959a93 and dd8fd68158189e82aecb2e5c04bedb996a1bf321 match committed code and tests. Reproduce: `python3 -m unittest discover -s tools/analyze -p test_wall_time.py -v`. Other tzdata releases, real provider, independent agent selection, full repository suite and consumer integration remain unverified. Candidate only; no global registration or core changes.
+
+Integration: preserved from source snapshot. Four exact code/test blobs reconstructed locally and checked with git hash-object; Python 3.13.5, tzdata 2025b, `python3 -m unittest -v` in /tmp/adf-merge-wallzip: 15/15 passed in 0.006s. Candidate only; no full main regression, live scheduling or release consumer evidence.

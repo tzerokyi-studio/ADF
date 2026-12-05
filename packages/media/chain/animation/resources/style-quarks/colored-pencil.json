@@ -1,0 +1,28 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "colored-pencil",
+  "effect": "Tooth-limited directional pencil",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/colored-pencil/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Compose broad local tone, object-aligned hatch, shadow crosshatch and sparse darkest accents",
+    "Use geometric depth/normal boundaries for contours, and draw markings in specimen space"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "toothDeposit"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "brushRibbon"
+    }
+  ],
+  "acceptance": "Verify hatch direction, silhouette and label accuracy.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

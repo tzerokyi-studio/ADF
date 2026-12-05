@@ -1,0 +1,17 @@
+{
+  "tree": {
+    "component": "UTree",
+    "input": "items",
+    "nested": "children"
+  },
+  "chat": {
+    "component": "UChatMessages",
+    "input": "messages"
+  },
+  "segmented_progress": {
+    "component": "UProgressGroup",
+    "input": "items",
+    "total": "max",
+    "display": "status"
+  }
+}

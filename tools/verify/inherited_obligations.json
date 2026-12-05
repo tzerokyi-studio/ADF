@@ -1,0 +1,50 @@
+{
+  "schema": "adf/inherited-obligations@1",
+  "rules": [
+    {
+      "when": "ui_change",
+      "condition": "inherited.ui.design",
+      "owner": "packages/tzaim/design/CONTRACT.md#design-entry-and-obligation-disposition",
+      "effect": "Resolve the applicable product design and admitted component owners (including T09 locale design) before dependent construction; reuse current sufficient evidence."
+    },
+    {
+      "when": "ui_change",
+      "condition": "inherited.ui",
+      "owner": "packages/tzaim/design/CONTRACT.md#enforcement-boundary",
+      "effect": "Applicable portable UI acceptance, including T09/T17 actual affected behavior; design evidence alone is insufficient.",
+      "mutation_requires": [
+        "inherited.ui.design"
+      ]
+    },
+    {
+      "when": "ui_change",
+      "condition": "inherited.ui.fixed-affordance",
+      "owner": "packages/tzaim/README.md#mandatory-portable-fixed-affordance-batch",
+      "effect": "Existing portable T17 fixed-role batch: independently scoped complete role/frame coverage, actual subject/revision-bound observations and required face checks; no framework exception."
+    },
+    {
+      "when": "rust_effect",
+      "condition": "inherited.rust",
+      "owner": "tools/verify/RUST_GATE.md",
+      "effect": "Applicable owner Rust obligations and delivery policy; use observed changes and actual matching tool/CI evidence."
+    },
+    {
+      "when": "capability_change",
+      "condition": "inherited.change-impact",
+      "owner": "atoms/subject-observation.md#analyzechange-impact-金",
+      "effect": "Reconcile affected reusable capability consumers and their obligations."
+    },
+    {
+      "when": "external_impact",
+      "condition": "inherited.blast-radius",
+      "owner": "presets/blast-radius-proof.md",
+      "effect": "Establish actual affected external consumer paths and required preservation."
+    },
+    {
+      "when": "preservation_claim",
+      "condition": "inherited.parity",
+      "owner": "tools/verify/SKILL_PARITY.md",
+      "effect": "Establish preservation against frozen criteria using actual source/candidate evidence and appropriate existing deterministic owner proofs."
+    }
+  ]
+}

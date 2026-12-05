@@ -1,0 +1,25 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "data-physical",
+  "effect": "Physicalized data counts",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/data-physical/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Each instanced piece or partial piece has an explicitly declared data unit",
+    "Separate series using material and silhouette without changing measured stack extent",
+    "Anchor numeric readings and scale to geometry; texture jitter must not change quantity"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "unitPieces"
+    }
+  ],
+  "acceptance": "Compare displayed count/height and readings with accepted values.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

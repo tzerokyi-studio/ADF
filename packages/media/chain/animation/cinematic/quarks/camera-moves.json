@@ -1,0 +1,158 @@
+{
+  "camera_moves": {
+    "static": {
+      "operation": "fixed pose, lens, focus",
+      "use": "performance",
+      "holds": "subject may move",
+      "plate_support": "direct",
+      "source": "skills/shot-director/references/moves.md"
+    },
+    "pan": {
+      "operation": "yaw at fixed position",
+      "use": "reveal",
+      "holds": "start/end targets",
+      "plate_support": "small vx",
+      "source": "skills/shot-director/references/moves.md"
+    },
+    "whip_pan": {
+      "operation": "rapid yaw with blur then settle",
+      "use": "reaction/hidden cut",
+      "holds": "sharp endpoints",
+      "plate_support": "small vx",
+      "source": "skills/shot-director/references/moves.md"
+    },
+    "tilt": {
+      "operation": "pitch at fixed position",
+      "use": "height",
+      "holds": "no translation",
+      "plate_support": "small vy",
+      "source": "skills/shot-director/references/moves.md"
+    },
+    "zoom": {
+      "operation": "focal length only",
+      "use": "detail",
+      "holds": "uniform scale",
+      "plate_support": "lz",
+      "source": "skills/shot-director/references/moves.md"
+    },
+    "rack_focus": {
+      "operation": "shift focal plane",
+      "use": "attention",
+      "holds": "camera fixed",
+      "plate_support": "not implemented",
+      "source": "skills/shot-director/references/moves.md"
+    },
+    "push_in": {
+      "operation": "translate toward subject",
+      "use": "intimacy/tension",
+      "holds": "fixed lens; blocking",
+      "plate_support": "lz+pz",
+      "source": "skills/shot-director/references/moves.md"
+    },
+    "pull_out": {
+      "operation": "translate away",
+      "use": "context/loneliness",
+      "holds": "fixed lens; margin",
+      "plate_support": "decreasing lz,pz",
+      "source": "skills/shot-director/references/moves.md"
+    },
+    "truck": {
+      "operation": "lateral translation",
+      "use": "parallax",
+      "holds": "fixed orientation",
+      "plate_support": "px",
+      "source": "skills/shot-director/references/moves.md"
+    },
+    "pedestal": {
+      "operation": "vertical translation",
+      "use": "clear obstacles",
+      "holds": "level lens",
+      "plate_support": "py",
+      "source": "skills/shot-director/references/moves.md"
+    },
+    "tracking": {
+      "operation": "follow subject path",
+      "use": "journey",
+      "holds": "side, distance, matched pace",
+      "plate_support": "CG for long route",
+      "source": "skills/shot-director/references/moves.md"
+    },
+    "orbit": {
+      "operation": "arc around subject",
+      "use": "shape/pressure",
+      "holds": "radius, arc, target",
+      "plate_support": "small px with opposite vx only",
+      "source": "skills/shot-director/references/moves.md"
+    },
+    "handheld": {
+      "operation": "restrained drift and bob",
+      "use": "presence",
+      "holds": "seeded bounded shake",
+      "plate_support": "approximation",
+      "source": "skills/shot-director/references/moves.md"
+    },
+    "gimbal_follow": {
+      "operation": "smooth stabilized path",
+      "use": "accompaniment",
+      "holds": "natural inertia and distance",
+      "plate_support": "CG for long route",
+      "source": "skills/shot-director/references/moves.md"
+    },
+    "crane": {
+      "operation": "arc changing height/distance/angle",
+      "use": "scale",
+      "holds": "pivot and endpoint",
+      "plate_support": "CG",
+      "source": "skills/shot-director/references/moves.md"
+    },
+    "drone": {
+      "operation": "aerial path",
+      "use": "geography",
+      "holds": "height, aim, speed",
+      "plate_support": "CG",
+      "source": "skills/shot-director/references/moves.md"
+    },
+    "pov": {
+      "operation": "character eye line",
+      "use": "immersion",
+      "holds": "body edges; no own face except reflection",
+      "plate_support": "plate dependent",
+      "source": "skills/shot-director/references/moves.md"
+    },
+    "fpv": {
+      "operation": "banked flight route",
+      "use": "speed",
+      "holds": "waypoints, bank, collisions",
+      "plate_support": "CG",
+      "source": "skills/shot-director/references/moves.md"
+    },
+    "barrel_roll": {
+      "operation": "lens-axis rotation",
+      "use": "disorientation",
+      "holds": "signed angle; Dutch angle holds",
+      "plate_support": "roll+margin",
+      "source": "skills/shot-director/references/moves.md"
+    },
+    "dolly_zoom": {
+      "operation": "opposed dolly and lens zoom",
+      "use": "vertigo",
+      "holds": "constant subject size",
+      "plate_support": "hold lz, vary pz around subject dref",
+      "source": "skills/shot-director/references/moves.md"
+    },
+    "long_take": {
+      "operation": "continuous no-cut staging",
+      "use": "unbroken performance",
+      "holds": "identity, route, light continuity",
+      "plate_support": "bounded",
+      "source": "skills/shot-director/references/moves.md"
+    },
+    "combined_move": {
+      "operation": "primary plus triggered secondary",
+      "use": "choreography",
+      "holds": "trigger and holds; typically two main moves",
+      "plate_support": "component dependent",
+      "source": "skills/shot-director/references/moves.md"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "silkscreen-poster",
+  "effect": "Ink transfer by squeegee",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/silkscreen-poster/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Use independently defined ink shapes with holes; reveal through a traveling print-front mask",
+    "Hinge the mesh frame, maintain its ring shadow and print registration"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "revealAmount"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "hingePoint"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "inkOverprint"
+    }
+  ],
+  "acceptance": "Check print progression and frame/ink contact.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

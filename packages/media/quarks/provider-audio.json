@@ -1,0 +1,44 @@
+{
+  "status": "historical-provider-reference-candidate",
+  "source_revision": "8c85352d5d75d4dcbe58480bd138e37b9742bab1",
+  "source_fact_date": "2026-07-10 snapshot; not current verification",
+  "boundary": "Independent on-demand provider records; no current model/price/availability claim, installation, credential, paid request or provider admission. Common authority, retry and output proof stay with existing ADF owners.",
+  "records": {
+    "nvidia-maxine-audio-effects": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/audio-enhancement/nvidia-maxine-audio-effects/SKILL.md",
+      "boundary": "Combined denoise+dereverb when both problems present, not duplicated chaining; voice-font conversion requires separate approval."
+    },
+    "ace-step": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/music-generation/ace-step/SKILL.md",
+      "boundary": "Local music foundation route, cover/repaint/extract/complete separate model support; async release_task/query_result; preserve license per weights."
+    },
+    "elevenlabs-music": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/music-generation/elevenlabs-music/SKILL.md",
+      "boundary": "Compose vs detailed composition plan, video-to-music and inpainting; edit-locked cue uses explicit sections and measured timing."
+    },
+    "google-lyria": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/music-generation/google-lyria/SKILL.md",
+      "boundary": "Music generation not stem separator/MIDI editor; source distinguishes duration/BPM/intensity controls by model."
+    },
+    "minimax-music": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/music-generation/minimax-music/SKILL.md",
+      "boundary": "Music generation and reference-cover route distinct; region/account model selection and rate limits."
+    },
+    "suno-music": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/music-generation/suno-music/SKILL.md",
+      "boundary": "Manual creation/edit/stems/remaster; documented controls vary, verify official API before suggesting unattended calls."
+    },
+    "elevenlabs-sound-effects": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/sound-generation/elevenlabs-sound-effects/SKILL.md",
+      "boundary": "text, duration, loop and prompt influence; source duration docs conflict; inspect actual onset/tail and seam."
+    },
+    "stable-audio": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/sound-generation/stable-audio/SKILL.md",
+      "boundary": "2/2.5 sync response versus 3 async result; audio-to-audio/inpaint separate constraints; local model license distinct."
+    },
+    "audioshake-stem-separation": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/source-separation/audioshake-stem-separation/SKILL.md",
+      "boundary": "DME dialogue/music/effects target vs multi-voice; selected channel layout and source artifact limits; local Demucs alternative."
+    }
+  }
+}

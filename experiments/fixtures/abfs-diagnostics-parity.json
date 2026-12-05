@@ -1,0 +1,62 @@
+{
+  "schema": "adf/skill-parity@1",
+  "contract": {
+    "source_sha256": "cedb810bf2287d76dbe01630d5df9c3ffacf92164fc86e99816a4e229657f966",
+    "candidate_sha256": "2e82f9039e879470277e4fab44ea0f924eb3e7607c6c0e760719128831be1f6e",
+    "environment_sha256": "d14990bba5b500055affda6f112709439908da626a0f9f0d71d6cc6ebca92357",
+    "grader_sha256": "285364128bb4f2db9dfde0e5e9107c7fdd0550b55b21ece9f32844695e86943e",
+    "required_effects": [
+      "abfs.map-validator-mismatch-count"
+    ],
+    "cases": [
+      {
+        "id": "diagnostics",
+        "task_sha256": "09e3241f2b768ee7cfe2b25321353e5c064ed59e5228b22c03969ffdd2d6d559",
+        "trials": 1,
+        "criteria": [
+          {
+            "id": "known-answer",
+            "effect": "abfs.map-validator-mismatch-count",
+            "requirement": "all frozen finite outputs equal independent known answers"
+          }
+        ]
+      }
+    ]
+  },
+  "observations": [
+    {
+      "case": "diagnostics",
+      "trial": 1,
+      "arm": "source",
+      "contract_sha256": "de655629d4ef2da0d2987c614124d86f4914c54c766e3c239c7097d7cb24e230",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/diagnostics/source",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-diagnostics-source",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION diagnostics source"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "diagnostics",
+      "trial": 1,
+      "arm": "candidate",
+      "contract_sha256": "de655629d4ef2da0d2987c614124d86f4914c54c766e3c239c7097d7cb24e230",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/diagnostics/candidate",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-diagnostics-candidate",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION diagnostics candidate"
+          ]
+        }
+      ]
+    }
+  ]
+}

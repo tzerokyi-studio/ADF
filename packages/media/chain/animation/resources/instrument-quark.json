@@ -1,0 +1,218 @@
+{
+  "schema": "media.sound-recipe.candidate.v1",
+  "status": "UNVERIFIED",
+  "boundary": "Original illustrative synthesis parameters; no authentic instrument identity, source presets, or sound-quality claim. Caller supplies rate, note Hz, sample length and seed.",
+  "recipes": [
+    {
+      "id": "nylon-string",
+      "kind": "string",
+      "parameters": {
+        "damping": 0.38,
+        "pluck_position": 0.3,
+        "decay": 2.8,
+        "body": [
+          [
+            110,
+            0.22,
+            0.2
+          ],
+          [
+            310,
+            0.12,
+            0.12
+          ]
+        ]
+      }
+    },
+    {
+      "id": "steel-string",
+      "kind": "string",
+      "parameters": {
+        "damping": 0.12,
+        "pluck_position": 0.12,
+        "decay": 3.2,
+        "stiffness": 0.12,
+        "body": [
+          [
+            105,
+            0.18,
+            0.2
+          ],
+          [
+            410,
+            0.1,
+            0.15
+          ]
+        ]
+      }
+    },
+    {
+      "id": "zither",
+      "kind": "string",
+      "parameters": {
+        "damping": 0.32,
+        "pluck_position": 0.16,
+        "decay": 4.5,
+        "body": [
+          [
+            180,
+            0.24,
+            0.18
+          ]
+        ],
+        "vibrato_hz": 4,
+        "vibrato_cents": 12,
+        "vibrato_start": 0.25
+      }
+    },
+    {
+      "id": "lute",
+      "kind": "string",
+      "parameters": {
+        "damping": 0.16,
+        "pluck_position": 0.09,
+        "decay": 2.2,
+        "stiffness": 0.15,
+        "tremolo_hz": 10
+      }
+    },
+    {
+      "id": "buzzing-lute",
+      "kind": "string",
+      "parameters": {
+        "damping": 0.15,
+        "pluck_position": 0.1,
+        "decay": 1.2,
+        "buzz": 0.22,
+        "body": [
+          [
+            420,
+            0.15,
+            0.15
+          ]
+        ]
+      }
+    },
+    {
+      "id": "koto-like",
+      "kind": "string",
+      "parameters": {
+        "damping": 0.24,
+        "pluck_position": 0.2,
+        "decay": 3.3,
+        "body": [
+          [
+            230,
+            0.16,
+            0.2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "banjo-like",
+      "kind": "string",
+      "parameters": {
+        "damping": 0.1,
+        "pluck_position": 0.11,
+        "decay": 1.4,
+        "stiffness": 0.2,
+        "body": [
+          [
+            510,
+            0.08,
+            0.24
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bass-pizzicato",
+      "kind": "string",
+      "parameters": {
+        "damping": 0.46,
+        "pluck_position": 0.25,
+        "decay": 1.5,
+        "body": [
+          [
+            75,
+            0.24,
+            0.3
+          ],
+          [
+            155,
+            0.12,
+            0.12
+          ]
+        ]
+      }
+    },
+    {
+      "id": "harp-like",
+      "kind": "string",
+      "parameters": {
+        "damping": 0.3,
+        "pluck_position": 0.42,
+        "decay": 4.8,
+        "body": [
+          [
+            260,
+            0.25,
+            0.18
+          ]
+        ]
+      }
+    },
+    {
+      "id": "steel-tine",
+      "kind": "modal",
+      "parameters": {
+        "modes": [
+          [
+            1,
+            0.8,
+            1.2
+          ],
+          [
+            5.9,
+            0.15,
+            0.12
+          ],
+          [
+            16.6,
+            0.04,
+            0.035
+          ]
+        ]
+      }
+    },
+    {
+      "id": "music-box-like",
+      "kind": "modal",
+      "parameters": {
+        "modes": [
+          [
+            1,
+            0.7,
+            1.1
+          ],
+          [
+            1.004,
+            0.22,
+            0.8
+          ],
+          [
+            6.2,
+            0.13,
+            0.1
+          ],
+          [
+            17.5,
+            0.03,
+            0.04
+          ]
+        ]
+      }
+    }
+  ]
+}

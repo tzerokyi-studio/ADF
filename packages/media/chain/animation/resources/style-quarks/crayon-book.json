@@ -1,0 +1,32 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "crayon-book",
+  "effect": "Pressure and paper-tooth deposition",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/crayon-book/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Map pressure into coverage against a page-anchored grain field; layer wax and transparent wash separately",
+    "Reduce wet pigment deposition where wax already covers the sheet; reveal broad coloring paths in stroke order"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "toothDeposit"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "inkOverprint"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "brushRibbon"
+    }
+  ],
+  "acceptance": "Check pressure response and wax-resist without temporal grain movement.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

@@ -1,0 +1,2418 @@
+{
+  "sources": [
+    {
+      "id": "github.com/addyosmani/agent-skills",
+      "aliases": [
+        "addy",
+        "agent-skills"
+      ],
+      "revision": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+      "state": "CLOSED",
+      "covered": [
+        "skills",
+        "skills/accessibility-engineering",
+        "skills/api-and-interface-design",
+        "skills/browser-testing-with-devtools",
+        "skills/ci-cd-and-automation",
+        "skills/code-review-and-quality",
+        "skills/code-simplification",
+        "skills/constraint-driven-development",
+        "skills/context-engineering",
+        "skills/debugging-and-error-recovery",
+        "skills/deprecation-and-migration",
+        "skills/documentation-and-adrs",
+        "skills/doubt-driven-development",
+        "skills/frontend-ui-engineering",
+        "skills/git-workflow-and-versioning",
+        "skills/idea-refine",
+        "skills/incremental-implementation",
+        "skills/interview-me",
+        "skills/observability-and-instrumentation",
+        "skills/performance-optimization",
+        "skills/planning-and-task-breakdown",
+        "skills/security-and-hardening",
+        "skills/shipping-and-launch",
+        "skills/source-driven-development",
+        "skills/spec-driven-development",
+        "skills/test-driven-development",
+        "skills/using-agent-skills"
+      ],
+      "receipt": "experiments/SOURCE_COVERAGE.md#addy",
+      "distilled": [
+        {
+          "slice": "",
+          "names": [
+            "Addy",
+            "agent-skills",
+            "애디"
+          ],
+          "revision": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+          "scope": "Initial intake of 26/26 skill names; scoped absorption/reuse/disposition, not full-skill parity.",
+          "receipt": "experiments/SOURCE_COVERAGE.md#addy",
+          "recorded_at": "2026-11-27T11:59:25Z",
+          "evidence_revision": "eee1e8caa8fb6f357ac00e3cdca6a51a665c2035"
+        }
+      ]
+    },
+    {
+      "id": "github.com/cursor/plugins/pstack",
+      "aliases": [
+        "pstack"
+      ],
+      "revision": "b7b93c36be9bcc36a74db438e0fd385d660bc559",
+      "state": "CLOSED",
+      "covered": [
+        "skills",
+        "skills/architect",
+        "skills/arena",
+        "skills/automate-me",
+        "skills/benchmark-checklist",
+        "skills/blast-radius",
+        "skills/bro",
+        "skills/correct",
+        "skills/create-formal-verification-skill",
+        "skills/create-verification-skill",
+        "skills/figure-it-out",
+        "skills/how",
+        "skills/in-your-own-words",
+        "skills/interrogate",
+        "skills/ketchup",
+        "skills/ketchup-video",
+        "skills/maintain-formal-verification-skill",
+        "skills/maintain-verification-skill",
+        "skills/make-bot-ui",
+        "skills/no-comments",
+        "skills/poteto-help",
+        "skills/poteto-mode",
+        "skills/principle-attack-the-premise",
+        "skills/principle-boundary-discipline",
+        "skills/principle-build-the-lever",
+        "skills/principle-encode-lessons-in-structure",
+        "skills/principle-exhaust-the-design-space",
+        "skills/principle-experience-first",
+        "skills/principle-explain-the-number",
+        "skills/principle-fix-root-causes",
+        "skills/principle-foundational-thinking",
+        "skills/principle-guard-the-context-window",
+        "skills/principle-laziness-protocol",
+        "skills/principle-make-operations-idempotent",
+        "skills/principle-migrate-callers-then-delete-legacy-apis",
+        "skills/principle-minimize-reader-load",
+        "skills/principle-model-the-domain",
+        "skills/principle-never-block-on-the-human",
+        "skills/principle-outcome-oriented-execution",
+        "skills/principle-prove-it-works",
+        "skills/principle-redesign-from-first-principles",
+        "skills/principle-separate-before-serializing-shared-state",
+        "skills/principle-sequence-verifiable-units",
+        "skills/principle-subtract-before-you-add",
+        "skills/principle-test-behavior-not-implementation",
+        "skills/principle-type-system-discipline",
+        "skills/recall",
+        "skills/reflect",
+        "skills/reframe",
+        "skills/setup-pstack",
+        "skills/sharpen",
+        "skills/show-me-your-work",
+        "skills/statechart",
+        "skills/swarm",
+        "skills/tdd",
+        "skills/teach",
+        "skills/technical-writing",
+        "skills/typescript-best-practices",
+        "skills/unslop",
+        "skills/why"
+      ],
+      "receipt": "experiments/SOURCE_COVERAGE.md#pstack",
+      "distilled": [
+        {
+          "slice": "",
+          "names": [
+            "Pstack",
+            "피스택"
+          ],
+          "revision": "b7b93c36be9bcc36a74db438e0fd385d660bc559",
+          "scope": "Initial intake of 59/59 skill names; scoped absorption/reuse/disposition, not full-skill parity.",
+          "receipt": "experiments/SOURCE_COVERAGE.md#pstack",
+          "recorded_at": "2026-11-27T11:59:25Z",
+          "evidence_revision": "eee1e8caa8fb6f357ac00e3cdca6a51a665c2035"
+        }
+      ]
+    },
+    {
+      "id": "github.com/example-org/ui-kit",
+      "aliases": [
+        "tzaim",
+        "짜임"
+      ],
+      "revision": "4e0b315217bd4e48f20336e0d61ad35ce77e973d",
+      "state": "CLOSED",
+      "covered": [],
+      "receipt": "packages/tzaim/design/INTAKE.md",
+      "distilled": [
+        {
+          "slice": "",
+          "names": [
+            "Tzaim",
+            "짜임"
+          ],
+          "revision": "4e0b315217bd4e48f20336e0d61ad35ce77e973d",
+          "scope": "Native source consolidation and selective distillation; build, branch-variant review and consumer cutover remain.",
+          "receipt": "packages/tzaim/design/INTAKE.md",
+          "recorded_at": "2026-11-27T15:12:24Z",
+          "evidence_revision": "e5ff757d198c3a2db7709b2b47dbb750be915727"
+        }
+      ]
+    },
+    {
+      "id": "github.com/github/spec-kit",
+      "aliases": [
+        "spec kit",
+        "spec-kit",
+        "speckit"
+      ],
+      "revision": "f2010547121b3351e4923fe467205079e4593a32",
+      "state": "PARTIAL",
+      "covered": [
+        "docs/how-to/persisting-specs.md",
+        "docs/how-to/evolving-specs.md",
+        "templates/commands/analyze.md",
+        "templates/commands/checklist.md",
+        "templates/commands/converge.md"
+      ],
+      "receipt": "experiments/spec-kit-selective-distillation.md"
+    },
+    {
+      "id": "github.com/example-org/translator",
+      "aliases": [
+        "rustify",
+        "러스티파이"
+      ],
+      "revision": "019975e3d60c9d5bd7ce4ffb9fbed7bf7456581b",
+      "state": "CLOSED",
+      "covered": [
+        "crates/rustify-oracle/src/lib.rs",
+        "crates/rustify-oracle/src/original_capture.rs",
+        "crates/rustify-oracle/src/numeric.rs",
+        "crates/rustify-oracle/src/numeric_diagnostics.rs",
+        "crates/rustify-oracle/src/semantic.rs",
+        "crates/rustify-oracle/src/sha256.rs",
+        "crates/rustify-gate/src/lib.rs",
+        "tools/q7_static_gate.py",
+        "tools/q7_static_rules.json",
+        "tools/tests/test_q7_static_gate.py",
+        "crates/rustify-core/src/lib.rs",
+        "crates/rustify-core/src/ir/behavior.rs",
+        "crates/rustify-core/src/ir/effect.rs",
+        "crates/rustify-core/src/ir/evidence.rs",
+        "crates/rustify-core/src/ir/mod.rs",
+        "crates/rustify-core/src/ir/project.rs",
+        "crates/rustify-core/src/ir/types.rs",
+        "crates/rustify-core/src/ir/validate.rs",
+        "crates/rustify-engine/src/module_cells.rs",
+        "crates/rustify-engine/src/module_graph.rs",
+        "crates/rustify-engine/src/module_semantics.rs",
+        "crates/rustify-engine/src/native_cells.rs",
+        "crates/rustify-oracle/src/execution.rs",
+        "crates/rustify-oracle/src/native_evidence.rs",
+        "crates/rustify-oracle/src/binary_seal.rs",
+        "crates/rustify-oracle/src/native_run.rs",
+        "crates/rustify-oracle/src/evidence_packet.rs",
+        "crates/rustify-oracle/src/numeric_batch.rs",
+        "crates/rustify-oracle/src/observed_ts.rs",
+        "crates/rustify-analyzer/src/lib.rs",
+        "crates/rustify-engine/src/structured.rs",
+        "crates/rustify-engine/src/js_utf16.rs",
+        "crates/rustify-engine/src/lib.rs"
+      ],
+      "receipt": "experiments/rustify-intake-menu.md#checkpoint-2--selective-closeout-and-integration",
+      "distilled": [
+        {
+          "slice": "",
+          "names": [
+            "Rustify",
+            "러스티파이"
+          ],
+          "revision": "019975e3d60c9d5bd7ce4ffb9fbed7bf7456581b",
+          "scope": "Selective intake closeout: 18 review dispositions; scoped reuse/merge verified, deferred parity and consumer migration remain.",
+          "receipt": "experiments/rustify-intake-menu.md#checkpoint-2--selective-closeout-and-integration",
+          "recorded_at": "2026-11-27T17:58:29Z",
+          "evidence_revision": "64f26e85d2ff77dc4bc7a86d8cefe475d37b13ec"
+        }
+      ]
+    },
+    {
+      "id": "github.com/example-org/skills-pack",
+      "aliases": [
+        "skills"
+      ],
+      "revision": "7ee84ba0b4b7a17f58da986ff9cfd1159660770b",
+      "state": "PARTIAL",
+      "covered": [
+        "skills/anonymity-preflight",
+        "skills/binary-size",
+        "skills/runtime-performance",
+        "skills/rust-cross-platform",
+        "skills/interaction-legibility",
+        "skills/discovery-research"
+      ],
+      "receipt": "experiments/skills-intake.md"
+    },
+    {
+      "id": "github.com/affaan-m/ecc",
+      "aliases": [
+        "ecc"
+      ],
+      "revision": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+      "state": "PARTIAL",
+      "covered": [
+        "skills/codebase-onboarding/SKILL.md",
+        "skills/blueprint/SKILL.md",
+        "agents/code-explorer.md",
+        "commands/update-codemaps.md",
+        "skills/skill-stocktake/SKILL.md",
+        "agents/planner.md",
+        "skills/change-impact/SKILL.md",
+        "skills/agent-architecture-audit/SKILL.md",
+        "skills/plan-orchestrate/SKILL.md",
+        "skills/agentic-os/SKILL.md",
+        "agents/spec-miner.md",
+        "skills/module-regression/SKILL.md",
+        "skills/context-and-decisions/SKILL.md",
+        "skills/context-budget/SKILL.md",
+        "skills/parallel-execution-optimizer/SKILL.md",
+        "skills/dynamic-workflow-mode/SKILL.md",
+        "skills/module-governance/SKILL.md",
+        "skills/recursive-decision-ledger/SKILL.md",
+        "skills/agent-introspection-debugging/SKILL.md",
+        "skills/loop-design-check/SKILL.md",
+        "skills/operator-approval-loop/SKILL.md",
+        "skills/team-agent-orchestration/SKILL.md",
+        "skills/agent-eval/SKILL.md",
+        "skills/verification-loop/SKILL.md",
+        "skills/autonomous-loops/SKILL.md",
+        "skills/continuous-agent-loop/SKILL.md",
+        "skills/agent-harness-construction/SKILL.md",
+        "skills/autonomous-agent-harness/SKILL.md",
+        "skills/eval-harness/SKILL.md",
+        "skills/agent-self-evaluation/SKILL.md",
+        "skills/iterative-retrieval/SKILL.md",
+        "skills/continuous-learning-v2/SKILL.md",
+        "skills/continuous-learning/SKILL.md",
+        "skills/strategic-compact/SKILL.md",
+        "skills/search-first/SKILL.md",
+        "skills/unified-memory/SKILL.md",
+        "skills/skill-scout/SKILL.md",
+        "skills/agent-security-hardening/SKILL.md",
+        "skills/mcp-dependency-review/SKILL.md",
+        "skills/contract-first/SKILL.md",
+        "skills/database-migrations/SKILL.md",
+        "skills/workspace-surface-audit/SKILL.md",
+        "skills/security-review/SKILL.md",
+        "skills/agent-runtime-gateway-smoke-test/SKILL.md",
+        "skills/ai-regression-testing/SKILL.md",
+        "skills/production-audit/SKILL.md",
+        "skills/test-collaboration/SKILL.md",
+        "skills/e2e-testing/SKILL.md",
+        "agents/pr-test-analyzer.md",
+        "skills/tdd-workflow/SKILL.md",
+        "commands/test-coverage.md",
+        "skills/deployment-patterns/SKILL.md",
+        "skills/automation-audit-ops/SKILL.md",
+        "commands/quality-gate.md",
+        "skills/product-capability/SKILL.md",
+        "skills/product-lens/SKILL.md",
+        "skills/intent-driven-development/SKILL.md",
+        "skills/docs-governance/SKILL.md",
+        "skills/living-docs-governance/SKILL.md",
+        "skills/architecture-decision-records/SKILL.md",
+        "skills/story-lifecycle/SKILL.md",
+        "skills/project-flow-ops/SKILL.md",
+        "skills/orch-pipeline/SKILL.md",
+        "skills/delivery-gate/SKILL.md",
+        "skills/brownfield-retrospective/SKILL.md",
+        "skills/rules-distill/SKILL.md",
+        "skills/benchmark/SKILL.md",
+        "skills/benchmark-methodology/SKILL.md",
+        "skills/benchmark-optimization-loop/SKILL.md",
+        "skills/content-hash-cache-pattern/SKILL.md",
+        "skills/cost-aware-llm-pipeline/SKILL.md",
+        "skills/cost-tracking/SKILL.md",
+        "skills/prompt-caching-strategy/SKILL.md",
+        "skills/data-throughput-accelerator/SKILL.md",
+        "skills/latency-critical-systems/SKILL.md",
+        "skills/regex-vs-llm-structured-text/SKILL.md",
+        "skills/token-budget-advisor/SKILL.md",
+        "agents/performance-optimizer.md",
+        "agents/harness-optimizer.md",
+        "agents/architect.md",
+        "agents/code-architect.md",
+        "agents/code-reviewer.md",
+        "agents/code-simplifier.md",
+        "agents/comment-analyzer.md",
+        "agents/commit-reviewer.md",
+        "agents/build-error-resolver.md",
+        "agents/refactor-cleaner.md",
+        "agents/silent-failure-hunter.md",
+        "agents/type-design-analyzer.md",
+        "agents/doc-updater.md",
+        "agents/tdd-guide.md",
+        "commands/build-fix.md",
+        "commands/code-review.md",
+        "commands/refactor-clean.md",
+        "commands/checkpoint.md",
+        "commands/update-docs.md",
+        "skills/skill-host-compat/SKILL.md",
+        "skills/skill-comply/SKILL.md",
+        "commands/skill-host-compat.md",
+        "commands/skill-create.md",
+        "commands/skill-health.md",
+        "skills/config-health/SKILL.md",
+        "skills/config-gc/SKILL.md",
+        "skills/agent-sort/SKILL.md",
+        "commands/harness-audit.md",
+        "agents/agent-evaluator.md",
+        "skills/council/SKILL.md",
+        "skills/council-multi-model/SKILL.md",
+        "skills/gateguard/SKILL.md",
+        "skills/safety-guard/SKILL.md",
+        "skills/hookify-rules/SKILL.md",
+        "commands/hookify.md",
+        "commands/hookify-configure.md",
+        "commands/hookify-help.md",
+        "commands/hookify-list.md",
+        "skills/canary-watch/SKILL.md",
+        "agents/loop-operator.md",
+        "commands/loop-start.md",
+        "commands/loop-status.md",
+        "skills/knowledge-ops/SKILL.md",
+        "skills/research-ops/SKILL.md",
+        "skills/deep-research/SKILL.md",
+        "skills/documentation-lookup/SKILL.md",
+        "agents/docs-lookup.md",
+        "skills/repo-scan/SKILL.md",
+        "skills/code-tour/SKILL.md",
+        "skills/prompt-optimizer/SKILL.md",
+        "skills/rust-patterns/SKILL.md",
+        "skills/rust-testing/SKILL.md",
+        "agents/rust-build-resolver.md",
+        "agents/rust-reviewer.md",
+        "commands/rust-build.md",
+        "commands/rust-review.md",
+        "commands/rust-test.md",
+        "skills/error-handling/SKILL.md",
+        "skills/api-design/SKILL.md",
+        "skills/hexagonal-architecture/SKILL.md",
+        "skills/backend-patterns/SKILL.md",
+        "skills/coding-standards/SKILL.md",
+        "skills/i18n-sync/SKILL.md",
+        "skills/yoruba-localization-testing/SKILL.md",
+        "skills/bengali-nlp/SKILL.md",
+        "agents/bengali-reviewer.md",
+        "skills/accessibility/SKILL.md",
+        "skills/frontend-a11y/SKILL.md",
+        "agents/a11y-architect.md",
+        "skills/design-system/SKILL.md",
+        "skills/frontend-design-direction/SKILL.md",
+        "skills/inherit-legacy-style/SKILL.md",
+        "skills/make-interfaces-feel-better/SKILL.md",
+        "skills/click-path-audit/SKILL.md",
+        "skills/motion-foundations/SKILL.md",
+        "skills/motion-patterns/SKILL.md",
+        "skills/motion-advanced/SKILL.md",
+        "skills/liquid-glass-design/SKILL.md",
+        "skills/browser-qa/SKILL.md",
+        "skills/windows-desktop-e2e/SKILL.md",
+        "skills/ui-demo/SKILL.md",
+        "skills/ui-canvas/SKILL.md",
+        "skills/blender-motion-state-inspection/SKILL.md",
+        "skills/remotion-video-creation/SKILL.md",
+        "commands/ui-canvas.md",
+        "skills/kotlin-coroutines-flows/SKILL.md",
+        "skills/swift-actor-persistence/SKILL.md",
+        "skills/swift-concurrency-6-2/SKILL.md",
+        "skills/git-workflow/SKILL.md",
+        "skills/conventional-commit-review/SKILL.md",
+        "skills/github-ops/SKILL.md",
+        "skills/issue-review/SKILL.md",
+        "commands/pr.md",
+        "commands/review-pr.md",
+        "commands/issue-review.md",
+        "commands/prp-commit.md",
+        "commands/prp-pr.md",
+        "commands/epic-decompose.md",
+        "commands/epic-claim.md",
+        "commands/epic-publish.md",
+        "commands/epic-sync.md",
+        "commands/epic-unblock.md",
+        "commands/epic-validate.md",
+        "commands/epic-review.md",
+        "skills/orch-add-feature/SKILL.md",
+        "skills/orch-change-feature/SKILL.md",
+        "skills/orch-fix-defect/SKILL.md",
+        "skills/orch-refine-code/SKILL.md",
+        "skills/orch-build-mvp/SKILL.md",
+        "commands/orch-add-feature.md",
+        "commands/orch-change-feature.md",
+        "commands/orch-fix-defect.md",
+        "commands/orch-refine-code.md",
+        "commands/orch-build-mvp.md",
+        "commands/orch-review.md",
+        "commands/plan.md",
+        "commands/prp-plan.md",
+        "commands/prp-implement.md",
+        "commands/feature-dev.md",
+        "commands/model-route.md",
+        "commands/multi-backend.md",
+        "commands/multi-frontend.md",
+        "commands/multi-plan.md",
+        "commands/multi-execute.md",
+        "commands/multi-workflow.md",
+        "skills/team-builder/SKILL.md",
+        "skills/dev-team/SKILL.md",
+        "skills/devfleet/SKILL.md",
+        "agents/gan-planner.md",
+        "agents/gan-generator.md",
+        "agents/gan-evaluator.md",
+        "commands/gan-build.md",
+        "commands/gan-design.md",
+        "skills/gan-style-harness/SKILL.md",
+        "skills/terminal-ops/SKILL.md",
+        "skills/terminal-opener/SKILL.md",
+        "skills/dmux-workflows/SKILL.md",
+        "skills/flox-environments/SKILL.md",
+        "commands/setup-pm.md",
+        "commands/pm2.md",
+        "skills/docker-patterns/SKILL.md",
+        "skills/kubernetes-patterns/SKILL.md",
+        "skills/terraform-patterns/SKILL.md",
+        "skills/uncloud/SKILL.md",
+        "skills/platform-factory/SKILL.md",
+        "skills/enterprise-agent-ops/SKILL.md",
+        "commands/aside.md",
+        "commands/resume-session.md",
+        "commands/save-session.md",
+        "commands/sessions.md",
+        "commands/projects.md",
+        "commands/project-init.md",
+        "agents/conversation-analyzer.md",
+        "agents/chief-of-staff.md",
+        "commands/learn.md",
+        "commands/learn-eval.md",
+        "commands/evolve.md",
+        "commands/promote.md",
+        "commands/prune.md",
+        "commands/instinct-import.md",
+        "commands/instinct-export.md",
+        "commands/instinct-status.md",
+        "skills/agentic-engineering/SKILL.md",
+        "skills/ai-first-engineering/SKILL.md",
+        "skills/santa-method/SKILL.md",
+        "commands/santa-loop.md",
+        "agents/database-reviewer.md",
+        "skills/clickhouse-io/SKILL.md",
+        "skills/mysql-patterns/SKILL.md",
+        "skills/postgres-patterns/SKILL.md",
+        "skills/redis-patterns/SKILL.md",
+        "skills/jpa-patterns/SKILL.md",
+        "skills/kotlin-exposed-patterns/SKILL.md",
+        "skills/mybatis-patterns/SKILL.md",
+        "skills/prisma-patterns/SKILL.md",
+        "skills/django-celery/SKILL.md",
+        "skills/django-patterns/SKILL.md",
+        "skills/fastapi-patterns/SKILL.md",
+        "skills/springboot-patterns/SKILL.md",
+        "skills/laravel-patterns/SKILL.md",
+        "skills/rails-patterns/SKILL.md",
+        "skills/quarkus-patterns/SKILL.md",
+        "skills/nestjs-patterns/SKILL.md",
+        "skills/python-testing/SKILL.md",
+        "skills/cpp-testing/SKILL.md",
+        "skills/csharp-testing/SKILL.md",
+        "skills/fsharp-testing/SKILL.md",
+        "skills/golang-testing/SKILL.md",
+        "skills/kotlin-testing/SKILL.md",
+        "skills/react-testing/SKILL.md",
+        "skills/swift-protocol-di-testing/SKILL.md",
+        "agents/security-reviewer.md",
+        "commands/security-scan.md",
+        "skills/security-scan/SKILL.md",
+        "skills/django-security/SKILL.md",
+        "skills/springboot-security/SKILL.md",
+        "skills/laravel-security/SKILL.md",
+        "skills/rails-security/SKILL.md",
+        "skills/quarkus-security/SKILL.md",
+        "agents/cpp-reviewer.md",
+        "agents/csharp-reviewer.md",
+        "agents/fsharp-reviewer.md",
+        "agents/go-reviewer.md",
+        "agents/java-reviewer.md",
+        "agents/kotlin-reviewer.md",
+        "agents/php-reviewer.md",
+        "agents/python-reviewer.md",
+        "agents/ruby-reviewer.md",
+        "agents/swift-reviewer.md",
+        "agents/typescript-reviewer.md",
+        "commands/cpp-review.md",
+        "commands/cpp-test.md",
+        "commands/go-review.md",
+        "commands/go-test.md",
+        "commands/kotlin-review.md",
+        "commands/kotlin-test.md",
+        "commands/python-review.md",
+        "agents/homelab-architect.md",
+        "skills/homelab-network-readiness/SKILL.md",
+        "skills/homelab-network-setup/SKILL.md",
+        "skills/homelab-pihole-dns/SKILL.md",
+        "skills/homelab-vlan-segmentation/SKILL.md",
+        "skills/homelab-wireguard-vpn/SKILL.md",
+        "agents/network-architect.md",
+        "agents/network-config-reviewer.md",
+        "agents/network-troubleshooter.md",
+        "skills/cisco-ios-patterns/SKILL.md",
+        "skills/netmiko-ssh-automation/SKILL.md",
+        "skills/network-bgp-diagnostics/SKILL.md",
+        "skills/network-config-validation/SKILL.md",
+        "skills/network-interface-health/SKILL.md",
+        "agents/cpp-build-resolver.md",
+        "agents/dart-build-resolver.md",
+        "agents/django-build-resolver.md",
+        "agents/go-build-resolver.md",
+        "agents/java-build-resolver.md",
+        "agents/kotlin-build-resolver.md",
+        "agents/pytorch-build-resolver.md",
+        "agents/react-build-resolver.md",
+        "agents/swift-build-resolver.md",
+        "agents/harmonyos-app-resolver.md",
+        "commands/cpp-build.md",
+        "commands/flutter-build.md",
+        "commands/go-build.md",
+        "commands/gradle-build.md",
+        "commands/kotlin-build.md",
+        "commands/react-build.md",
+        "skills/frontend-patterns/SKILL.md",
+        "skills/react-patterns/SKILL.md",
+        "skills/react-performance/SKILL.md",
+        "skills/react-native-patterns/SKILL.md",
+        "skills/vue-patterns/SKILL.md",
+        "skills/nuxt4-patterns/SKILL.md",
+        "skills/angular-developer/SKILL.md",
+        "skills/vite-patterns/SKILL.md",
+        "skills/nextjs-turbopack/SKILL.md",
+        "skills/android-clean-architecture/SKILL.md",
+        "skills/compose-multiplatform-patterns/SKILL.md",
+        "skills/dart-flutter-patterns/SKILL.md",
+        "skills/swiftui-patterns/SKILL.md",
+        "skills/ui-to-vue/SKILL.md",
+        "agents/e2e-runner.md",
+        "agents/flutter-reviewer.md",
+        "agents/react-reviewer.md",
+        "agents/vue-reviewer.md",
+        "agents/gdscript-reviewer.md",
+        "commands/flutter-review.md",
+        "commands/flutter-test.md",
+        "commands/react-review.md",
+        "commands/react-test.md",
+        "commands/vue-review.md",
+        "skills/flutter-dart-code-review/SKILL.md",
+        "skills/godot-patterns/SKILL.md",
+        "skills/godot-testing/SKILL.md",
+        "agents/django-reviewer.md",
+        "agents/fastapi-reviewer.md",
+        "commands/fastapi-review.md",
+        "skills/django-tdd/SKILL.md",
+        "skills/django-verification/SKILL.md",
+        "skills/laravel-tdd/SKILL.md",
+        "skills/laravel-verification/SKILL.md",
+        "skills/quarkus-tdd/SKILL.md",
+        "skills/quarkus-verification/SKILL.md",
+        "skills/springboot-tdd/SKILL.md",
+        "skills/springboot-verification/SKILL.md",
+        "skills/api-connector-builder/SKILL.md",
+        "skills/mcp-server-patterns/SKILL.md",
+        "skills/codehealth-mcp/SKILL.md",
+        "skills/email-ops/SKILL.md",
+        "skills/google-workspace-ops/SKILL.md",
+        "skills/messages-ops/SKILL.md",
+        "skills/unified-notifications-ops/SKILL.md",
+        "skills/counterparty-channel-discipline/SKILL.md",
+        "skills/jira-integration/SKILL.md",
+        "commands/jira.md",
+        "skills/mailtrap-email-integration/SKILL.md",
+        "skills/connections-optimizer/SKILL.md",
+        "commands/auto-update.md",
+        "commands/cost-report.md",
+        "commands/ecc-guide.md",
+        "commands/token-card.md",
+        "skills/configure-ecc/SKILL.md",
+        "skills/ecc-contribution-review/SKILL.md",
+        "skills/ecc-guide/SKILL.md",
+        "skills/ecc-recipes/SKILL.md",
+        "skills/ecc-tools-cost-audit/SKILL.md",
+        "skills/token-card/SKILL.md",
+        "skills/deepseek-harness-setup/SKILL.md",
+        "skills/hermes-imports/SKILL.md",
+        "agents/opensource-forker.md",
+        "agents/opensource-packager.md",
+        "agents/opensource-sanitizer.md",
+        "skills/opensource-pipeline/SKILL.md",
+        "skills/generating-python-installer/SKILL.md",
+        "skills/laravel-plugin-discovery/SKILL.md",
+        "skills/plankton-code-quality/SKILL.md",
+        "skills/ck/SKILL.md",
+        "commands/astra-review.md",
+        "commands/plan-canvas.md",
+        "commands/plan-prd.md",
+        "commands/prp-prd.md",
+        "skills/plan-canvas/SKILL.md",
+        "skills/ralphinho-rfc-pipeline/SKILL.md",
+        "skills/nasiko-control-plane/SKILL.md",
+        "skills/nanoclaw-repl/SKILL.md",
+        "skills/openclaw-persona-forge/SKILL.md",
+        "skills/leanrea/SKILL.md",
+        "skills/bun-runtime/SKILL.md",
+        "skills/cpp-coding-standards/SKILL.md",
+        "skills/dotnet-patterns/SKILL.md",
+        "skills/golang-patterns/SKILL.md",
+        "skills/java-coding-standards/SKILL.md",
+        "skills/kotlin-ktor-patterns/SKILL.md",
+        "skills/kotlin-patterns/SKILL.md",
+        "skills/perl-patterns/SKILL.md",
+        "skills/perl-security/SKILL.md",
+        "skills/perl-testing/SKILL.md",
+        "skills/python-patterns/SKILL.md",
+        "skills/typescript-patterns/SKILL.md",
+        "skills/tinystruct-patterns/SKILL.md",
+        "agents/mle-reviewer.md",
+        "agents/rag-pipeline-reviewer.md",
+        "skills/ml-adoption-playbook/SKILL.md",
+        "skills/mle-workflow/SKILL.md",
+        "skills/pytorch-patterns/SKILL.md",
+        "skills/recsys-pipeline-architect/SKILL.md",
+        "skills/foundation-models-on-device/SKILL.md",
+        "skills/exa-search/SKILL.md",
+        "skills/data-scraper-agent/SKILL.md",
+        "skills/ito-baskets/SKILL.md",
+        "skills/ito-compute/SKILL.md",
+        "skills/ito-inference/SKILL.md",
+        "skills/ito-training/SKILL.md",
+        "skills/competitive-platform-analysis/SKILL.md",
+        "skills/competitive-report-structure/SKILL.md",
+        "skills/market-research/SKILL.md",
+        "skills/scientific-db-openalex-database/SKILL.md",
+        "skills/scientific-db-pubmed-database/SKILL.md",
+        "skills/scientific-db-uspto-database/SKILL.md",
+        "skills/scientific-pkg-gget/SKILL.md",
+        "skills/scientific-thinking-literature-review/SKILL.md",
+        "skills/scientific-thinking-scholar-evaluation/SKILL.md",
+        "skills/taste/SKILL.md",
+        "skills/taste-distillation/SKILL.md",
+        "skills/taste-application/SKILL.md",
+        "skills/dashboard-builder/SKILL.md",
+        "skills/frontend-slides/SKILL.md",
+        "skills/ios-icon-gen/SKILL.md",
+        "skills/fal-ai-media/SKILL.md",
+        "skills/manim-video/SKILL.md",
+        "skills/short-video-distribution/SKILL.md",
+        "skills/tasteforge-video/SKILL.md",
+        "skills/video-editing/SKILL.md",
+        "skills/videodb/SKILL.md",
+        "skills/inventory-demand-planning/SKILL.md",
+        "skills/production-scheduling/SKILL.md",
+        "skills/quality-nonconformance/SKILL.md",
+        "skills/logistics-exception-management/SKILL.md",
+        "skills/returns-reverse-logistics/SKILL.md",
+        "skills/carrier-relationship-management/SKILL.md",
+        "skills/evm-token-decimals/SKILL.md",
+        "skills/nodejs-keccak256/SKILL.md",
+        "skills/healthcare-eval-harness/SKILL.md",
+        "skills/healthcare-phi-compliance/SKILL.md",
+        "skills/hipaa-compliance/SKILL.md",
+        "agents/healthcare-reviewer.md",
+        "skills/healthcare-emr-patterns/SKILL.md",
+        "skills/healthcare-cdss-patterns/SKILL.md",
+        "skills/esign-field-placement/SKILL.md",
+        "skills/nutrient-document-processing/SKILL.md",
+        "skills/master-agreement-generator/SKILL.md",
+        "skills/visa-doc-translate/SKILL.md",
+        "agents/marketing-agent.md",
+        "commands/marketing-campaign.md",
+        "skills/marketing-campaign/SKILL.md",
+        "skills/brand-discovery/SKILL.md",
+        "skills/brand-voice/SKILL.md",
+        "skills/article-writing/SKILL.md",
+        "agents/seo-specialist.md",
+        "skills/seo/SKILL.md",
+        "skills/content-engine/SKILL.md",
+        "skills/crosspost/SKILL.md",
+        "skills/social-publisher/SKILL.md",
+        "skills/x-api/SKILL.md",
+        "skills/agent-payment-x402/SKILL.md",
+        "skills/roundhouse-x402/SKILL.md",
+        "skills/customer-billing-ops/SKILL.md",
+        "skills/finance-billing-ops/SKILL.md",
+        "skills/customs-trade-compliance/SKILL.md",
+        "skills/energy-procurement/SKILL.md",
+        "skills/defi-amm-security/SKILL.md",
+        "skills/llm-trading-agent-security/SKILL.md",
+        "skills/osint-investigation/SKILL.md",
+        "skills/prediction-market-oracle-research/SKILL.md",
+        "skills/prediction-market-risk-review/SKILL.md",
+        "skills/security-bounty-hunter/SKILL.md",
+        "skills/web-perimeter-owasp-2025-audit/SKILL.md",
+        "skills/growth-log/SKILL.md",
+        "skills/investor-materials/SKILL.md",
+        "skills/investor-outreach/SKILL.md",
+        "skills/lead-intelligence/SKILL.md",
+        "skills/social-graph-ranker/SKILL.md",
+        "skills/remotion-video-creation/rules/animations.md",
+        "skills/remotion-video-creation/rules/sequencing.md",
+        "skills/remotion-video-creation/rules/timing.md",
+        "skills/remotion-video-creation/rules/transitions.md",
+        "skills/remotion-video-creation/rules/trimming.md",
+        "skills/remotion-video-creation/rules/audio.md",
+        "skills/remotion-video-creation/rules/can-decode.md",
+        "skills/remotion-video-creation/rules/get-video-duration.md",
+        "skills/remotion-video-creation/rules/get-video-dimensions.md",
+        "skills/remotion-video-creation/rules/get-audio-duration.md",
+        "skills/remotion-video-creation/rules/import-srt-captions.md",
+        "skills/remotion-video-creation/rules/display-captions.md",
+        "skills/remotion-video-creation/rules/assets.md",
+        "skills/remotion-video-creation/rules/calculate-metadata.md",
+        "skills/remotion-video-creation/rules/compositions.md",
+        "skills/remotion-video-creation/rules/extract-frames.md",
+        "skills/remotion-video-creation/rules/gifs.md",
+        "skills/remotion-video-creation/rules/images.md",
+        "skills/remotion-video-creation/rules/videos.md",
+        "skills/remotion-video-creation/rules/transcribe-captions.md",
+        "skills/remotion-video-creation/rules/3d.md",
+        "skills/remotion-video-creation/rules/charts.md",
+        "skills/remotion-video-creation/rules/fonts.md",
+        "skills/remotion-video-creation/rules/lottie.md",
+        "skills/remotion-video-creation/rules/measuring-dom-nodes.md",
+        "skills/remotion-video-creation/rules/measuring-text.md",
+        "skills/remotion-video-creation/rules/tailwind.md",
+        "skills/remotion-video-creation/rules/text-animations.md",
+        "skills/remotion-video-creation/rules/assets/charts-bar-chart.tsx",
+        "skills/remotion-video-creation/rules/assets/text-animations-typewriter.tsx",
+        "skills/remotion-video-creation/rules/assets/text-animations-word-highlight.tsx",
+        "skills/manim-video/assets/network_graph_scene.py",
+        "skills/videodb/reference/search.md",
+        "skills/frontend-slides/STYLE_PRESETS.md",
+        "skills/frontend-slides/animation-patterns.md",
+        "skills/frontend-slides/html-template.md",
+        "skills/frontend-slides/viewport-base.css",
+        "skills/frontend-slides/scripts/extract-pptx.py",
+        "skills/frontend-slides/scripts/export-pdf.sh",
+        "skills/docs-governance/references/artifact-role-contract.md",
+        "skills/docs-governance/scripts/audit-docs.py",
+        "skills/docs-governance/scripts/markdown_links.py",
+        "skills/docs-governance/scripts/module_audit.py",
+        "skills/skill-comply/scripts/parser.py",
+        "skills/skill-comply/scripts/classifier.py",
+        "skills/skill-comply/scripts/grader.py",
+        "skills/skill-comply/scripts/run.py",
+        "skills/skill-comply/scripts/spec_generator.py",
+        "skills/skill-comply/scripts/scenario_generator.py",
+        "skills/skill-comply/scripts/report.py",
+        "skills/skill-comply/fixtures/tdd_spec.yaml",
+        "skills/skill-comply/fixtures/compliant_trace.jsonl",
+        "skills/skill-comply/fixtures/noncompliant_trace.jsonl",
+        "skills/skill-comply/prompts/classifier.md",
+        "skills/skill-comply/prompts/scenario_generator.md"
+      ],
+      "receipt": "experiments/061-ecc-macro-entry-distillation.md",
+      "distilled": [
+        {
+          "slice": "",
+          "names": [
+            "ECC"
+          ],
+          "revision": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+          "scope": "499 direct-entry review/disposition wave completed; scoped reuse/merge only. Supporting dependencies and effect-level preservation remain partial.",
+          "receipt": "experiments/061-ecc-macro-entry-distillation.md",
+          "recorded_at": "2026-11-28T08:50:47Z",
+          "evidence_revision": "1a1549cfd6f0b89bd83476a94d24dc32e2a98d53"
+        },
+        {
+          "slice": "skills/remotion-video-creation/SKILL.md",
+          "names": [
+            "Remotion",
+            "리모션",
+            "remotion-video-creation"
+          ],
+          "revision": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+          "scope": "Representative skill effects and provider composition (32 source paths, 42 scoped checks); live cloud ASR, Studio stale metadata cancellation, general engine parity and admission open.",
+          "receipt": "experiments/061-ecc-macro-entry-distillation.md#second-pass--09-named-source-rule-final-regression",
+          "recorded_at": "2026-11-28T10:45:10Z",
+          "evidence_revision": "93053554fc7d9eab0ddbd58505ed1c2d03fd7b77"
+        },
+        {
+          "slice": "skills/motion-foundations/SKILL.md",
+          "names": [
+            "motion-foundations"
+          ],
+          "revision": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+          "scope": "Scoped tokens, SSR/reduced-motion and feedback route; representative actual provider proof, residuals in receipt.",
+          "receipt": "experiments/061-ecc-macro-entry-distillation.md#second-pass--10-motion-interaction-and-media-handoff",
+          "recorded_at": "2026-11-28T11:12:11Z",
+          "evidence_revision": "9e32ce5be92aee71bba16e59ab30ec18ae639987"
+        },
+        {
+          "slice": "skills/motion-patterns/SKILL.md",
+          "names": [
+            "motion-patterns"
+          ],
+          "revision": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+          "scope": "Scoped presence, focus, scroll/layout and component interaction route; representative actual provider proof, residuals in receipt.",
+          "receipt": "experiments/061-ecc-macro-entry-distillation.md#second-pass--10-motion-interaction-and-media-handoff",
+          "recorded_at": "2026-11-28T11:12:11Z",
+          "evidence_revision": "9e32ce5be92aee71bba16e59ab30ec18ae639987"
+        },
+        {
+          "slice": "skills/motion-advanced/SKILL.md",
+          "names": [
+            "motion-advanced"
+          ],
+          "revision": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+          "scope": "Scoped drag/reorder, derived values, interrupt, loader, SVG and exact-time export route; representative actual provider proof, residuals in receipt.",
+          "receipt": "experiments/061-ecc-macro-entry-distillation.md#second-pass--10-motion-interaction-and-media-handoff",
+          "recorded_at": "2026-11-28T11:12:11Z",
+          "evidence_revision": "9e32ce5be92aee71bba16e59ab30ec18ae639987"
+        },
+        {
+          "slice": "skills/blender-motion-state-inspection/SKILL.md",
+          "names": [
+            "blender-motion-state-inspection"
+          ],
+          "revision": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+          "scope": "Blender rig/mesh evaluated state, contact/orientation/scale diagnosis and actual CPU render; representative synthetic rig, not general retarget solver.",
+          "receipt": "experiments/061-ecc-macro-entry-distillation.md#second-pass--11-blender-manim-and-shared-media-chain",
+          "recorded_at": "2026-11-28T11:21:31Z",
+          "evidence_revision": "e01027d7c48877427c3cc3ae672986effb98c925"
+        },
+        {
+          "slice": "skills/manim-video/SKILL.md",
+          "names": [
+            "manim-video"
+          ],
+          "revision": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+          "scope": "Manim graph explainer, storyboard/state progression, 25-frame render, decoded poster and shared media composition; representative scope.",
+          "receipt": "experiments/061-ecc-macro-entry-distillation.md#second-pass--11-blender-manim-and-shared-media-chain",
+          "recorded_at": "2026-11-28T11:21:31Z",
+          "evidence_revision": "e01027d7c48877427c3cc3ae672986effb98c925"
+        },
+        {
+          "slice": "skills/videodb/SKILL.md",
+          "names": [
+            "VideoDB",
+            "비디오DB"
+          ],
+          "revision": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+          "scope": "Bounded local-provider literal-phrase indexed moment to verified clip; existing bounded media regression step passed on self-hosted runner (46140183375), source lookup workflow passed. Semantic/ASR/live/cloud and full runtime CI unresolved.",
+          "receipt": "experiments/061-ecc-macro-entry-distillation.md#second-pass--12-videodb-indexed-moment-to-clip",
+          "recorded_at": "2026-11-28T11:30:14Z",
+          "evidence_revision": "20b8aa8f6ef851736f74959c5a2fdea6affa6ac6"
+        },
+        {
+          "slice": "skills/tasteforge-video/SKILL.md",
+          "names": [
+            "TasteForge",
+            "테이스트포지"
+          ],
+          "revision": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+          "scope": "Synthetic hard-cut reference cadence and relative RGB transfer to two local takes; existing FFmpeg actual decoded output, scoped composition candidate. General scene/Lab/pack/native editor effects unresolved.",
+          "receipt": "experiments/061-ecc-macro-entry-distillation.md#13-continuation--bounded-actual-reference-application-and-offline-take-grouping",
+          "recorded_at": "2026-11-28T11:53:13Z",
+          "evidence_revision": "f2e2720c6d66b4bf47195f8e89199cd1d4dc2c05"
+        },
+        {
+          "slice": "skills/taste-distillation/SKILL.md",
+          "names": [
+            "taste-distillation"
+          ],
+          "revision": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+          "scope": "Scoped static-color hard-cut measurement and relative RGB offsets; not general cadence/grade/plates.",
+          "receipt": "experiments/061-ecc-macro-entry-distillation.md#13-continuation--bounded-actual-reference-application-and-offline-take-grouping",
+          "recorded_at": "2026-11-28T11:53:13Z",
+          "evidence_revision": "f2e2720c6d66b4bf47195f8e89199cd1d4dc2c05"
+        },
+        {
+          "slice": "skills/taste-application/SKILL.md",
+          "names": [
+            "taste-application"
+          ],
+          "revision": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+          "scope": "Two local fixture applications and hypothetical ordered take grouping, exact decoded raster and clock; no native editor, general LUT or live generation.",
+          "receipt": "experiments/061-ecc-macro-entry-distillation.md#13-continuation--bounded-actual-reference-application-and-offline-take-grouping",
+          "recorded_at": "2026-11-28T11:53:13Z",
+          "evidence_revision": "f2e2720c6d66b4bf47195f8e89199cd1d4dc2c05"
+        },
+        {
+          "slice": "skills/fal-ai-media/SKILL.md",
+          "names": [
+            "fal-ai-media",
+            "Fal"
+          ],
+          "revision": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+          "scope": "Offline hypothetical take-size feasibility and request/duration-unit comparison only; no live Fal endpoint, costs, upload, model output or async behavior.",
+          "receipt": "experiments/061-ecc-macro-entry-distillation.md#13-continuation--bounded-actual-reference-application-and-offline-take-grouping",
+          "recorded_at": "2026-11-28T11:53:13Z",
+          "evidence_revision": "f2e2720c6d66b4bf47195f8e89199cd1d4dc2c05"
+        },
+        {
+          "slice": "skills/short-video-distribution/SKILL.md",
+          "names": [
+            "short-video-distribution",
+            "쇼츠 배포"
+          ],
+          "revision": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+          "scope": "Actual offline portrait media preparation/full decode and separate simulated approval/partial-effect reconciliation; experimental media-distribution preset. Live platforms, native metadata quality and independent routing remain unverified.",
+          "receipt": "experiments/061-ecc-macro-entry-distillation.md#second-pass--15-short-video-distribution-bounded-offline-route",
+          "recorded_at": "2026-11-28T12:05:58Z",
+          "evidence_revision": "d0e44a786aa402d92e2a1f9261e9a2e3bd29c5f6"
+        },
+        {
+          "slice": "skills/video-editing/SKILL.md",
+          "names": [
+            "video-editing",
+            "영상 편집"
+          ],
+          "revision": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+          "scope": "Scoped offline exact 25fps saved EDL/FCPXML-shaped interval readback to actual FFmpeg output, source identity and off-grid refusal. Native NLE interchange, audio/DAW and broader creative workflow unresolved.",
+          "receipt": "experiments/061-ecc-macro-entry-distillation.md#second-pass--1618-editable-handoff-grade-loss-and-native-checkpoint-wave",
+          "recorded_at": "2026-11-28T12:09:12Z",
+          "evidence_revision": "27afe7da025a1f395cc23c177f6ae101862c861b"
+        },
+        {
+          "slice": "skills/taste/SKILL.md",
+          "names": [
+            "taste"
+          ],
+          "revision": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+          "scope": "Scoped absolute rational beat-to-frame mapping with consecutive quantized durations, synthetic 138 BPM/30fps actual decoded video and PCM, and quantization collision counterexample. Natural beat detection, creative direction fidelity, general musical editing and independent preset selection remain unresolved.",
+          "receipt": "experiments/061-ecc-macro-entry-distillation.md#second-pass--2325-beat-timing-native-audio-provider-boundary",
+          "recorded_at": "2026-11-28T12:20:55Z",
+          "evidence_revision": "861e81430e693fc6f1d9be892c98150daf85bf88"
+        }
+      ]
+    },
+    {
+      "id": "github.com/kajisho5/ffmpeg-skill",
+      "aliases": [
+        "ffmpeg-skill"
+      ],
+      "revision": "0a21e3115c326676d2dbc4ae51a7cc54498e7af3",
+      "state": "PARTIAL",
+      "covered": [
+        "SKILL.md",
+        "LICENSE",
+        "references/timestamps.md",
+        "references/workflow.md",
+        "scripts/_common/probe.py",
+        "scripts/_common/runner.py",
+        "scripts/_common/timeline.py",
+        "scripts/cut.py",
+        "scripts/check.py",
+        "scripts/verify.py"
+      ],
+      "receipt": "experiments/062-media-timebase-intake.md"
+    },
+    {
+      "id": "github.com/kajisho5/video-editing-skill",
+      "aliases": [
+        "video-editing-skill"
+      ],
+      "revision": "2acdd7a190cc5414b5d68fdaa4828d6033524c13",
+      "state": "PARTIAL",
+      "covered": [
+        "SKILL.md",
+        "LICENSE",
+        "tests/fixtures/velisa/timebase-vectors.json"
+      ],
+      "receipt": "experiments/062-media-timebase-intake.md"
+    },
+    {
+      "id": "github.com/kajisho5/remotion-ffmpeg-skill",
+      "aliases": [
+        "remotion-ffmpeg-skill"
+      ],
+      "revision": "82bf1d3f85fd2507b9a7174dad9e4591954059ab",
+      "state": "PARTIAL",
+      "covered": [
+        "SKILL.md",
+        "LICENSE",
+        "references/timeline.md",
+        "scripts/analyze.py"
+      ],
+      "receipt": "experiments/062-media-timebase-intake.md"
+    },
+    {
+      "id": "github.com/kajisho5/velisa",
+      "aliases": [
+        "velisa"
+      ],
+      "revision": "b8db2e7510baf21a5ee78a20603767e6ed0f4e30",
+      "state": "PARTIAL",
+      "covered": [
+        "docs/specs/timebase.md",
+        "scripts/timebase.py",
+        "LICENSE"
+      ],
+      "receipt": "experiments/062-media-timebase-intake.md"
+    },
+    {
+      "id": "github.com/vanilagy/mediabunny",
+      "aliases": [
+        "mediabunny"
+      ],
+      "revision": "52ca0157194bad6ae3f2a4238cf7cffaa7b8449a",
+      "state": "PARTIAL",
+      "covered": [],
+      "receipt": "experiments/062-media-timebase-intake.md"
+    },
+    {
+      "id": "github.com/motiondivision/motion",
+      "aliases": [
+        "motion-provider"
+      ],
+      "revision": "6390e6d2ddde40128258aaa0499587505f008f1e",
+      "state": "PARTIAL",
+      "covered": [
+        "LICENSE.md"
+      ],
+      "receipt": "experiments/061-ecc-macro-entry-distillation.md#second-pass--10-motion-interaction-and-media-handoff",
+      "distilled": [
+        {
+          "slice": "",
+          "names": [
+            "Motion",
+            "모션",
+            "Framer Motion"
+          ],
+          "revision": "6390e6d2ddde40128258aaa0499587505f008f1e",
+          "scope": "Representative interaction and explicit-time media handoff for ECC motion trio; 7 actual checks; no whole library parity.",
+          "receipt": "experiments/061-ecc-macro-entry-distillation.md#second-pass--10-motion-interaction-and-media-handoff",
+          "recorded_at": "2026-11-28T11:12:11Z",
+          "evidence_revision": "9e32ce5be92aee71bba16e59ab30ec18ae639987"
+        }
+      ]
+    },
+    {
+      "id": "github.com/blender/blender",
+      "aliases": [],
+      "revision": "d13f752e3b9c4f8c261cda552b1021f8bcc0382c",
+      "state": "PARTIAL",
+      "covered": [
+        "COPYING"
+      ],
+      "receipt": "experiments/061-ecc-macro-entry-distillation.md#second-pass--11-blender-manim-and-shared-media-chain",
+      "distilled": [
+        {
+          "slice": "",
+          "names": [
+            "Blender",
+            "블렌더"
+          ],
+          "revision": "d13f752e3b9c4f8c261cda552b1021f8bcc0382c",
+          "scope": "Blender rig/mesh evaluated state, contact/orientation/scale diagnosis and actual CPU render; representative synthetic rig, not general retarget solver.",
+          "receipt": "experiments/061-ecc-macro-entry-distillation.md#second-pass--11-blender-manim-and-shared-media-chain",
+          "recorded_at": "2026-11-28T11:21:31Z",
+          "evidence_revision": "e01027d7c48877427c3cc3ae672986effb98c925"
+        }
+      ]
+    },
+    {
+      "id": "github.com/manimcommunity/manim",
+      "aliases": [],
+      "revision": "c2dfb597ff470f0cdb01ce9074edb426f45000bc",
+      "state": "PARTIAL",
+      "covered": [
+        "LICENSE"
+      ],
+      "receipt": "experiments/061-ecc-macro-entry-distillation.md#second-pass--11-blender-manim-and-shared-media-chain",
+      "distilled": [
+        {
+          "slice": "",
+          "names": [
+            "Manim",
+            "마님"
+          ],
+          "revision": "c2dfb597ff470f0cdb01ce9074edb426f45000bc",
+          "scope": "Manim graph explainer, storyboard/state progression, 25-frame render, decoded poster and shared media composition; representative scope.",
+          "receipt": "experiments/061-ecc-macro-entry-distillation.md#second-pass--11-blender-manim-and-shared-media-chain",
+          "recorded_at": "2026-11-28T11:21:31Z",
+          "evidence_revision": "e01027d7c48877427c3cc3ae672986effb98c925"
+        }
+      ]
+    },
+    {
+      "id": "github.com/dietrichgebert/ponytail",
+      "aliases": [
+        "ponytail"
+      ],
+      "revision": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+      "state": "PARTIAL",
+      "covered": [],
+      "receipt": "presets/shortcut-debt.md#intake-evidence--ponytail-initial-slice"
+    },
+    {
+      "id": "github.com/garrytan/gstack",
+      "aliases": [
+        "gstack"
+      ],
+      "revision": "44df37961bdad86e9e4cacf5c99b3c391f69266e",
+      "state": "CLOSED",
+      "covered": [
+        "write-skill/SKILL.md.tmpl",
+        "skillify/SKILL.md.tmpl",
+        "eval-plan/SKILL.md.tmpl",
+        "runaway-stopper/SKILL.md.tmpl",
+        "health/SKILL.md.tmpl",
+        "test-audit/SKILL.md.tmpl",
+        "benchmark-models/SKILL.md.tmpl",
+        "spec/SKILL.md.tmpl",
+        "build-check/SKILL.md.tmpl",
+        "landing-report/SKILL.md.tmpl",
+        "canary/SKILL.md.tmpl",
+        "setup-deploy/SKILL.md.tmpl",
+        "modernize/SKILL.md.tmpl",
+        "deslop-shared-libs/SKILL.md.tmpl",
+        "document-release/SKILL.md.tmpl",
+        "careful/SKILL.md.tmpl",
+        "freeze/SKILL.md.tmpl",
+        "unfreeze/SKILL.md.tmpl",
+        "guard/SKILL.md.tmpl",
+        "context-save/SKILL.md.tmpl",
+        "context-restore/SKILL.md.tmpl",
+        "learn/SKILL.md.tmpl",
+        "ubicloud/SKILL.md.tmpl",
+        "benchmark/SKILL.md.tmpl",
+        "browse/SKILL.md.tmpl",
+        "open-gstack-browser/SKILL.md.tmpl",
+        "scrape/SKILL.md.tmpl",
+        "setup-browser-cookies/SKILL.md.tmpl",
+        "design-consultation/SKILL.md.tmpl",
+        "design-html/SKILL.md.tmpl",
+        "design-motion/SKILL.md.tmpl",
+        "design-review/SKILL.md.tmpl",
+        "design-shotgun/SKILL.md.tmpl",
+        "diagram/SKILL.md.tmpl",
+        "document-generate/SKILL.md.tmpl",
+        "make-pdf/SKILL.md.tmpl",
+        "ios-clean/SKILL.md.tmpl",
+        "ios-design-review/SKILL.md.tmpl",
+        "ios-fix/SKILL.md.tmpl",
+        "ios-qa/SKILL.md.tmpl",
+        "ios-sync/SKILL.md.tmpl",
+        "SKILL.md.tmpl",
+        "browser-skills/hackernews-frontpage/SKILL.md",
+        "contrib/add-host/SKILL.md.tmpl",
+        "office-hours/SKILL.md.tmpl",
+        "autoplan/SKILL.md.tmpl",
+        "plan-ceo-review/SKILL.md.tmpl",
+        "plan-eng-review/SKILL.md.tmpl",
+        "plan-design-review/SKILL.md.tmpl",
+        "plan-devex-review/SKILL.md.tmpl",
+        "plan-tune/SKILL.md.tmpl",
+        "captain/SKILL.md.tmpl",
+        "pair-agent/SKILL.md.tmpl",
+        "review/SKILL.md.tmpl",
+        "qa/SKILL.md.tmpl",
+        "qa-only/SKILL.md.tmpl",
+        "ship/SKILL.md.tmpl",
+        "land-and-deploy/SKILL.md.tmpl",
+        "retro/SKILL.md.tmpl",
+        "devex-review/SKILL.md.tmpl",
+        "setup-gbrain/SKILL.md.tmpl",
+        "sync-gbrain/SKILL.md.tmpl",
+        "claude-code/SKILL.md.tmpl",
+        "codex/SKILL.md.tmpl",
+        "gstack-upgrade/SKILL.md.tmpl",
+        "capy/skill/gstack/SKILL.md",
+        "openclaw/skills/gstack-openclaw-ceo-review/SKILL.md",
+        "openclaw/skills/gstack-openclaw-office-hours/SKILL.md",
+        "openclaw/skills/gstack-openclaw-retro/SKILL.md",
+        "qm/sandbox/skills/gstack-plan/SKILL.md"
+      ],
+      "receipt": "experiments/gstack-intake.md"
+    },
+    {
+      "id": "github.com/obra/superpowers",
+      "aliases": [
+        "superpowers",
+        "슈퍼파워"
+      ],
+      "revision": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "state": "PARTIAL",
+      "covered": [
+        "LICENSE",
+        "skills/using-superpowers",
+        "skills/brainstorming",
+        "skills/writing-plans",
+        "skills/executing-plans",
+        "skills/using-git-worktrees",
+        "skills/dispatching-parallel-agents",
+        "skills/subagent-driven-development",
+        "skills/finishing-a-development-branch",
+        "skills/test-driven-development",
+        "skills/systematic-debugging",
+        "skills/requesting-code-review",
+        "skills/receiving-code-review",
+        "skills/verification-before-completion",
+        "skills/writing-skills",
+        "skills/diagnosing-superpowers"
+      ],
+      "receipt": "experiments/superpowers-intake.md",
+      "distilled": [
+        {
+          "slice": "",
+          "names": [
+            "Superpowers",
+            "슈퍼파워"
+          ],
+          "revision": "22f0b463e7a5e579904dd6211a520321035526f7",
+          "scope": "Owner-directed selective closeout: 15/15 canonical entries reviewed and scoped behavior attempted; 13 historical scoped paired PASS plus repaired C2; A3 exploratory. Two existing owners refined; full-skill parity and live host effects remain unproven.",
+          "receipt": "experiments/superpowers-intake.md#owner-directed-scoped-closeout--what-was-absorbed",
+          "recorded_at": "2026-11-28T16:18:01Z",
+          "evidence_revision": "7b3a8129f0217909d039a2aaae147fc0a43284be"
+        }
+      ]
+    },
+    {
+      "id": "github.com/mattpocock/skills",
+      "aliases": [
+        "Matt Pocock",
+        "mattpocock",
+        "맷 포콕",
+        "맷포콕",
+        "멧포콕",
+        "matt-pocock",
+        "매트포콕"
+      ],
+      "revision": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "state": "CLOSED",
+      "covered": [
+        "skills/productivity/grill-me",
+        "skills/productivity/grill-me/SKILL.md",
+        "skills/productivity/grilling",
+        "skills/productivity/grilling/SKILL.md",
+        "skills/engineering/grill-with-docs",
+        "skills/engineering/grill-with-docs/SKILL.md",
+        "skills/engineering/domain-modeling",
+        "skills/engineering/domain-modeling/SKILL.md",
+        "skills/engineering/to-spec",
+        "skills/engineering/to-spec/SKILL.md",
+        "skills/engineering/to-tickets",
+        "skills/engineering/to-tickets/SKILL.md",
+        "skills/engineering/triage",
+        "skills/engineering/triage/SKILL.md",
+        "skills/productivity/to-questionnaire",
+        "skills/productivity/to-questionnaire/SKILL.md",
+        "skills/engineering/implement-spec",
+        "skills/engineering/implement-spec/SKILL.md",
+        "skills/engineering/codebase-design",
+        "skills/engineering/codebase-design/SKILL.md",
+        "skills/engineering/improve-codebase-architecture",
+        "skills/engineering/improve-codebase-architecture/SKILL.md",
+        "skills/engineering/implement",
+        "skills/engineering/implement/SKILL.md",
+        "skills/engineering/diagnosing-bugs",
+        "skills/engineering/diagnosing-bugs/SKILL.md",
+        "skills/engineering/tdd",
+        "skills/engineering/tdd/SKILL.md",
+        "skills/engineering/code-review",
+        "skills/engineering/code-review/SKILL.md",
+        "skills/engineering/pr",
+        "skills/engineering/pr/SKILL.md",
+        "skills/engineering/retro",
+        "skills/engineering/retro/SKILL.md",
+        "skills/misc/git-guardrails-claude-code",
+        "skills/misc/git-guardrails-claude-code/SKILL.md",
+        "skills/engineering/research",
+        "skills/engineering/research/SKILL.md",
+        "skills/engineering/prototype",
+        "skills/engineering/prototype/SKILL.md",
+        "skills/engineering/setup-matt-pocock-skills",
+        "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+        "skills/engineering/wayfinder",
+        "skills/engineering/wayfinder/SKILL.md",
+        "skills/engineering/wizard",
+        "skills/engineering/wizard/SKILL.md",
+        "skills/in-progress/setup-ts-deep-modules",
+        "skills/in-progress/setup-ts-deep-modules/SKILL.md",
+        "skills/engineering/ask-matt",
+        "skills/engineering/ask-matt/SKILL.md",
+        "skills/productivity/handoff",
+        "skills/productivity/handoff/SKILL.md",
+        "skills/productivity/teach",
+        "skills/productivity/teach/SKILL.md",
+        "skills/productivity/wait-what",
+        "skills/productivity/wait-what/SKILL.md",
+        "skills/productivity/writing-for-agents",
+        "skills/productivity/writing-for-agents/SKILL.md",
+        "skills/in-progress/chief-of-staff",
+        "skills/in-progress/chief-of-staff/SKILL.md",
+        "skills/in-progress/claude-handoff",
+        "skills/in-progress/claude-handoff/SKILL.md",
+        "skills/in-progress/loop-me",
+        "skills/in-progress/loop-me/SKILL.md",
+        "skills/in-progress/software-factory",
+        "skills/in-progress/software-factory/SKILL.md",
+        "skills/in-progress/writing-beats",
+        "skills/in-progress/writing-beats/SKILL.md",
+        "skills/in-progress/writing-fragments",
+        "skills/in-progress/writing-fragments/SKILL.md",
+        "skills/in-progress/writing-shape",
+        "skills/in-progress/writing-shape/SKILL.md",
+        "skills/misc/migrate-to-shoehorn",
+        "skills/misc/migrate-to-shoehorn/SKILL.md",
+        "skills/misc/scaffold-exercises",
+        "skills/misc/scaffold-exercises/SKILL.md",
+        "skills/misc/setup-pre-commit",
+        "skills/misc/setup-pre-commit/SKILL.md"
+      ],
+      "receipt": "experiments/matt-pocock-intake.md"
+    },
+    {
+      "id": "github.com/mattpocock/skills/skills/productivity/grill-me",
+      "aliases": [
+        "grill-me",
+        "그릴미"
+      ],
+      "revision": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "state": "PARTIAL",
+      "covered": [],
+      "receipt": "experiments/matt-pocock-intake.md#p1-wave-1--interview-frontier"
+    },
+    {
+      "id": "github.com/morluto/rea",
+      "aliases": [
+        "REA",
+        "Reverse Engineer Anything",
+        "rea-skill"
+      ],
+      "revision": "21cfc809bc9465b4c39d0f14874bdbbd58159f44",
+      "state": "PARTIAL",
+      "covered": [
+        ".agents/skills/reverse-engineer-anything/SKILL.md"
+      ],
+      "receipt": "experiments/rea-intake.md",
+      "provider_proofs": [
+        {
+          "slice": "docs/guides/runtime/process-capture.md",
+          "names": [
+            "REA finite CLI reconstruction"
+          ],
+          "revision": "8bb01b514ac766c0c3ecc8f362bd38186eaec9c2",
+          "scope": "Scoped released-provider Linux process capture and direct terminal/exit comparison; REA-to-Rustify finite reconstruction (5 cases, 3 holdouts), negative and tamper controls; whole guide, root skill parity and other dimensions remain open.",
+          "receipt": "experiments/rea-intake.md#scoped-closeout",
+          "recorded_at": "2026-11-28T19:16:57Z",
+          "evidence_revision": "6b0402068fd22895aee4ae0ead9d05c0ab797517"
+        },
+        {
+          "slice": "docs/guides/native/native-investigation.md",
+          "names": [
+            "REA native ELF reconstruction"
+          ],
+          "revision": "8bb01b514ac766c0c3ecc8f362bd38186eaec9c2",
+          "scope": "Selected Linux x86-64 ELF layout/export, Ghidra direct call edge and two function dossiers, fixture-specific Rust reconstruction, 256 canonical byte-domain comparisons and negative controls. Full native guide and original skill parity remain open.",
+          "receipt": "experiments/rea-intake.md#native-checkpoint-2",
+          "recorded_at": "2026-11-28T19:30:40Z",
+          "evidence_revision": "b4f750fc46cfa737703684278b42da914dc5e62d"
+        },
+        {
+          "slice": "docs/guides/javascript/javascript-application-workflows.md",
+          "names": [
+            "REA Electron static package and feature trace"
+          ],
+          "revision": "8bb01b514ac766c0c3ecc8f362bd38186eaec9c2",
+          "scope": "One authored ASAR/extracted app, digest-bound static window/preload/bridge/IPC graph and linked literal feature trace; three negative/partial controls. Not arbitrary app behavior or full guide.",
+          "receipt": "experiments/rea-intake.md#application-checkpoint-6--scoped-proof-and-admission",
+          "recorded_at": "2026-11-28T20:53:28Z",
+          "evidence_revision": "ef7947c8a9e26c32ef5fab86337f330102f9d893"
+        },
+        {
+          "slice": "docs/guides/javascript/electron-observation.md",
+          "names": [
+            "REA owned Electron active observation"
+          ],
+          "revision": "8bb01b514ac766c0c3ecc8f362bd38186eaec9c2",
+          "scope": "Actual isolated Electron 44.7.0 window click to one matching main IPC handler; four scoped record controls, zero dropped events, Xvfb readiness, two-second timeout control and observed named-container absence. Main-only partial_attach; no renderer execution coverage, payload values, UI parity or hard-kill guarantee.",
+          "receipt": "experiments/rea-intake.md#application-checkpoint-6--scoped-proof-and-admission",
+          "recorded_at": "2026-11-28T20:53:28Z",
+          "evidence_revision": "ef7947c8a9e26c32ef5fab86337f330102f9d893"
+        },
+        {
+          "slice": "docs/guides/javascript/javascript-runtime-reconciliation.md",
+          "names": [
+            "REA static and active target reconciliation"
+          ],
+          "revision": "8bb01b514ac766c0c3ecc8f362bd38186eaec9c2",
+          "scope": "Exact same extracted app static graph and active Evidence linked by provider, repeated deterministic reconciliation; one observed target, 12 unknown static facts, no loaded-script coverage. Not application equivalence.",
+          "receipt": "experiments/rea-intake.md#application-checkpoint-6--scoped-proof-and-admission",
+          "recorded_at": "2026-11-28T20:53:28Z",
+          "evidence_revision": "ef7947c8a9e26c32ef5fab86337f330102f9d893"
+        },
+        {
+          "slice": "docs/guides/android/android-analysis.md",
+          "names": [
+            "REA Android APK static method and references"
+          ],
+          "revision": "8bb01b514ac766c0c3ecc8f362bd38186eaec9c2",
+          "scope": "Released JADX 0.7.1 on fixed ApiDemos APK, manifest/class inventory, method and incoming reference observations, absent method refusal, unchanged APK. JNI, mapping, signatures and device runtime remain open.",
+          "receipt": "experiments/rea-intake.md#application-checkpoint-6--scoped-proof-and-admission",
+          "recorded_at": "2026-11-28T20:53:28Z",
+          "evidence_revision": "ef7947c8a9e26c32ef5fab86337f330102f9d893"
+        },
+        {
+          "slice": "docs/getting-started/cli.md",
+          "names": [
+            "REA portable Evidence views"
+          ],
+          "revision": "8bb01b514ac766c0c3ecc8f362bd38186eaec9c2",
+          "scope": "Released CLI summary publication with complete bundle, exact parent and inline/file view agreement after owned source deletion; four paged module identities, item and empty page, partial producer coverage, absent ID and tamper refusal, unchanged bundle. No live MCP session, arbitrary producer or cache performance guarantee.",
+          "receipt": "experiments/rea-intake.md#4a-checkpoint-4--verified-portable-evidence-and-comparison",
+          "recorded_at": "2026-11-28T21:23:15Z",
+          "evidence_revision": "14dee8cb739d7f08bce36f3dd4a546e790b83d23"
+        },
+        {
+          "slice": "docs/guides/javascript/javascript-application-workflows.md",
+          "names": [
+            "REA static application version comparison"
+          ],
+          "revision": "8bb01b514ac766c0c3ecc8f362bd38186eaec9c2",
+          "scope": "Two authored static JS trees, full and selected-source graphs; exact parent bindings, inline/retained normalized and Evidence identity equality, observed change/removal, six one-sided unknown items under partial input. No executable or arbitrary app equivalence.",
+          "receipt": "experiments/rea-intake.md#4a-checkpoint-4--verified-portable-evidence-and-comparison",
+          "recorded_at": "2026-11-28T21:23:15Z",
+          "evidence_revision": "14dee8cb739d7f08bce36f3dd4a546e790b83d23"
+        },
+        {
+          "slice": "docs/guides/javascript/javascript-application-workflows.md",
+          "names": [
+            "REA selected export return-shape comparison"
+          ],
+          "revision": "8bb01b514ac766c0c3ecc8f362bd38186eaec9c2",
+          "scope": "One exact default export per authored JS tree; one added, one removed, one changed property with zero unknown in the selected finite static shape; inline and retained normalized result agreement, exact missing-reference refusal. Dynamic semantics and whole-skill parity remain open.",
+          "receipt": "experiments/rea-intake.md#4a-checkpoint-4--verified-portable-evidence-and-comparison",
+          "recorded_at": "2026-11-28T21:23:15Z",
+          "evidence_revision": "14dee8cb739d7f08bce36f3dd4a546e790b83d23"
+        },
+        {
+          "slice": "docs/guides/web/web-network-captures.md",
+          "names": [
+            "REA offline HAR state and coverage derivation"
+          ],
+          "revision": "8bb01b514ac766c0c3ecc8f362bd38186eaec9c2",
+          "scope": "One authored synthetic HAR, exact capture/manifest/state/coverage identities, two state-backed reads, three confirmed write plans and withheld export with reason; initial state excludes later writes. No real browser capture or arbitrary target coverage.",
+          "receipt": "experiments/rea-intake.md#4b-checkpoint-4--running-environment-proven",
+          "recorded_at": "2026-11-28T21:35:49Z",
+          "evidence_revision": "68bf43998504a2d71bb2a4bbc04bce18f5fdf965"
+        },
+        {
+          "slice": "docs/agent-environments.md",
+          "names": [
+            "REA offline environment export and running MCP witness"
+          ],
+          "revision": "8bb01b514ac766c0c3ecc8f362bd38186eaec9c2",
+          "scope": "One authored synthetic environment; dry-run and occupied destination controls, seven byte-identical exported files, actual isolated MCP five-tool catalog, create/update/delete/read-back/reset, withheld call refusal, unchanged inputs, stopped listener and owned cleanup. No external AgentEnv deployment, real target contact or full web parity.",
+          "receipt": "experiments/rea-intake.md#4b-checkpoint-4--running-environment-proven",
+          "recorded_at": "2026-11-28T21:35:49Z",
+          "evidence_revision": "68bf43998504a2d71bb2a4bbc04bce18f5fdf965"
+        },
+        {
+          "slice": "docs/rust-binaries.md",
+          "names": [
+            "REA Rust embedded dependency metadata and portable SBOM views"
+          ],
+          "revision": "8bb01b514ac766c0c3ecc8f362bd38186eaec9c2",
+          "scope": "Authored .dep-v0 section in compiled ELF and synthetic core WASM; exact identity and byte range, three packages/three edges, absent and malformed controls, filtered/paged direct and portable views, unknown runtime dependencies and CycloneDX aggregate with exact identities, unchanged bundle and owned cleanup. No authenticated provenance, cargo-auditable integration, arbitrary formats or runtime equivalence.",
+          "receipt": "experiments/rea-intake.md#4c-checkpoint-2--metadata-and-portable-views-proven",
+          "recorded_at": "2026-11-29T05:32:31Z",
+          "evidence_revision": "4c57593a8d250cda16680a9a025b8f497c3fd1f2"
+        },
+        {
+          "slice": "docs/native-function-matching.md",
+          "names": [
+            "REA native function matching and portable inventories"
+          ],
+          "revision": "8bb01b514ac766c0c3ecc8f362bd38186eaec9c2",
+          "scope": "Two authored compiled Linux ELF builds with actual Ghidra inventories, exact observed symbol pairing, changed same-name body, unique renamed identical body and selected byte evidence, one-sided and wrong-context controls, exported/reset/imported source bundles, identical retained MCP/CLI matching and owned cleanup. No behavioral equivalence, complete binary coverage, duplicate or structural candidate proof.",
+          "receipt": "experiments/rea-intake.md#4c-parallel-checkpoint-2--native-matching-proven-clr-consumer-repair",
+          "recorded_at": "2026-11-29T06:01:53Z",
+          "evidence_revision": "e8a1227988b4d5223866ec349cbda0d46150bd87"
+        },
+        {
+          "slice": "docs/guides/managed/managed-code-analysis.md",
+          "names": [
+            "REA compiled CLR identity and member comparison"
+          ],
+          "revision": "8bb01b514ac766c0c3ecc8f362bd38186eaec9c2",
+          "scope": "Two authored Mono-compiled PE/CLI assemblies, exact SHA-256 and MVID identity, selected CIL members, constant and call edge, stable member across changed build-local tokens, changed/added/removed comparison, identical portable/inline view after owned source deletion, distinct non-PE and malformed PE refusal, unchanged input digests and owned cleanup. No CLR execution, native bridge, decompiler import or arbitrary managed parity.",
+          "receipt": "experiments/rea-intake.md#4c-parallel-checkpoint-3--clr-portable-proof-and-native-admission",
+          "recorded_at": "2026-11-29T06:08:45Z",
+          "evidence_revision": "769cff1a13a700d0daaa8be6b6613ee885211f5b"
+        },
+        {
+          "slice": "docs/native-function-matching.md",
+          "names": [
+            "REA ambiguous native candidates and stripped function correspondence"
+          ],
+          "revision": "8bb01b514ac766c0c3ecc8f362bd38186eaec9c2",
+          "scope": "Three authored Linux x86-64 ELF artifacts; actual Ghidra duplicate-body groups retain two occurrences per side, changed renamed functions yield unresolved CFG/call/string candidates with stable named callees, missing dossiers and generated external callee refused, stripped discovery at independently observed address and unique complete identical-byte correspondence; exact input and retained bundle integrity, original matching regression and owned cleanup. No complete inventory or behavior/source equivalence.",
+          "receipt": "experiments/rea-intake.md#4d-checkpoint-3--actual-ambiguous-and-stripped-correspondence",
+          "recorded_at": "2026-11-29T06:35:01Z",
+          "evidence_revision": "559aa443b62b539db0a020d12de829ce48ced3d9"
+        }
+      ]
+    },
+    {
+      "id": "github.com/google/abfs",
+      "aliases": [
+        "ABFS"
+      ],
+      "revision": "cf026bcbdb5bf8bb49685c765ce5038da7577398",
+      "state": "PARTIAL",
+      "covered": [],
+      "receipt": "experiments/abfs-intake.md",
+      "distilled": [
+        {
+          "slice": "binding/evalprocess.go",
+          "names": [
+            "ABFS regular resource declaration difference"
+          ],
+          "revision": "cf026bcbdb5bf8bb49685c765ce5038da7577398",
+          "scope": "Regular-file declared versus observed read/write set differences; 256 paired cases against actual pinned processReadPatch/processWritePatch with scoped types. Excludes symlink, directory, depfile, order-only, capture and general build parity.",
+          "receipt": "experiments/abfs-intake.md#scoped-deterministic-admission",
+          "recorded_at": "2026-11-29T13:08:51Z",
+          "evidence_revision": "1ac8cdf932b1474655e3c8e8941bd4878c54c316",
+          "admission": {
+            "kind": "executable",
+            "disposition": "strengthen",
+            "effects": [
+              "abfs.regular-declared-observed-difference"
+            ],
+            "owners": [
+              "analyze.batch-plan"
+            ],
+            "proof": {
+              "kind": "skill-parity",
+              "path": "experiments/fixtures/abfs-footprints-parity.json"
+            },
+            "retained_dependencies": []
+          }
+        },
+        {
+          "slice": "maps/maps.go",
+          "names": [
+            "ABFS validated map candidate reuse"
+          ],
+          "revision": "cf026bcbdb5bf8bb49685c765ce5038da7577398",
+          "scope": "Generic request-to-candidate selection with supplied stable byte-read validator, nine paired requests; source map functions executed with in-memory store, candidate existing SQLite owner. Excludes actual ABFS ReadPatch validator, filesystem capture, output replay, remote refresh and provider parity.",
+          "receipt": "experiments/abfs-intake.md#scoped-deterministic-admission",
+          "recorded_at": "2026-11-29T13:08:51Z",
+          "evidence_revision": "1ac8cdf932b1474655e3c8e8941bd4878c54c316",
+          "admission": {
+            "kind": "executable",
+            "disposition": "strengthen",
+            "effects": [
+              "abfs.map-candidate-selection"
+            ],
+            "owners": [
+              "transform.content-cache"
+            ],
+            "proof": {
+              "kind": "skill-parity",
+              "path": "experiments/fixtures/abfs-cache-parity.json"
+            },
+            "retained_dependencies": []
+          }
+        },
+        {
+          "slice": "maps/maps.go",
+          "names": [
+            "ABFS map validator mismatch count"
+          ],
+          "revision": "cf026bcbdb5bf8bb49685c765ce5038da7577398",
+          "scope": "Exact InvalidCount for nine decoded candidate requests with available reads, intact outputs and common candidate order; existing hit/result comparison preserved. Other counters are ADF owner tests, not upstream parity.",
+          "receipt": "experiments/abfs-intake.md#optional-cache-diagnostics-candidate-pending-verification",
+          "recorded_at": "2026-11-29T13:38:47Z",
+          "evidence_revision": "4deb9f2b35f27698f9bbf1d75a44e1e26f9380d8",
+          "admission": {
+            "kind": "executable",
+            "disposition": "strengthen",
+            "effects": [
+              "abfs.map-validator-mismatch-count"
+            ],
+            "owners": [
+              "transform.content-cache"
+            ],
+            "proof": {
+              "kind": "skill-parity",
+              "path": "experiments/fixtures/abfs-diagnostics-parity.json"
+            },
+            "retained_dependencies": []
+          }
+        },
+        {
+          "slice": "binding/tap/tap_resolve.go",
+          "names": [
+            "ABFS surviving output paths"
+          ],
+          "revision": "cf026bcbdb5bf8bb49685c765ce5038da7577398",
+          "scope": "Eight finite paired known-answer cases of successful explicit-parent Add/Remove/Rename events on an initially empty tree, including subtree moves and removals. Surviving path/kind projection only; excludes raw trace capture, implicit parents, unknown sources, content and replay.",
+          "receipt": "experiments/abfs-intake.md#ordered-output-path-projection-candidate",
+          "recorded_at": "2026-11-29T16:00:12Z",
+          "evidence_revision": "4077bf20f735b78c7ad73afb27ef3fa86420bd2b",
+          "admission": {
+            "kind": "executable",
+            "disposition": "strengthen",
+            "effects": [
+              "abfs.surviving-output-paths"
+            ],
+            "owners": [
+              "analyze.batch-plan"
+            ],
+            "proof": {
+              "kind": "skill-parity",
+              "path": "experiments/fixtures/abfs-output-tracking-parity.json"
+            },
+            "retained_dependencies": []
+          }
+        },
+        {
+          "slice": "binding/evalprocess.go",
+          "names": [
+            "ABFS typed build access roles"
+          ],
+          "revision": "cf026bcbdb5bf8bb49685c765ce5038da7577398",
+          "scope": "144 paired single-entry flag combinations of actual pinned processReadPatch/processWritePatch; directory, modified directory, input, dependency, response, order-only, hidden, target, depfile, extra write and retained auto-snapshot labels. Excludes full multi-pass classification, symlink resolution, depfile parsing and capture completeness.",
+          "receipt": "experiments/abfs-intake.md#bulk-domain-continuation-roles-loss-retention-and-provider-boundaries",
+          "recorded_at": "2026-11-29T16:08:11Z",
+          "evidence_revision": "064ec1ab648f4a3b1871e058efa11a917cf93247",
+          "admission": {
+            "kind": "executable",
+            "disposition": "strengthen",
+            "effects": [
+              "abfs.typed-build-access-roles"
+            ],
+            "owners": [
+              "analyze.batch-plan"
+            ],
+            "proof": {
+              "kind": "skill-parity",
+              "path": "experiments/fixtures/abfs-roles-parity.json"
+            },
+            "retained_dependencies": []
+          }
+        },
+        {
+          "slice": "filesystem/dirsync/dirdiff.go",
+          "names": [
+            "ABFS unchanged subtree pruning"
+          ],
+          "revision": "cf026bcbdb5bf8bb49685c765ce5038da7577398",
+          "scope": "Four paired regular-leaf delta cases with equal directory metadata and common immutable root identity; actual pinned diff function, stub store, synchronous recursion. Compare changed paths and distinct tree identities accessed. Excludes directory additions/removals/type changes and actual CAS provider.",
+          "receipt": "experiments/abfs-intake.md#bulk-ninja-and-tree-comparison-wave",
+          "recorded_at": "2026-11-29T16:18:02Z",
+          "evidence_revision": "0c81e1eb6733d4ae93791e6c39e1cf86c22a7e58",
+          "admission": {
+            "kind": "executable",
+            "disposition": "strengthen",
+            "effects": [
+              "abfs.unchanged-subtree-pruning"
+            ],
+            "owners": [
+              "observe.git-delta"
+            ],
+            "proof": {
+              "kind": "skill-parity",
+              "path": "experiments/fixtures/abfs-tree-pruning-parity.json"
+            },
+            "retained_dependencies": []
+          }
+        },
+        {
+          "slice": "shared/dagsync/requests.go",
+          "names": [
+            "ABFS missing required object identity set"
+          ],
+          "revision": "cf026bcbdb5bf8bb49685c765ce5038da7577398",
+          "scope": "Six paired finite required/present identity sets against actual pinned PhonyRequest.Execute with aligned stub header response; deduplicated missing object identities only. Excludes header errors, alignment verification, closure, scheduler and remote transfer.",
+          "receipt": "experiments/abfs-intake.md#bulk-casfs-and-provider-boundary-wave",
+          "recorded_at": "2026-11-29T16:28:00Z",
+          "evidence_revision": "a9310ec361d4dd8ae226e36ca08ae400270eee6b",
+          "admission": {
+            "kind": "executable",
+            "disposition": "reuse",
+            "effects": [
+              "abfs.required-object-missing-set"
+            ],
+            "owners": [
+              "verify.keyed-rows"
+            ],
+            "proof": {
+              "kind": "skill-parity",
+              "path": "experiments/fixtures/abfs-dag-required-links-parity.json"
+            },
+            "retained_dependencies": []
+          }
+        },
+        {
+          "slice": "ninjago/match.go",
+          "names": [
+            "ABFS typed dependency match"
+          ],
+          "revision": "cf026bcbdb5bf8bb49685c765ce5038da7577398",
+          "scope": "Ten paired known-answer observations of actual cleanMatch with lookup and directory hash stubs versus native local file projections. Shared existence, content, executable bit, directory names and link target equality; excludes actual digest wire format, extra permission bits, ignore rules, output directories, actual CAS and patch replay.",
+          "receipt": "experiments/abfs-intake.md#bulk-casfs-and-provider-boundary-wave",
+          "recorded_at": "2026-11-29T16:28:00Z",
+          "evidence_revision": "a9310ec361d4dd8ae226e36ca08ae400270eee6b",
+          "admission": {
+            "kind": "executable",
+            "disposition": "strengthen",
+            "effects": [
+              "abfs.typed-dependency-match"
+            ],
+            "owners": [
+              "transform.content-cache"
+            ],
+            "proof": {
+              "kind": "skill-parity",
+              "path": "experiments/fixtures/abfs-typed-dependency-match-parity.json"
+            },
+            "retained_dependencies": []
+          }
+        },
+        {
+          "slice": "binding/ws.go",
+          "names": [
+            "ABFS composite workspace equality"
+          ],
+          "revision": "cf026bcbdb5bf8bb49685c765ce5038da7577398",
+          "scope": "Fourteen finite known-answer cases of actual pinned Snapshot.Equals with a string Hash stub versus complete ordered typed keyed-row projections: root, seven repository fields, ordered repository membership and ordered conflicts. Excludes snapshot capture, hash encoding, restore, remote refs and coherence of live observations.",
+          "receipt": "experiments/abfs-intake.md#workspace-and-resource-lifetime-wave-candidate",
+          "recorded_at": "2026-11-29T17:46:31Z",
+          "evidence_revision": "0381e617060d383f5b45f7c75453541d14f9fe3d",
+          "admission": {
+            "kind": "executable",
+            "disposition": "reuse",
+            "effects": [
+              "abfs.composite-workspace-equality"
+            ],
+            "owners": [
+              "verify.keyed-rows"
+            ],
+            "proof": {
+              "kind": "owner-verdict",
+              "path": "experiments/fixtures/abfs-workspace-owner-verdict.json"
+            },
+            "retained_dependencies": []
+          }
+        },
+        {
+          "slice": "ninjago/remote.go",
+          "names": [
+            "ABFS followed link provenance"
+          ],
+          "revision": "cf026bcbdb5bf8bb49685c765ce5038da7577398",
+          "scope": "Seven known-answer cases comparing actual pinned evalSymlinks on a native temporary filesystem with ADF resolve_file_links: final regular-file path, ordered traversed relative link names, and refusal of missing and cyclic targets. Excludes absolute targets, escaped paths, OS races, arbitrary target syntax, source-specific lexical cleanup and full remote dependency selection. Raw target spelling and cache invalidation are separate ADF owner tests.",
+          "receipt": "experiments/abfs-intake.md#pending-publication-and-followed-link-proof-wave",
+          "recorded_at": "2026-11-29T18:27:36Z",
+          "evidence_revision": "33f95365c0da2832b51e8ba02cb43eaff544126f",
+          "admission": {
+            "kind": "executable",
+            "disposition": "strengthen",
+            "effects": [
+              "abfs.followed-link-provenance"
+            ],
+            "owners": [
+              "transform.content-cache"
+            ],
+            "proof": {
+              "kind": "skill-parity",
+              "path": "experiments/fixtures/abfs-followed-link-provenance-parity.json"
+            },
+            "retained_dependencies": []
+          }
+        },
+        {
+          "slice": "cmd/abfs/file-access/cmd.go",
+          "names": [
+            "ABFS observed access provenance selection"
+          ],
+          "revision": "cf026bcbdb5bf8bb49685c765ce5038da7577398",
+          "scope": "Seven finite comparisons against pinned processResp/patchMatch with stub object lookup, exact path or role selector and direction filter; includes request and response identities. Excludes regex, full log inventory, capture, remote CAS and alias handling. Partial observation behavior separately owner-tested.",
+          "receipt": "experiments/abfs-intake.md#diagnostic-provenance-wave",
+          "recorded_at": "2026-11-29T18:41:54Z",
+          "evidence_revision": "611fcf08c0ccd236383393f7b15b02dc8bbb7937",
+          "admission": {
+            "kind": "executable",
+            "disposition": "strengthen",
+            "effects": [
+              "abfs.access-provenance-selection"
+            ],
+            "owners": [
+              "analyze.batch-plan"
+            ],
+            "proof": {
+              "kind": "skill-parity",
+              "path": "experiments/fixtures/abfs-access-provenance-parity.json"
+            },
+            "retained_dependencies": []
+          }
+        },
+        {
+          "slice": "cmd/abfs/diff/build.go",
+          "names": [
+            "ABFS direct upstream change association"
+          ],
+          "revision": "cf026bcbdb5bf8bb49685c765ce5038da7577398",
+          "scope": "Eight paired finite cases against pinned isUnique, restricting to fully known homogeneous producer-change cases and input add/remove or absent output delta. Candidate comparison is the boolean projection of UPSTREAM_ASSOCIATED; mixed and unknown evidence intentionally stricter and separately tested. No causal, transitive, or suppression proof.",
+          "receipt": "experiments/abfs-intake.md#diagnostic-provenance-wave",
+          "recorded_at": "2026-11-29T18:41:54Z",
+          "evidence_revision": "611fcf08c0ccd236383393f7b15b02dc8bbb7937",
+          "admission": {
+            "kind": "executable",
+            "disposition": "strengthen",
+            "effects": [
+              "abfs.direct-upstream-change-association"
+            ],
+            "owners": [
+              "analyze.batch-plan"
+            ],
+            "proof": {
+              "kind": "skill-parity",
+              "path": "experiments/fixtures/abfs-upstream-association-parity.json"
+            },
+            "retained_dependencies": []
+          }
+        },
+        {
+          "slice": "shared/cacheman/server/index.go",
+          "names": [
+            "ABFS retention watermark decision"
+          ],
+          "revision": "cf026bcbdb5bf8bb49685c765ce5038da7577398",
+          "scope": "Ten paired finite observations of proactive high-watermark trigger in pinned maybeTriggerEviction (blocked callback stub) and extracted lower-target arithmetic and loop predicate, small exact threshold multiples; candidate supplies explicit thresholds and active state. Excludes actual eviction, concurrency, physical quota, LRU population equivalence, automatic maintenance and arbitrary float precision. Conservative eligibility and incomplete inventory independently owner-tested.",
+          "receipt": "experiments/abfs-intake.md#retention-watermarks-and-applied-generation-wave",
+          "recorded_at": "2026-11-29T18:46:08Z",
+          "evidence_revision": "847f30fcb787e856f116a2dededde348298ad3e7",
+          "admission": {
+            "kind": "executable",
+            "disposition": "strengthen",
+            "effects": [
+              "abfs.retention-watermark-decision"
+            ],
+            "owners": [
+              "transform.content-cache"
+            ],
+            "proof": {
+              "kind": "skill-parity",
+              "path": "experiments/fixtures/abfs-retention-watermarks-parity.json"
+            },
+            "retained_dependencies": []
+          }
+        },
+        {
+          "slice": "binding/prefetch.go",
+          "names": [
+            "ABFS clean subtree prefetch selection"
+          ],
+          "revision": "cf026bcbdb5bf8bb49685c765ce5038da7577398",
+          "scope": "Seven paired finite cases of native temporary directory walk in pinned prefetchDir with explicit stub metadata and deduplicating sink; clean, dirty, nested excluded subtrees, duplicate identities and symlink entries. Candidate reads an existing typed inventory, not a filesystem or network. Unknown exclusion and unknown leaf state withheld in owner tests. Excludes traversal/error parity, ordering guarantees beyond compared cases, actual acquisition, priority and performance.",
+          "receipt": "experiments/abfs-intake.md#clean-subtree-prefetch-wave",
+          "recorded_at": "2026-11-29T18:49:24Z",
+          "evidence_revision": "ee028baef0b53bad32c589065ea9b0956ced81c9",
+          "admission": {
+            "kind": "executable",
+            "disposition": "strengthen",
+            "effects": [
+              "abfs.clean-subtree-prefetch-selection"
+            ],
+            "owners": [
+              "transform.content-cache"
+            ],
+            "proof": {
+              "kind": "skill-parity",
+              "path": "experiments/fixtures/abfs-prefetch-selection-parity.json"
+            },
+            "retained_dependencies": []
+          }
+        },
+        {
+          "slice": "gitpusher/pack.go",
+          "names": [
+            "ABFS pending count-age batch trigger"
+          ],
+          "revision": "cf026bcbdb5bf8bb49685c765ce5038da7577398",
+          "scope": "Ten finite paired cases of pinned shouldPack with fixed clock substitution and original thresholds; candidate explicit count/elapsed thresholds, strict comparison, empty and unknown/partial owner tests. Source time since last pack update, not oldest pending age. No timer, scheduling, packing or transfer parity.",
+          "receipt": "experiments/abfs-intake.md#pack-fixture-recovery-and-acl-boundary-wave",
+          "recorded_at": "2026-11-29T19:07:34Z",
+          "evidence_revision": "84620c86ef5febf337e2099df4abb7bff2d02e52",
+          "admission": {
+            "kind": "executable",
+            "disposition": "strengthen",
+            "effects": [
+              "abfs.pending-count-age-batch-trigger"
+            ],
+            "owners": [
+              "analyze.batch-plan"
+            ],
+            "proof": {
+              "kind": "skill-parity",
+              "path": "experiments/fixtures/abfs-pending-pack-batch-parity.json"
+            },
+            "retained_dependencies": []
+          }
+        },
+        {
+          "slice": "shared/remote/grpc/stream.go",
+          "names": [
+            "ABFS replayed stream suffix position"
+          ],
+          "revision": "cf026bcbdb5bf8bb49685c765ce5038da7577398",
+          "scope": "Eight paired finite cases of pinned reopenAndSkip with stub chunk receiver and continuation to terminal chunk, equal replay bytes and varied chunk boundaries including exact end and empty chunks. ADF additionally compares retained prefix in bounded reads, tests mismatch/short/overlong and budget separately. Excludes actual RPC, retry, identity/encoding inference, full-object integrity and publication.",
+          "receipt": "experiments/abfs-intake.md#replayed-stream-prefix-wave",
+          "recorded_at": "2026-11-29T19:17:25Z",
+          "evidence_revision": "efe6e21cfac64ba3c0853443d59b9e4fcd1c852d",
+          "admission": {
+            "kind": "executable",
+            "disposition": "strengthen",
+            "effects": [
+              "abfs.replayed-stream-suffix-position"
+            ],
+            "owners": [
+              "resource.content-reuse"
+            ],
+            "proof": {
+              "kind": "skill-parity",
+              "path": "experiments/fixtures/abfs-stream-resume-suffix-parity.json"
+            },
+            "retained_dependencies": []
+          }
+        },
+        {
+          "slice": "casfuse/fs/fscas/snapshot_dir.go",
+          "names": [
+            "ABFS dirty directory recomputation frontier"
+          ],
+          "revision": "cf026bcbdb5bf8bb49685c765ce5038da7577398",
+          "scope": "Eight paired finite cases of actual pinned DirtyChildrenDirs/DirtyLeafs and stack with explicit directory state and stub lock availability, stable complete included-root inventory. Selection of dirty leaf directories; clean/excluded branches skipped, busy branches withheld. Unknown/incomplete observations and validation tested separately. Excludes real locks, mutation, generation propagation, recomputation, snapshot coherence and kernel parity.",
+          "receipt": "experiments/abfs-intake.md#dirty-directory-frontier-wave",
+          "recorded_at": "2026-11-29T19:27:57Z",
+          "evidence_revision": "3bb2376ffa407a2e815cafb783936a51b2b25fe2",
+          "admission": {
+            "kind": "executable",
+            "disposition": "strengthen",
+            "effects": [
+              "abfs.dirty-directory-recompute-frontier"
+            ],
+            "owners": [
+              "analyze.batch-plan"
+            ],
+            "proof": {
+              "kind": "skill-parity",
+              "path": "experiments/fixtures/abfs-dirty-directory-frontier-parity.json"
+            },
+            "retained_dependencies": []
+          }
+        },
+        {
+          "slice": "shared/dagsync/dagsync.go",
+          "names": [
+            "ABFS inherited dependency priority"
+          ],
+          "revision": "cf026bcbdb5bf8bb49685c765ce5038da7577398",
+          "scope": "Six finite paired cases of actual pinned setPriorities with initially zero priorities, fixed complete DAG and repeated nonnegative integer requests; max inherited priority along prerequisites. Queue updates stubbed; no eligibility, runtime scheduling, fairness or capacity proof.",
+          "receipt": "experiments/abfs-intake.md#bulk-residual-graph-and-provider-wave",
+          "recorded_at": "2026-11-29T19:50:05Z",
+          "evidence_revision": "759c89000a9abfb9a36bd9dacd44fb7a179f2023",
+          "admission": {
+            "kind": "executable",
+            "disposition": "strengthen",
+            "effects": [
+              "abfs.inherited-dependency-priority"
+            ],
+            "owners": [
+              "analyze.batch-plan"
+            ],
+            "proof": {
+              "kind": "skill-parity",
+              "path": "experiments/fixtures/abfs-dependency-priority-parity.json"
+            },
+            "retained_dependencies": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "github.com/google/ninja-go",
+      "aliases": [
+        "ninja-go"
+      ],
+      "revision": "dd79e994423fd7d3e85057ce42f3be82ed4b7fcf",
+      "state": "PARTIAL",
+      "covered": [],
+      "receipt": "experiments/abfs-intake.md",
+      "distilled": [
+        {
+          "slice": "parse/depparse.go",
+          "names": [
+            "Ninja compiler depfile records"
+          ],
+          "revision": "dd79e994423fd7d3e85057ce42f3be82ed4b7fcf",
+          "scope": "Eight paired compiler depfile record inputs against actual pinned ParseDeps; shared single-target syntax, escaped names and whitespace-delimited continuations. Excludes full Make grammar, target selection policy, symlink resolution and freshness.",
+          "receipt": "experiments/abfs-intake.md#bulk-ninja-and-tree-comparison-wave",
+          "recorded_at": "2026-11-29T16:18:02Z",
+          "evidence_revision": "0c81e1eb6733d4ae93791e6c39e1cf86c22a7e58",
+          "admission": {
+            "kind": "executable",
+            "disposition": "strengthen",
+            "effects": [
+              "ninja.compiler-depfile-records"
+            ],
+            "owners": [
+              "analyze.batch-plan"
+            ],
+            "proof": {
+              "kind": "skill-parity",
+              "path": "experiments/fixtures/abfs-ninja-depfile-parity.json"
+            },
+            "retained_dependencies": []
+          }
+        },
+        {
+          "slice": "subcommands/cmd-path.go",
+          "names": [
+            "Ninja dependency path multiplicity"
+          ],
+          "revision": "dd79e994423fd7d3e85057ce42f3be82ed4b7fcf",
+          "scope": "Seven paired finite DAG path counts against pinned runAllPaths count branch with graph/logger stubs, repeated edges and exclusions. Excludes actual graph construction, validation edges, unbounded enumeration and cyclic/unknown graph behavior.",
+          "receipt": "experiments/abfs-intake.md#bulk-ninja-and-tree-comparison-wave",
+          "recorded_at": "2026-11-29T16:18:02Z",
+          "evidence_revision": "0c81e1eb6733d4ae93791e6c39e1cf86c22a7e58",
+          "admission": {
+            "kind": "executable",
+            "disposition": "strengthen",
+            "effects": [
+              "ninja.dependency-path-multiplicity"
+            ],
+            "owners": [
+              "analyze.batch-plan"
+            ],
+            "proof": {
+              "kind": "skill-parity",
+              "path": "experiments/fixtures/abfs-ninja-path-count-parity.json"
+            },
+            "retained_dependencies": []
+          }
+        },
+        {
+          "slice": "build/monitor.go",
+          "names": [
+            "Ninja sampled resource pressure threshold"
+          ],
+          "revision": "dd79e994423fd7d3e85057ce42f3be82ed4b7fcf",
+          "scope": "Nine paired finite fresh CPU, IO and memory samples against pinned underPressure; inclusive threshold, any enabled resource and disabled thresholds. Excludes live PSI collection, scheduling, waiting, OOM prevention and the stricter ADF freshness guard (separate owner tests).",
+          "receipt": "experiments/abfs-intake.md#scheduler-pressure-and-deletion-readback-wave",
+          "recorded_at": "2026-11-29T18:32:57Z",
+          "evidence_revision": "8256cf766d4c3437479e7f0c3eac3a0aee92277e",
+          "admission": {
+            "kind": "executable",
+            "disposition": "strengthen",
+            "effects": [
+              "ninja.resource-pressure-threshold"
+            ],
+            "owners": [
+              "analyze.batch-plan"
+            ],
+            "proof": {
+              "kind": "skill-parity",
+              "path": "experiments/fixtures/abfs-pressure-threshold-parity.json"
+            },
+            "retained_dependencies": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "github.com/google/abfs-casfs",
+      "aliases": [
+        "CASFS",
+        "abfs-casfs"
+      ],
+      "revision": "c946f8efd1e7fa3dc2cae35745da9d2a507a00d9",
+      "state": "PARTIAL",
+      "covered": [],
+      "receipt": "experiments/abfs-intake.md",
+      "distilled": [
+        {
+          "slice": "api/tap_resolve.go",
+          "names": [
+            "CASFS surviving output paths"
+          ],
+          "revision": "c946f8efd1e7fa3dc2cae35745da9d2a507a00d9",
+          "scope": "Eight paired explicit-parent successful add/remove/rename journal cases on initially empty output namespace against pinned CASFS TapTrack. Reuses existing ABFS projection; excludes implicit parents, unknown rename, kernel capture and full API parity.",
+          "receipt": "experiments/abfs-intake.md#bulk-casfs-and-provider-boundary-wave",
+          "recorded_at": "2026-11-29T16:28:00Z",
+          "evidence_revision": "a9310ec361d4dd8ae226e36ca08ae400270eee6b",
+          "admission": {
+            "kind": "executable",
+            "disposition": "reuse",
+            "effects": [
+              "casfs.surviving-output-paths"
+            ],
+            "owners": [
+              "analyze.batch-plan"
+            ],
+            "proof": {
+              "kind": "skill-parity",
+              "path": "experiments/fixtures/abfs-casfs-output-tracking-parity.json"
+            },
+            "retained_dependencies": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "github.com/modelcontextprotocol/servers/src/git",
+      "aliases": [
+        "Git MCP"
+      ],
+      "revision": "b502fd9fc711de7285977396db3b8a732d1c9f64",
+      "state": "PARTIAL",
+      "covered": [
+        "src/mcp_server_git/server.py",
+        "tests/snapshots/list_tools.json",
+        "LICENSE"
+      ],
+      "receipt": "experiments/git-mcp-intake.md"
+    },
+    {
+      "id": "github.com/github/github-mcp-server",
+      "aliases": [
+        "GitHub MCP"
+      ],
+      "revision": "1a3b6a7a9151343200f3566ac24ea5db29f7319e",
+      "state": "PARTIAL",
+      "covered": [
+        "LICENSE",
+        "pkg/github/tools.go",
+        "pkg/github/toolset_instructions.go"
+      ],
+      "receipt": "experiments/git-mcp-intake.md"
+    },
+    {
+      "id": "github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "aliases": [
+        "UI UX Pro Max"
+      ],
+      "revision": "968fb3156775cd86f2b2be8652fa25971b9ecacd",
+      "state": "PARTIAL",
+      "covered": [
+        "src/ui-ux-pro-max/data/app-interface.csv",
+        "src/ui-ux-pro-max/data/catalog-summary.json",
+        "src/ui-ux-pro-max/data/charts.csv",
+        "src/ui-ux-pro-max/data/colors.csv",
+        "src/ui-ux-pro-max/data/google-font-licenses.json",
+        "src/ui-ux-pro-max/data/google-fonts.csv",
+        "src/ui-ux-pro-max/data/icons.csv",
+        "src/ui-ux-pro-max/data/landing.csv",
+        "src/ui-ux-pro-max/data/motion.csv",
+        "src/ui-ux-pro-max/data/phosphor-icons-upstream.json",
+        "src/ui-ux-pro-max/data/products.csv",
+        "src/ui-ux-pro-max/data/react-performance.csv",
+        "src/ui-ux-pro-max/data/stacks/angular.csv",
+        "src/ui-ux-pro-max/data/stacks/astro.csv",
+        "src/ui-ux-pro-max/data/stacks/avalonia.csv",
+        "src/ui-ux-pro-max/data/stacks/flutter.csv",
+        "src/ui-ux-pro-max/data/stacks/html-tailwind.csv",
+        "src/ui-ux-pro-max/data/stacks/javafx.csv",
+        "src/ui-ux-pro-max/data/stacks/jetpack-compose.csv",
+        "src/ui-ux-pro-max/data/stacks/laravel.csv",
+        "src/ui-ux-pro-max/data/stacks/nextjs.csv",
+        "src/ui-ux-pro-max/data/stacks/nuxt-ui.csv",
+        "src/ui-ux-pro-max/data/stacks/nuxtjs.csv",
+        "src/ui-ux-pro-max/data/stacks/pyside6-qss.csv",
+        "src/ui-ux-pro-max/data/stacks/react-native.csv",
+        "src/ui-ux-pro-max/data/stacks/react.csv",
+        "src/ui-ux-pro-max/data/stacks/shadcn.csv",
+        "src/ui-ux-pro-max/data/stacks/svelte.csv",
+        "src/ui-ux-pro-max/data/stacks/swiftui.csv",
+        "src/ui-ux-pro-max/data/stacks/threejs.csv",
+        "src/ui-ux-pro-max/data/stacks/uno.csv",
+        "src/ui-ux-pro-max/data/stacks/uwp.csv",
+        "src/ui-ux-pro-max/data/stacks/vue.csv",
+        "src/ui-ux-pro-max/data/stacks/winui.csv",
+        "src/ui-ux-pro-max/data/stacks/wpf.csv",
+        "src/ui-ux-pro-max/data/styles.csv",
+        "src/ui-ux-pro-max/data/typography.csv",
+        "src/ui-ux-pro-max/data/ui-reasoning.csv",
+        "src/ui-ux-pro-max/data/ux-guidelines.csv"
+      ],
+      "receipt": "packages/tzaim/design/INTAKE.md"
+    },
+    {
+      "id": "github.com/artemnovitckii/claude-animation-skills",
+      "aliases": [
+        "claude-animation-skills"
+      ],
+      "revision": "86f70106c9aeae1334184467da5776c533ada3bc",
+      "state": "PARTIAL",
+      "covered": [
+        "skills/graph",
+        "skills/minimalistic-graphics",
+        "skills/dan-koe",
+        "skills/map-route",
+        "skills/breakdown",
+        "skills/kurzgesagt",
+        "skills/low-poly",
+        "skills/minecraft",
+        "skills/stick-figure",
+        "skills/zach-d-films",
+        "skills/zach-3d-films",
+        "kit/setup.sh",
+        "kit/words.py"
+      ],
+      "receipt": "experiments/animation-intake.md",
+      "provider_proofs": [
+        {
+          "slice": "",
+          "names": [
+            "Animation scene resource comparison"
+          ],
+          "revision": "86f70106c9aeae1334184467da5776c533ada3bc",
+          "scope": "Eight of ten source/candidate scene pairs rendered with observed frame-clock/decode checks; steps and science failed repeat-frame check. Same-input resource comparison only.",
+          "receipt": "experiments/animation-intake.md#picture-evidence",
+          "recorded_at": "2026-11-30T13:46:37Z",
+          "evidence_revision": "410bf7d20a956370bbc30aa42f675a6f4225b70e"
+        },
+        {
+          "slice": "skills/minimalistic-graphics",
+          "names": [
+            "Animation minimal motion forward replay"
+          ],
+          "revision": "86f70106c9aeae1334184467da5776c533ada3bc",
+          "scope": "Both arms passed canonical forward replay, frame clock and full decode; native nonmonotonic seek failed. Science remained failed.",
+          "receipt": "experiments/animation-intake.md#picture-evidence",
+          "recorded_at": "2026-11-30T13:56:00Z",
+          "evidence_revision": "78ef391375c89c94f4ee7d521bee439fa53a56e1"
+        },
+        {
+          "slice": "skills/stick-figure",
+          "names": [
+            "Animation local speech provider proof"
+          ],
+          "revision": "86f70106c9aeae1334184467da5776c533ada3bc",
+          "scope": "English Kokoro synthesis, Parakeet recognized fixture and word-start candidates, FFmpeg procedural tone mix with exact sample count and full decode. Not full narrative/audio parity.",
+          "receipt": "experiments/animation-intake.md#speech-evidence",
+          "recorded_at": "2026-11-30T14:17:11Z",
+          "evidence_revision": "a2550ef9c9c9581c5b7c86ff67a0c4a7628dc173"
+        }
+      ]
+    },
+    {
+      "id": "github.com/heygen-com/hyperframes",
+      "aliases": [
+        "HyperFrames",
+        "하이퍼프레임"
+      ],
+      "revision": "0ccc108ce30717ff36e1ec2ec925a71de3112bc2",
+      "state": "PARTIAL",
+      "covered": [
+        "skills/hyperframes/SKILL.md",
+        "skills/hyperframes/references/spec.md",
+        "skills/hyperframes/references/review.md",
+        "skills/hyperframes/references/types/explainer.md",
+        "skills/hyperframes/references/types/data.md",
+        "skills/reverse-any-video/SKILL.md"
+      ],
+      "receipt": "experiments/hyperframes-intake.md"
+    },
+    {
+      "id": "github.com/austinz21/cinematic-skills",
+      "aliases": [
+        "cinematic-skills"
+      ],
+      "revision": "0e5b3fe575740cd022d9ffdec7b7568684c885a5",
+      "state": "PARTIAL",
+      "covered": [
+        "skills/shot-director/SKILL.md",
+        "skills/shot-director/references/foundations.md",
+        "skills/shot-director/references/instructions.md",
+        "skills/shot-director/references/templates.md",
+        "skills/shot-director/references/cheat-sheets.md",
+        "skills/shot-director/references/time-and-space.md",
+        "skills/shot-director/references/review.md",
+        "skills/shot-director/references/depth-renderer.md",
+        "skills/still-to-film/SKILL.md",
+        "skills/still-to-film/references/depth-renderer.md",
+        "skills/still-to-film/references/pipeline.md",
+        "skills/still-to-film/references/pitfalls.md",
+        "skills/still-to-film/references/finishing.md",
+        "skills/still-to-film/references/blender-route.md",
+        "skills/still-to-film/references/footage-as-light.md",
+        "skills/still-to-film/assets/depthshot.js",
+        "skills/still-to-film/scripts/water_mask.py",
+        "skills/still-to-film/scripts/energy_mask.py",
+        "skills/still-to-film/scripts/make_starfield.py",
+        "skills/still-to-film/scripts/flash_check.py",
+        "skills/still-to-film/scripts/contact_sheet.py",
+        "skills/still-to-film/scripts/finish.py",
+        "skills/still-to-film/ROADMAP.md",
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "receipt": "packages/media/chain/animation/cinematic/README.md"
+    },
+    {
+      "id": "github.com/longbridge/gpui-kit",
+      "aliases": [
+        "GPUI Kit",
+        "gpui-kit"
+      ],
+      "revision": "ae40691abc68c01e8ccab83c1fc09fc98d1fdcb4",
+      "state": "PARTIAL",
+      "covered": [
+        "crates/base/src/virtual_list.rs",
+        "crates/base/src/resizable/mod.rs",
+        "crates/base/src/dock/layout/tree.rs",
+        "crates/base/src/dock/layout/edit.rs",
+        "crates/base/src/dock/layout/normalize.rs",
+        "crates/base/src/auto_scroll.rs",
+        "crates/base/src/motion/keyframes.rs",
+        "crates/base/src/motion/timing.rs",
+        "crates/base/src/value_mapping.rs",
+        "crates/base/src/otp_input.rs",
+        "crates/component/src/rating.rs"
+      ],
+      "receipt": "packages/tzaim/design/INTAKE.md"
+    },
+    {
+      "id": "github.com/zed-industries/zed",
+      "aliases": [
+        "Zed GPUI"
+      ],
+      "revision": "e09d1f018fca98faff8e8eb3c8beddf9d29e2231",
+      "state": "PARTIAL",
+      "covered": [
+        "crates/gpui/docs/contexts.md"
+      ],
+      "receipt": "packages/tzaim/design/INTAKE.md"
+    },
+    {
+      "id": "github.com/calesthio/generative-media-skills",
+      "aliases": [
+        "generative-media-skills"
+      ],
+      "revision": "8c85352d5d75d4dcbe58480bd138e37b9742bab1",
+      "state": "PARTIAL",
+      "covered": [
+        "README.md",
+        "SKILL_INDEX.md"
+      ],
+      "receipt": "experiments/generative-media-intake.md"
+    }
+  ]
+}

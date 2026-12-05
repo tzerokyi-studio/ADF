@@ -1,0 +1,42 @@
+{
+  "status": "reference-candidate",
+  "boundary": "On-demand source-linked domain facts and selected contract parameters; use existing decision, provider and proof owners. No separate genre preset or runtime. Partial entrypoint review, no parity claim.",
+  "records": {
+    "asset-continuity-management": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/governance-delivery/asset-continuity-management/SKILL.md",
+      "subject": "asset identity record",
+      "data": "asset ID, version/hash, source/rights, model/version/seed if observed, approved take, parent derivative/locale, entering/exiting state",
+      "consumer_boundary": "Reuse project asset state and Cacher; no second ledger."
+    },
+    "generated-media-qa": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/governance-delivery/generated-media-qa/SKILL.md",
+      "subject": "evidence and severity",
+      "data": "actual locator/timecode/region, observed defect, affected acceptance, explicit policy severity/disposition, authorized waiver reference",
+      "consumer_boundary": "Reuse existing report/mission gates, never use weighted score to hide mandatory failure."
+    },
+    "media-provenance-rights": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/governance-delivery/media-provenance-rights/SKILL.md",
+      "subject": "release scope",
+      "data": "asset hash/version, rights-holder permission and territory/channel/term, likeness/voice consent, actual signature validation if C2PA",
+      "consumer_boundary": "Signed metadata not proof of rights; preserve input/output scope."
+    },
+    "media-qc-delivery": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/governance-delivery/media-qc-delivery/SKILL.md",
+      "subject": "payload manifest",
+      "data": "expected paths/hash/bytes, exact required population, observed output decode and provider delivery status",
+      "consumer_boundary": "Use existing data movement/receipt and hash owners; manifest mismatch/missing distinct from uninspected population."
+    },
+    "reference-media-analysis": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/governance-delivery/reference-media-analysis/SKILL.md",
+      "subject": "functional extraction",
+      "data": "observed subject/layout/camera/time/contrast versus inferred mood; separate permissible function from copied identity/recognizable material",
+      "consumer_boundary": "Use existing reference-style-edit; source rights and observation not authorization to imitate."
+    },
+    "video-description-oversight": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/governance-delivery/video-description-oversight/SKILL.md",
+      "subject": "description repair",
+      "data": "asset/version/time range, precise observation/glossary, pre-description, timed finding replace/add/delete/reorder/qualify, post-description",
+      "consumer_boundary": "Reobserve affected aspect; keep uncertainty, don't equate production description with captions/audio description."
+    }
+  }
+}

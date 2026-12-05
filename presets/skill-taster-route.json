@@ -1,0 +1,24 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.skill-taster",
+  "rules": [
+    {
+      "when": "owner_disposition_contested_or_critique_requested",
+      "select": [
+        "preset.critic"
+      ]
+    },
+    {
+      "when": "intake_coverage_inspection_needed",
+      "select": [
+        "preset.skill-compliance"
+      ]
+    },
+    {
+      "when": "intake_closeout_checkpoint_needed",
+      "select": [
+        "preset.context-handoff"
+      ]
+    }
+  ]
+}

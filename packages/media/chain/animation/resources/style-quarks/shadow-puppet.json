@@ -1,0 +1,29 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "shadow-puppet",
+  "effect": "Translucent articulated silhouette",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/shadow-puppet/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Multiply hide transmission of overlapping pieces; open holes transmit light",
+    "Joint limbs to explicit pivots and hand targets; reuse existing IK",
+    "Combine independent lamp fields, cloth modulation and a bounded tone curve"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "inkOverprint"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "exposureShoulder"
+    }
+  ],
+  "acceptance": "Check cut holes, overlap darkening and joint/prop attachment.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

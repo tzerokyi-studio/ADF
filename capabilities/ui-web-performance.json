@@ -1,0 +1,174 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "ui-web-performance",
+  "entries": [
+    {
+      "id": "web-performance.async-schedule",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Schedule independent async work without waterfalls",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/web-performance.md#async-schedule"
+      },
+      "domain": "ui-web-performance"
+    },
+    {
+      "id": "web-performance.third-party-load",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Schedule noncritical third-party script delivery",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/web-performance.md#third-party-load"
+      },
+      "domain": "ui-web-performance"
+    },
+    {
+      "id": "web-performance.post-response",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Run authorized noncritical post-response work",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/web-performance.md#post-response"
+      },
+      "domain": "ui-web-performance"
+    },
+    {
+      "id": "web-performance.client-query-cache",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Deduplicate client query requests",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/web-performance.md#client-query-cache"
+      },
+      "domain": "ui-web-performance"
+    },
+    {
+      "id": "web-performance.shared-subscription",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Share one external subscription among consumers",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/web-performance.md#shared-subscription"
+      },
+      "domain": "ui-web-performance"
+    },
+    {
+      "id": "web-performance.retained-subtree",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Preserve hidden React subtree state while suspending effects",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/web-performance.md#retained-subtree"
+      },
+      "domain": "ui-web-performance"
+    },
+    {
+      "id": "web-performance.event-coalescing",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bound high-frequency event processing",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/web-performance.md#event-coalescing"
+      },
+      "domain": "ui-web-performance"
+    },
+    {
+      "id": "web-performance.dom-style-batch",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Apply coherent DOM style changes",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/web-performance.md#dom-style-batch"
+      },
+      "domain": "ui-web-performance"
+    },
+    {
+      "id": "web-performance.indexed-access",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Index repeated lookups by stable key",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/web-performance.md#indexed-access"
+      },
+      "domain": "ui-web-performance"
+    },
+    {
+      "id": "web-performance.memoized-computation",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Reuse pure computed results within valid scope",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/web-performance.md#memoized-computation"
+      },
+      "domain": "ui-web-performance"
+    },
+    {
+      "id": "web-performance.storage-read-cache",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Reuse scoped browser storage observation",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/web-performance.md#storage-read-cache"
+      },
+      "domain": "ui-web-performance"
+    },
+    {
+      "id": "web-performance.scan-reduction",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Reduce collection traversal cost",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/web-performance.md#scan-reduction"
+      },
+      "domain": "ui-web-performance"
+    },
+    {
+      "id": "web-performance.regex-reuse",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Reuse invariant regular expression safely",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/web-performance.md#regex-reuse"
+      },
+      "domain": "ui-web-performance"
+    },
+    {
+      "id": "web-performance.immutable-sort",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Sort collection without mutating authoritative input",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/web-performance.md#immutable-sort"
+      },
+      "domain": "ui-web-performance"
+    }
+  ]
+}

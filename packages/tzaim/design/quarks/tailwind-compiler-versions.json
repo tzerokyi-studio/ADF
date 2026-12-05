@@ -1,0 +1,15 @@
+{
+  "v3": {
+    "source": "content in tailwind.config",
+    "compiler": "JIT default",
+    "theme": "theme.extend",
+    "dark": "darkMode class or supported selector"
+  },
+  "v4": {
+    "source": "automatic detection / @source",
+    "utility": "@utility",
+    "theme": "@theme / @theme inline",
+    "dark": "@custom-variant dark when selector-controlled",
+    "gradient": "bg-linear-to-*"
+  }
+}

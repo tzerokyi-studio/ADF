@@ -1,0 +1,12 @@
+{
+  "schema": "adf/resume-connection@1",
+  "owner": "preset.resume-verification",
+  "atom": "analyze.batch-plan",
+  "input_schema": "adf/batch-plan@1",
+  "decisions": {
+    "NO_PENDING": "RETURN_SCOPED",
+    "UNKNOWN": "REOBSERVE_OR_REPLAN",
+    "SINGLE": "READY_UNITS_ONLY",
+    "SPLIT": "READY_UNITS_ONLY"
+  }
+}

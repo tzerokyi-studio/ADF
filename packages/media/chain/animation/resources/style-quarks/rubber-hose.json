@@ -1,0 +1,29 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "rubber-hose",
+  "effect": "Flexible line animation",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/rubber-hose/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Draw continuous curved limbs with round caps, union glove parts before outlines",
+    "Quantize character drawings independently of camera; keep outline in screen units",
+    "Apply damage, weave and flicker as separate output pass"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "steppedFrame"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "brushRibbon"
+    }
+  ],
+  "acceptance": "Check pose continuity, outline consistency, static background.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

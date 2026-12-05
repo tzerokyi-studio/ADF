@@ -1,0 +1,28 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "whiteboard",
+  "effect": "Ordered marker writing",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/whiteboard/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Build each marker mark from directional nib width and start/end pressure; multiply overlap on board",
+    "Reveal actual glyph stroke order when available; add stable old marks and optional surface sheen"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "brushRibbon"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "inkOverprint"
+    }
+  ],
+  "acceptance": "Check written symbol order, overlap and legibility.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

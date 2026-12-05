@@ -1,0 +1,32 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "firefly-pointillism",
+  "effect": "Particle focus and emissive motion",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/firefly-pointillism/STYLE.md",
+    "reviewed": "bounded excerpt of materials/rendering section"
+  },
+  "methods": [
+    "Bind particles to stable local geometry; split light energy across adjacent blur levels continuously",
+    "Sample motion analytically across shutter; suppress crossing streaks on wrap, suppress hidden internal outline points"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "lodWeights"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "exposureShoulder"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "shutterTimes"
+    }
+  ],
+  "acceptance": "Check stable particles, blur continuity and no wrap streak.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

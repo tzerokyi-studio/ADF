@@ -1,0 +1,299 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "ui-design",
+  "entries": [
+    {
+      "id": "analyze.axis-calibration",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Derive checked exact positive per-axis coordinate mapping and inverse from supplied anchors; no live geometry proof.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "tools/analyze/AXIS_CALIBRATION.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/axis_calibration.py",
+          "symbol": "calibrate"
+        }
+      ],
+      "domain": "ui-design"
+    },
+    {
+      "id": "analyze.token-unit-rescale",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Rescale known unsigned token units exactly with explicit remainder and uint256 bounds; no chain access.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "tools/analyze/TOKEN_UNITS.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/token_units.py",
+          "symbol": "rescale_units"
+        }
+      ],
+      "domain": "ui-design"
+    },
+    {
+      "id": "tzaim.rust-components",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Reuse existing typed native UI, material, motion and platform APIs; relocated build and admission pending.",
+      "entry": {
+        "label": "Rust adapter candidate",
+        "target": "packages/tzaim/rust/README.md"
+      },
+      "domain": "ui-design"
+    },
+    {
+      "id": "verify.tzaim-action-ownership",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Find duplicate visible UI command+effective-target controls; mandatory portable fixed-role batch compares independently scoped required roles/frames with supplied observations, rejects omissions and invalid faces; not a coverage collector.",
+      "entry": {
+        "label": "action contract",
+        "target": "packages/tzaim/README.md#visible-action-ownership"
+      },
+      "quarks": [
+        "packages/tzaim/rust/tools/ui_role_rules.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/tzaim/verify/action_ownership.py",
+          "symbol": "evaluate",
+          "scope": "Supplied frame uniqueness; not mandatory independent scope coverage"
+        },
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/tzaim/verify/action_ownership.py",
+          "symbol": "evaluate_batch",
+          "scope": "Mandatory portable independent fixed-role/frame scope"
+        },
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/tzaim/verify/action_ownership.py",
+          "symbol": "mission_with_fixed_ui",
+          "scope": "Compose T17 fixed-role result into its inherited mission condition; other UI acceptance remains separate"
+        }
+      ],
+      "domain": "ui-design"
+    },
+    {
+      "id": "verify.tzaim-geometry",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Check supplied layout, structural partitions, motion traces, masked rails and bounded clip geometry; not live rendering.",
+      "entry": {
+        "label": "geometry contract",
+        "target": "packages/tzaim/README.md#instant-geometry-capability-candidate"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/tzaim/verify/geometry.py",
+          "symbol": "evaluate",
+          "scope": "Supplied geometry and owner tokens; no actual capture or general UI acceptance"
+        }
+      ],
+      "quarks": [
+        "packages/tzaim/design/tokens.json"
+      ],
+      "domain": "ui-design"
+    },
+    {
+      "id": "verify.tzaim-ink-visibility",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Compare supplied required ink and observed visibility masks; no live capture, contrast or input verdict.",
+      "entry": {
+        "label": "candidate",
+        "target": "packages/tzaim/README.md#ink-visibility-and-composited-contrast-candidate"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/tzaim/verify/pixel_contrast.py",
+          "symbol": "assess_visibility",
+          "scope": "Explicitly scoped aligned required-ink and observed visibility masks; no capture or universal loss tolerance"
+        }
+      ],
+      "domain": "ui-design"
+    },
+    {
+      "id": "tzaim.design-contract",
+      "roles": [
+        "Analyze",
+        "Transform"
+      ],
+      "effect": "Resolve UI roles, affordances, command cues, tokens, component states, feedback and navigation/recovery contracts.",
+      "entry": {
+        "label": "Tzaim",
+        "target": "packages/tzaim/README.md"
+      },
+      "quarks": [
+        "packages/tzaim/design/tokens.json",
+        "packages/tzaim/design/quarks/declarative-loading-api.json",
+        "packages/tzaim/design/quarks/nuxt-ui-navigation-controls.json",
+        "packages/tzaim/design/quarks/nuxt-ui-data-controls.json"
+      ],
+      "domain": "ui-design"
+    },
+    {
+      "id": "preset.browser-runtime-proof",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Observe authorized real web browser behavior; separate mock/server evidence.",
+      "entry": {
+        "label": "recipe",
+        "target": "presets/browser-runtime-proof.md"
+      },
+      "route": {
+        "when": "applicable_telemetry_evidence_needed",
+        "select": [
+          "preset.telemetry-proof"
+        ]
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        }
+      ],
+      "domain": "ui-design"
+    },
+    {
+      "id": "tzaim.resource-lookup",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Find optional design references by exact key, literal discovery or explicit lexical ranking; no automatic adoption.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "packages/tzaim/design/RESOURCES.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/tzaim/design/resource_lookup.py",
+          "symbol": "lookup",
+          "scope": "Exact local resource key; read-only optional reference, not selection policy."
+        },
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/tzaim/design/resource_lookup.py",
+          "symbol": "discover",
+          "scope": "Bounded literal discovery, no ranking or automatic selection."
+        },
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/tzaim/design/resource_lookup.py",
+          "symbol": "ranked_discover",
+          "scope": "Rank selected reference names using explicit thresholds; no automatic adoption."
+        }
+      ],
+      "quarks": [
+        "packages/tzaim/design/quarks/palette-references.json",
+        "packages/tzaim/design/quarks/type-pairing-references.json",
+        "packages/tzaim/design/quarks/font-references.json",
+        "packages/tzaim/design/quarks/icon-references.json",
+        "packages/tzaim/design/quarks/icon-style-references.json",
+        "packages/tzaim/design/style-references.json",
+        "packages/tzaim/design/quarks/landing-references.json",
+        "packages/tzaim/design/product-references.json"
+      ],
+      "domain": "ui-design"
+    },
+    {
+      "id": "tzaim.palette-derive",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Derive explicit surface palette roles while retaining brand colors; report nominal pair contrast and unresolved ring.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "packages/tzaim/design/RESOURCES.md#explicit-palette-derivation"
+      },
+      "domain": "ui-design",
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/tzaim/design/palette_derive.py",
+          "symbol": "derive",
+          "scope": "Pure selected surface replacement and nominal opaque-pair checks; no token application."
+        }
+      ],
+      "quarks": [
+        "packages/tzaim/design/quarks/dark-surface-example.json",
+        "packages/tzaim/design/quarks/palette-references.json"
+      ]
+    },
+    {
+      "id": "tzaim.token-export",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Serialize explicitly selected design values to CSS custom properties and source-compatible token JSON without application.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "packages/tzaim/design/RESOURCES.md#explicit-token-export"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/tzaim/design/token_export.py",
+          "symbol": "export",
+          "scope": "Selected color/font/explicit CSS dimensions; legacy source-compatible JSON, not current DTCG validation."
+        }
+      ],
+      "domain": "ui-design"
+    },
+    {
+      "id": "tzaim.resource-preview",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Render an offline selected-token reference specimen with nominal contrast diagnostics; not target component proof.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "packages/tzaim/design/RESOURCES.md#reference-specimen"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/tzaim/design/resource_preview.py",
+          "symbol": "render",
+          "scope": "Pure escaped HTML specimen with selected palette, optional fonts and explicit locale/direction; no write or network."
+        }
+      ],
+      "domain": "ui-design"
+    }
+  ]
+}

@@ -1,0 +1,576 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "ui-winxaml",
+  "entries": [
+    {
+      "id": "winxaml.compiled-binding",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Compile XAML binding to typed source",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#compiled-binding"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.defer-element",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Defer construction of hidden XAML element",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#defer-element"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.phase-render",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Defer secondary item-template content",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#phase-render"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.role-control",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Construct native semantic control from selected toolkit",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#role-control"
+      },
+      "domain": "ui-winxaml",
+      "quarks": [
+        "packages/tzaim/design/quarks/winxaml-control-roles.json"
+      ]
+    },
+    {
+      "id": "winxaml.modal",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Open a safe owner-scoped XAML dialog",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#modal"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.theme-resource",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve live theme-dependent resources",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#theme-resource"
+      },
+      "domain": "ui-winxaml",
+      "quarks": [
+        "packages/tzaim/design/quarks/winxaml-theme-keys.json"
+      ]
+    },
+    {
+      "id": "winxaml.lightweight-style",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Override selected control style resource",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#lightweight-style"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.material-surface",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Choose native material by surface role",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#material-surface"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.frame-route",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Navigate a retained frame",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#frame-route"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.back-route",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Connect back request to actual route",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#back-route"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.activation-route",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Route supported external activation",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#activation-route"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.collection-realize",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bound collection realization to viewport",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#collection-realize"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.incremental-load",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Load additional data page on demand",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#incremental-load"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.collection-group",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind grouped collection",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#collection-group"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.ui-dispatch",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Marshal effect to actual XAML UI owner",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#ui-dispatch"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.adaptive-state",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Adapt native layout to available space",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#adaptive-state"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.accessible-semantics",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind semantic automation properties",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#accessible-semantics"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.key-navigation",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind keyboard or gamepad to canonical action",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#key-navigation"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.platform-proof",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Observe actual target accessibility and rendering",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#platform-proof"
+      },
+      "domain": "ui-winxaml",
+      "quarks": [
+        "packages/tzaim/design/quarks/winxaml-platform-proof.json"
+      ]
+    },
+    {
+      "id": "winxaml.visual-profile",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Measure native render and memory cost",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#visual-profile"
+      },
+      "domain": "ui-winxaml",
+      "quarks": [
+        "packages/tzaim/design/quarks/uno-profile-tools.json"
+      ]
+    },
+    {
+      "id": "winxaml.app-activation",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Initialize app from actual launch context",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#app-activation"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.single-instance",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Redirect secondary app activation",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#single-instance"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.state-save",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Persist owner state at actual lifecycle boundary",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#state-save"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.extended-execution",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Request supported background time",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#extended-execution"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.window-management",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Open and retain native secondary window",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#window-management"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.window-chrome",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind native titlebar drag surface",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#window-chrome"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.window-backdrop",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Set supported native window backdrop",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#window-backdrop"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.resources-merge",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Load shared XAML resources",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#resources-merge"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.package-app",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Select supported Windows app packaging",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#package-app"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.platform-service",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Isolate platform-dependent API behind owner interface",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#platform-service"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.toolkit-compatibility",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Resolve actual XAML API support",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#toolkit-compatibility"
+      },
+      "domain": "ui-winxaml",
+      "quarks": [
+        "packages/tzaim/design/quarks/winxaml-toolkit-identity.json"
+      ]
+    },
+    {
+      "id": "winxaml.platform-variant",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Select target-specific implementation",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#platform-variant"
+      },
+      "domain": "ui-winxaml",
+      "quarks": [
+        "packages/tzaim/design/quarks/uno-platform-variant.json"
+      ]
+    },
+    {
+      "id": "winxaml.renderer-target",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Select compatible Uno renderer and target",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#renderer-target"
+      },
+      "domain": "ui-winxaml",
+      "quarks": [
+        "packages/tzaim/design/quarks/uno-renderer-target.json"
+      ]
+    },
+    {
+      "id": "winxaml.target-build",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Configure selected platform build optimization",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#target-build"
+      },
+      "domain": "ui-winxaml",
+      "quarks": [
+        "packages/tzaim/design/quarks/uno-build-options.json"
+      ]
+    },
+    {
+      "id": "winxaml.hot-reload",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Refresh supported development XAML view",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#hot-reload"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.connected-motion",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Prepare and start shared-element transition",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#connected-motion"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.asset-generation",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Generate target icon assets",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#asset-generation"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.wasm-splash",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Keep startup status visible until real view ready",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#wasm-splash"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.browser-feature",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Gate browser-specific API by support",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#browser-feature"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.offline-cache",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Enable scoped offline web assets",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#offline-cache"
+      },
+      "domain": "ui-winxaml",
+      "quarks": [
+        "packages/tzaim/design/quarks/uno-pwa-manifest.json"
+      ]
+    },
+    {
+      "id": "winxaml.localize",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve user-facing localized strings",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#localize"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.text-scale",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Adapt native text to platform scaling",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#text-scale"
+      },
+      "domain": "ui-winxaml",
+      "quarks": [
+        "packages/tzaim/design/quarks/uno-text-resource.json"
+      ]
+    },
+    {
+      "id": "winxaml.structured-log",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Record structured diagnostics",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#structured-log"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.migration-choice",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Evaluate legacy UWP migration",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#migration-choice"
+      },
+      "domain": "ui-winxaml"
+    },
+    {
+      "id": "winxaml.scaffold-choice",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Choose compatible project scaffolding",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/winxaml.md#scaffold-choice"
+      },
+      "domain": "ui-winxaml"
+    }
+  ]
+}

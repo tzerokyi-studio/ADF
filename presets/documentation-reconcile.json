@@ -1,0 +1,18 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.documentation-reconcile",
+  "rules": [
+    {
+      "when": "committed_file_identity_needed",
+      "select": [
+        "verify.source-anchor"
+      ]
+    },
+    {
+      "when": "deterministic_integrity_required",
+      "select": [
+        "verify.docs-governance"
+      ]
+    }
+  ]
+}

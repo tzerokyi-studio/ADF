@@ -1,0 +1,78 @@
+{
+  "status": "reference-candidate",
+  "boundary": "On-demand source-linked domain facts and selected contract parameters; use existing decision, provider and proof owners. No separate genre preset or runtime. Partial entrypoint review, no parity claim.",
+  "records": {
+    "cinematic-shot-direction": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/creative-direction/cinematic-shot-direction/SKILL.md",
+      "subject": "scene geography",
+      "data": "subject/world axis, eyeline, movement axis, camera angle/lens and motivated axis crossing; define coverage by story beat",
+      "consumer_boundary": "Existing cinematic shot-design/camera Quarks; review adjacent frames and continuity."
+    },
+    "lighting-direction": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/creative-direction/lighting-direction/SKILL.md",
+      "subject": "repeatable physical lighting",
+      "data": "key/fill/back/practicals, direction/size, contrast/color temperature, motivated source and reflection placement",
+      "consumer_boundary": "Compare actual shot continuity, shadow and reflection; not fixed universal ratios."
+    },
+    "performance-direction": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/creative-direction/performance-direction/SKILL.md",
+      "subject": "playable performance",
+      "data": "objective, obstacle, action verb, emotional turn, blocking/gaze, voice emphasis and pauses",
+      "consumer_boundary": "Use pose/speech/rig owner; verify readable silhouette and intent, not constant animation."
+    },
+    "precise-video-description": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/creative-direction/precise-video-description/SKILL.md",
+      "subject": "five-aspect observation",
+      "data": "subject/action, scene/spatial relationships, camera/composition, lighting/appearance, temporal change; glossary separates frame-left from character-left and dolly from zoom",
+      "consumer_boundary": "Bind timestamped evidence and uncertainty; reuse existing observation owner."
+    },
+    "production-design-direction": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/creative-direction/production-design-direction/SKILL.md",
+      "subject": "production design constraints",
+      "data": "space/time/function, sets/props/materials/wardrobe/signage/palette and budget, locked continuity attributes",
+      "consumer_boundary": "Use project existing references; distinguish intentionally fictional design and factual claims."
+    },
+    "storyboard-previsualization": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/creative-direction/storyboard-previsualization/SKILL.md",
+      "subject": "previs fidelity",
+      "data": "thumbnail/board/animatic/metric proxy as needed, beat purpose, framing, camera and transition, shot-local timing",
+      "consumer_boundary": "Select actual approved board/guide frames; no full generation when a low-cost blockout suffices."
+    },
+    "visual-style-direction": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/creative-direction/visual-style-direction/SKILL.md",
+      "subject": "portable visual tokens",
+      "data": "palette roles, type behavior, layout grid, material/texture, light/lens, motion grammar, allowed variations",
+      "consumer_boundary": "Reuse OPUSCAR and Tzaim concrete style owner; use approved data not a new style registry."
+    },
+    "color-grading-finishing": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/post-production/color-grading-finishing/SKILL.md",
+      "subject": "grade boundary",
+      "data": "source encoding vs working/display transform, primary balance and match, creative look, separate SDR/HDR outputs",
+      "consumer_boundary": "Reuse existing color owner and active color-grade branch; no new LUT engine."
+    },
+    "editing-montage": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/post-production/editing-montage/SKILL.md",
+      "subject": "editorial decision",
+      "data": "shot function and source bound, continuity, contrast/match cut, J/L and beat grid",
+      "consumer_boundary": "Reuse existing editing/timebase and cinematic owners."
+    },
+    "motion-graphics-direction": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/post-production/motion-graphics-direction/SKILL.md",
+      "subject": "semantic timing",
+      "data": "primary message→support→hold, measured text and data scale, meaningful motion, intended final viewing size",
+      "consumer_boundary": "Reuse existing exact animation and Tzaim layout; no new easing engine."
+    },
+    "still-image-retouching-finishing": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/post-production/still-image-retouching-finishing/SKILL.md",
+      "subject": "nondestructive still finish",
+      "data": "RAW/rendered source, profile/ICC and target rendering intent, local masks, proof copy, permitted retouch and final variants",
+      "consumer_boundary": "Preserve original; distinguish documentary truth and color-critical product QA."
+    },
+    "title-kinetic-typography": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/post-production/title-kinetic-typography/SKILL.md",
+      "subject": "exact text and readable window",
+      "data": "approved spelling/locale, type hierarchy, semantic line breaks, backing separation, reveal/hold/exit",
+      "consumer_boundary": "Reuse existing glyph/font/OPUSCAR reading owner; verify actual frames."
+    }
+  }
+}

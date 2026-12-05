@@ -1,0 +1,78 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "ui-astro",
+  "entries": [
+    {
+      "id": "astro.content-collection",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve typed Astro content collection",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/astro.md#content-collection"
+      },
+      "domain": "ui-astro"
+    },
+    {
+      "id": "astro.critical-preload",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Preload measured critical web asset",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/astro.md#critical-preload"
+      },
+      "domain": "ui-astro"
+    },
+    {
+      "id": "astro.persisted-transition",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Preserve Astro element across route transitions",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/astro.md#persisted-transition"
+      },
+      "domain": "ui-astro"
+    },
+    {
+      "id": "astro.sitemap",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Generate canonical Astro sitemap",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/astro.md#sitemap"
+      },
+      "domain": "ui-astro"
+    },
+    {
+      "id": "astro.rss-feed",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Generate Astro RSS content feed",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/astro.md#rss-feed"
+      },
+      "domain": "ui-astro"
+    },
+    {
+      "id": "astro.markdown-pipeline",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Configure scoped Astro Markdown/MDX rendering",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/astro.md#markdown-pipeline"
+      },
+      "domain": "ui-astro"
+    }
+  ]
+}

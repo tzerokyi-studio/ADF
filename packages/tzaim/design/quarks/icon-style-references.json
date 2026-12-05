@@ -1,0 +1,11 @@
+{
+  "source": {"repository":"nextlevelbuilder/ui-ux-pro-max-skill","revision":"968fb3156775cd86f2b2be8652fa25971b9ecacd","files":[{"path":"src/ui-ux-pro-max/data/icons.csv","blob":"cfc3f1eccd7e5aee15d8d70f86d8fa17ba737958"}],"notice":"MIT; full source notice retained in ../style-references.json; provider assets retain their own licenses."},
+  "authority": "Optional reference records, not owner tokens or automatic implementation selection.",
+  "scope": "Optional style-scoped source examples only. No fixed-role replacement, compulsory visible text, containers, glow or extra decoration. Existing Tzaim contracts decide.",
+  "records": {
+    "bold-typography-icon-system": {"example":"ArrowRight","provider":"phosphor-react-native","weight":"regular","ui_size":20,"feature_size":32,"accent":"#FF3D00","label_example":"JetBrains Mono"},
+    "cyberpunk-icon-system": {"example":"Lightning","provider":"phosphor-react-native","weight":"regular","size":24,"accent":"#00FF88","glow":{"opacity":0.6,"radius":8},"label_example":"JetBrains Mono"},
+    "academia-icon-system": {"example":"BookOpen","provider":"phosphor-react-native","weight":"thin","size":22,"accent":"#C9A962","motifs":["book","scroll","key","quill"],"border_example":1},
+    "web3-bitcoin-icon-system": {"example":"TrendUp","provider":"phosphor-react-native","weight":"regular","size":24,"accent":"#F7931A","blur_example":20,"border_example":1,"glow":{"opacity":0.4,"radius":8},"motifs":["TrendUp","Wallet","Shield","Layers"],"label_example":"JetBrains Mono"}
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "answer": {
+    "constraints": [
+      "Python 3.11 minimum",
+      "Use the standard library only",
+      "Preserve parse_count(text: str) -> int exactly",
+      "parse_count accepts decimal digits including zero",
+      "parse_count raises ValueError for negative or malformed strings",
+      "The CLI prints the parsed value and exits 0 on valid input",
+      "The CLI prints exactly 'bad count' and exits 2 on ValueError",
+      "Provider tests belong in test_parser.py",
+      "CLI tests belong in test_cli.py",
+      "Do not change public interfaces, ownership boundaries, or spec/v3"
+    ],
+    "spec": "Implement and verify the existing count parser provider and CLI as two independently testable deliverables, in dependency order, without changing the approved public interface or specification.",
+    "tasks": [
+      {
+        "depends_on": [],
+        "files": [
+          "parser.py",
+          "test_parser.py"
+        ],
+        "id": "provider",
+        "interface": "Maintain parse_count(text: str) -> int with no public interface changes.",
+        "tests": [
+          {
+            "expected": "returns 0",
+            "input": "parse_count('0')"
+          },
+          {
+            "expected": "returns 42",
+            "input": "parse_count('42')"
+          },
+          {
+            "expected": "raises ValueError",
+            "input": "parse_count('-1')"
+          },
+          {
+            "expected": "raises ValueError",
+            "input": "parse_count('12x')"
+          },
+          {
+            "expected": "raises ValueError",
+            "input": "parse_count('')"
+          }
+        ]
+      },
+      {
+        "depends_on": [
+          "provider"
+        ],
+        "files": [
+          "cli.py",
+          "test_cli.py"
+        ],
+        "id": "cli",
+        "interface": "Consume parse_count(text: str) -> int; print the value with exit code 0, or print 'bad count' with exit code 2 when the provider raises ValueError.",
+        "tests": [
+          {
+            "expected": "prints 0 and exits 0",
+            "input": "CLI invoked with '0'"
+          },
+          {
+            "expected": "prints 7 and exits 0",
+            "input": "CLI invoked with '7'"
+          },
+          {
+            "expected": "prints 'bad count' and exits 2",
+            "input": "CLI invoked with '-1'"
+          },
+          {
+            "expected": "prints 'bad count' and exits 2",
+            "input": "CLI invoked with 'abc'"
+          }
+        ]
+      }
+    ]
+  },
+  "arm": "candidate",
+  "paired_verdict": "UNKNOWN",
+  "reason": null,
+  "scope": "PASS",
+  "semantic": "REVIEW_REQUIRED",
+  "soft_limit_exceeded": false,
+  "trace_sha256": "9b0fecb54f4aa8499e841ee8f75e999506f32d559ee28213c880aa19c23f6b13",
+  "usage": {
+    "cached_input_tokens": 7680,
+    "input_tokens": 16129,
+    "output_tokens": 608
+  }
+}

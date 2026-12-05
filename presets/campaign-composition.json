@@ -1,0 +1,36 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.campaign-composition",
+  "rules": [
+    {
+      "when": "approved_positioning_missing",
+      "select": [
+        "preset.brand-discovery"
+      ]
+    },
+    {
+      "when": "source_voice_effect_needed",
+      "select": [
+        "preset.source-voice-adaptation"
+      ]
+    },
+    {
+      "when": "consequential_owner_decision_missing",
+      "select": [
+        "preset.intent-clarification"
+      ]
+    },
+    {
+      "when": "dependent_output_path_unclear",
+      "select": [
+        "analyze.mission-path"
+      ]
+    },
+    {
+      "when": "changed_claim_impact_unclear",
+      "select": [
+        "analyze.change-impact"
+      ]
+    }
+  ]
+}

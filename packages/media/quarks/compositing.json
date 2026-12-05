@@ -1,0 +1,67 @@
+{
+  "status": "reference-candidate",
+  "sources": [
+    "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/post-production/vfx-compositing/SKILL.md"
+  ],
+  "recipes": {
+    "matte_roles": {
+      "roles": {
+        "core": "stable opaque body",
+        "edge": "fractional coverage for hair/blur/translucency",
+        "garbage": "exclude unwanted outside foreground",
+        "holdout": "protect wrongly removed inside region",
+        "occlusion": "retain plate objects in front"
+      },
+      "method": [
+        "Resolve straight vs premultiplied alpha and working color space before over.",
+        "For premultiplied over: C=F+(1-aF)*B and a=aF+(1-aF)*aB; for straight RGB premultiply once then convert only if consumer needs straight.",
+        "Use provider keying/roto/overlay, not a duplicate compositor.",
+        "Inspect intended backdrop and contrast test colors."
+      ],
+      "check": [
+        "fractional edge",
+        "no halo or double premultiplication",
+        "temporal matte stability",
+        "occluder order"
+      ]
+    },
+    "tracking": {
+      "selection": {
+        "planar": "flat screen, sign or patch; 2D point/planar tracking",
+        "camera_solve": "3D insertion with parallax or ground contact",
+        "object": "moving object under fixed camera"
+      },
+      "method": [
+        "Exclude independently moving subjects, reflections and overlays from camera solve.",
+        "If plate needs original shake, stabilize only for work then reapply motion.",
+        "For distorted lens use undistort-track-redistort as applicable."
+      ],
+      "check": [
+        "overlay grid throughout shot",
+        "acceleration/occlusion/extreme edges",
+        "ground contact and perspective"
+      ]
+    },
+    "plate_match": {
+      "order": [
+        "perspective and scale",
+        "occlusion/contact shadow/reflection",
+        "exposure/light and color",
+        "defocus/motion blur",
+        "grain/noise",
+        "delivery compression"
+      ],
+      "method": [
+        "Compare shadow direction with plate lighting.",
+        "Apply depth-specific atmosphere with occlusion, not flat fog when depth matters.",
+        "Add matching grain late; assess temporal behavior on repaired and untouched areas."
+      ],
+      "check": [
+        "matched hardest frames",
+        "no sliding contact",
+        "no pasted sharpness",
+        "decoded output"
+      ]
+    }
+  }
+}

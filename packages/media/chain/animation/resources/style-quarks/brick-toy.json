@@ -1,0 +1,24 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "brick-toy",
+  "effect": "Stud-aligned miniature construction",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/brick-toy/STYLE.md",
+    "reviewed": "bounded excerpt of materials/rendering section"
+  },
+  "methods": [
+    "Use consistent stud pitch and layer heights, snapped connectors and distinct matte/gloss materials",
+    "Use existing PBR lighting, bevel, contact AO and depth of field; retain visible placement order"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "circleOfConfusion"
+    }
+  ],
+  "acceptance": "Check stud alignment and assembly order.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

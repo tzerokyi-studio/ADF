@@ -1,0 +1,28 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "briefing-board",
+  "effect": "Sourced annotation board",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/briefing-board/STYLE.md",
+    "reviewed": "bounded excerpt of materials/rendering section"
+  },
+  "methods": [
+    "Separate board ink, printed images, raised magnets and labels with height-dependent shadow",
+    "Keep photo resolution adequate for accepted zoom; project technical lines from actual references"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "cameraPoint"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "brushRibbon"
+    }
+  ],
+  "acceptance": "Verify evidence provenance, source pixel density and text visibility.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

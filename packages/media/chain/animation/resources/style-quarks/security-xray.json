@@ -1,0 +1,25 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "security-xray",
+  "effect": "Transmission thickness visualization",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/security-xray/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "For illustrative closed solids accumulate positive path lengths per material from paired front/back intersections",
+    "Use two energy attenuation channels and a declared illustrative color mapping",
+    "Scan reveal from a spatial threshold; keep actual instrument data distinct from synthetic images"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "transmission"
+    }
+  ],
+  "acceptance": "Check closed geometry, nonnegative thickness and attenuation trend; not security screening advice.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

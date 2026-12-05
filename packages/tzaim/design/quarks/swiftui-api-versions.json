@@ -1,0 +1,15 @@
+{
+  "swiftui": {
+    "navigation": {
+      "NavigationStack": "iOS 16+",
+      "NavigationSplitView": "iOS 16+"
+    },
+    "observation": {
+      "Observable": "iOS 17+",
+      "Bindable": "iOS 17+"
+    },
+    "preview": {
+      "#Preview": "Xcode 15+"
+    }
+  }
+}

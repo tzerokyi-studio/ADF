@@ -1,0 +1,18 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.telemetry-proof",
+  "rules": [
+    {
+      "when": "checker_fault_probe_needed",
+      "select": [
+        "preset.verifier-sensitivity"
+      ]
+    },
+    {
+      "when": "comparable_series_identity_check_needed",
+      "select": [
+        "verify.keyed-rows"
+      ]
+    }
+  ]
+}

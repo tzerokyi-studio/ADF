@@ -1,0 +1,17 @@
+{
+  "schema": "adf/source-preflight@1",
+  "owner": "preset.skill-taster",
+  "quark": "experiments/source-intake.json",
+  "input": [
+    "source",
+    "slice",
+    "revision",
+    "reopen"
+  ],
+  "decisions": {
+    "SKIP": "REUSE_RECEIPT",
+    "NEW": "REVIEW_SCOPE",
+    "DELTA": "REVIEW_DELTA",
+    "UNKNOWN": "RESOLVE_SCOPE"
+  }
+}

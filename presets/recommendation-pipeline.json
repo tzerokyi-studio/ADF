@@ -1,0 +1,18 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.recommendation-pipeline",
+  "rules": [
+    {
+      "when": "population_inventory_missing",
+      "select": [
+        "observe.subject-inventory"
+      ]
+    },
+    {
+      "when": "declared_independent_batches_need_planning",
+      "select": [
+        "analyze.batch-plan"
+      ]
+    }
+  ]
+}

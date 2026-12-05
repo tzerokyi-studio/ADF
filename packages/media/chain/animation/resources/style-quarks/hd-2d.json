@@ -1,0 +1,28 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "hd-2d",
+  "effect": "World-density pixel art in 3D",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/hd-2d/STYLE.md",
+    "reviewed": "bounded excerpt of materials/rendering section"
+  },
+  "methods": [
+    "Anchor low-resolution textures to a consistent world texel density; use nearest sampling and quantized ramps",
+    "Light sprite fronts independently from backlights; isolate emitter masks; apply depth-aware focus using existing 3D provider"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "ditherBit"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "circleOfConfusion"
+    }
+  ],
+  "acceptance": "Check texture grid, sprite visibility and focus.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

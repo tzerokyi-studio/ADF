@@ -1,0 +1,48 @@
+{
+  "status": "historical-provider-reference-candidate",
+  "source_revision": "8c85352d5d75d4dcbe58480bd138e37b9742bab1",
+  "source_fact_date": "2026-07-10 snapshot; not current verification",
+  "boundary": "Independent on-demand provider records; no current model/price/availability claim, installation, credential, paid request or provider admission. Common authority, retry and output proof stay with existing ADF owners.",
+  "records": {
+    "meshy-3d": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/3d-generation/meshy-3d/SKILL.md",
+      "boundary": "Text-to-3D preview then refine; generation/texturing/remesh/rig distinct tasks; no manufacturing manifold guarantee."
+    },
+    "tencent-hunyuan3d": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/3d-generation/tencent-hunyuan3d/SKILL.md",
+      "boundary": "Shape then texture stages; local hardware and checkpoint license/territory differ from hosted commercial route."
+    },
+    "tripo-3d": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/3d-generation/tripo-3d/SKILL.md",
+      "boundary": "Task API generate then texture/remesh/rig; not measured CAD geometry."
+    },
+    "amazon-rekognition": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/image-understanding/amazon-rekognition/SKILL.md",
+      "boundary": "Feature-specific object/label/bounding-box observations; confidence and custom model scope; not generative visual reasoning."
+    },
+    "google-cloud-vision": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/image-understanding/google-cloud-vision/SKILL.md",
+      "boundary": "OCR/layout, labels, safe-search, polygons and image properties are feature-specific evidence; multimodal reasoning separate."
+    },
+    "deepmotion-animate-3d": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/motion-capture/deepmotion-animate-3d/SKILL.md",
+      "boundary": "Markerless video→motion, retarget full-body humanoid rig; smoothing trades jitter against exact gesture timing."
+    },
+    "move-ai-motion-capture": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/motion-capture/move-ai-motion-capture/SKILL.md",
+      "boundary": "Single vs multi-camera calibration/actor profiling; local enterprise processing distinct; verify contact/root/skeleton export."
+    },
+    "twelvelabs-video-understanding": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/video-understanding/twelvelabs-video-understanding/SKILL.md",
+      "boundary": "Index/search Marengo vs analyze/segment Pegasus; stale index version and requested source time range matter; reuse existing indexed clip owner."
+    },
+    "odyssey-interactive-video": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/world-models/odyssey-interactive-video/SKILL.md",
+      "boundary": "Interactive/viewable streams vs offline Simulate; rolling context drift not persistent scene graph."
+    },
+    "world-labs-marble": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/world-models/world-labs-marble/SKILL.md",
+      "boundary": "Novel-view spatial world vs editable geometry; Chisel layout, draft/final and export type affect downstream collision/editability."
+    }
+  }
+}

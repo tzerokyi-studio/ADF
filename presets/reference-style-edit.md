@@ -1,0 +1,31 @@
+# Reference Style Edit (木) — preset.reference-style-edit (experimental candidate)
+
+**Trigger:** capture measurable style from authorized reference footage for repeatable application to other footage, or apply an already validated reference style. Not a generic trim, prompt-only generation, or approval to copy protected assets. **Input:** authorized reference identity/genre, accepted measurable style dimensions and source/output obligations, available local takes or separately authorized generation, provider and acceptance boundary. **Return:** versioned reference measurements with scope, applied artifact or blocked effect, actual comparison and unresolved conditions; editable handoff only where required and verified.
+
+Select unmet effects only:
+
+| Role | Composition / existing owner |
+| --- | --- |
+| 水 | Observe the actual reference media and selected scope under [media-edit-proof](media-edit-proof.md). Establish clocks, relevant color interpretation and reference identity; choose representative material and explicitly separate interface furniture from footage where needed. Do not treat unobserved style as measured. |
+| 金 | Distill the requested cadence/color or other supported properties, including observed distributions, not only averages or prose. Keep the source identity, measurement methods, genre and missing values with the reusable artifact. Reuse a validated existing artifact without re-measurement when its dependencies and scope still hold. |
+| 金 | Apply the accepted measurements to a feasible edit plan using the target footage's actual boundaries and clock. For local material, select the existing provider route. For generation, separately establish current supported parameters, authority, budget and feasible take lengths under [INTEGRATION](../INTEGRATION.md); consider grouping adjacent shots within an authorized take when the shot intent allows. No automatic paid generation or retry. |
+| 火/土 | Invoke [media-edit-proof](media-edit-proof.md) for the actual transform, retention and evidence. Compare decoded output against reference-derived obligations as well as source preservation; visible cuts differ from mere timeline boundaries. Measure applicable color/clipping conditions independently. Missing measurements or incompatible content/clock stay UNKNOWN or FAIL as appropriate; do not silently pad, duplicate or round a required exact runtime. |
+| 木 | Preserve the accepted scoped style artifact for another eligible mission. Keep render, editable project handoff, native reopen and creative acceptance separate; reuse existing durable-state and delivery obligations when requested. |
+
+## Reference grammar and editable reconstruction (unadmitted candidates)
+
+For a new topic in a reference's style, extend the existing measurement only where requested: observe shot-length distribution, transition and entrance/exit behavior, typography and palette roles, composition, camera movement, visual material, text visibility and audio rhythm. Distinguish observations, inferred parameters and unavailable evidence. Transfer the grammar, not the reference's content, protected assets, presenter identity or voice. Preserve target-specific factual inputs and compare representative target frames against the selected grammar; no automatic template purchase or remote generation.
+
+For an authorized reconstruction of a particular video, use the existing observation and edit-proof owners, not a mandatory style-transfer path. Bind actual source geometry, presentation timestamps, frame rate and extent; inspect consecutive decoded frames at candidate cuts and within regions where text/graphics appear, change or disappear. Distinguish hard changes, movement and composited transitions. Measure rendered glyph ink boxes, positions, backdrop samples, caption switch frames and motion trajectories where consequential; estimate only where measurement is unavailable and mark the approximation. Caption appearance may differ from speech timestamps. Partition into independently editable text/graphics, permitted raster/media assets and sound; distinguish rebuilt elements from retained assets and unrecoverable/flattened effects. Do not count whole-frame playback as reconstruction. Author using an existing renderer and the Media editable handoff, compare actual decoded boundaries and selected regions against source with declared tolerances, and verify reopenability if required. Retain unknown or impossible elements as residual; full pixel fidelity, automatic layer recovery and native editable handoff require independent proof. Preserve the authorized source audio where required and feasible, not a synthetic imitation.
+
+[Source scope and open proof](../experiments/hyperframes-intake.md).
+
+
+
+The bounded [reference-to-two-edits fixture](../packages/media/test_taste_chain.py) measures three distinct lengths and a relative RGB offset from actual decoded synthetic footage, applies those measurements twice with existing FFmpeg selection and LUT operations and verifies output clocks and full raster identity. Uniform static content is an adverse case for visible cadence. Offline take-budget comparison uses hypothetical accepted integer durations, not a live provider price or capability. No general scene detector, Lab/LUT parity, style-pack storage implementation, native project interchange, artistic quality, independent routing or cost gain established. Keep this candidate opt-in pending the existing [composition preservation test](../COMPOSITION.md#프리셋-보존-판단--조합-자체의-가치).
+
+For requested editable handoff or color-clipping obligations, reuse the [scoped media routes](../packages/media/README.md#editable-handoff-and-grade-loss-boundary); neither valid serialized timing nor a bounded final RGB value proves a native editor accepted the edit or a grade avoided clipping.
+
+For a persisted look and measured overlay, use the [scoped provider checks](../packages/media/README.md#scene-observations-durable-look-assets-and-audio-output). Reuse depends on actual asset/reference identity and applicable measurement scope; a baked LUT alone is not evidence of general style fidelity.
+
+For specifically requested music-synchronized cuts, reuse the [beat grid evidence route](../packages/media/README.md#beat-synchronized-edit-and-native-audio-checkpoint) rather than applying fixed genre/tempo defaults.

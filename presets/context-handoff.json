@@ -1,0 +1,78 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.context-handoff",
+  "rules": [
+    {
+      "when": "change_since_checkpoint",
+      "select": [
+        "analyze.change-impact"
+      ]
+    },
+    {
+      "when": "trusted_local_git_delta_needed",
+      "select": [
+        "observe.git-delta"
+      ]
+    },
+    {
+      "when": "cross_revision_proof",
+      "select": [
+        "preset.rebase-evidence"
+      ]
+    },
+    {
+      "when": "coverage_unclear",
+      "select": [
+        "analyze.subject-map"
+      ]
+    },
+    {
+      "when": "same_snapshot_checks_needed",
+      "select": [
+        "preset.resume-verification"
+      ]
+    },
+    {
+      "when": "next_effect_unclear",
+      "select": [
+        "analyze.mission-path"
+      ]
+    },
+    {
+      "when": "trusted_local_history_needed",
+      "select": [
+        "observe.git-history"
+      ]
+    },
+    {
+      "when": "trusted_local_branch_inventory_needed",
+      "select": [
+        "observe.git-branches"
+      ]
+    },
+    {
+      "when": "trusted_local_pinned_object_needed",
+      "select": [
+        "observe.git-object"
+      ]
+    },
+    {
+      "when": "remote_repository_observation_needed",
+      "select": [
+        "observe.github-repository"
+      ]
+    },
+    {
+      "when": "remote_pr_state_needed",
+      "select": [
+        "observe.github-pr-state"
+      ]
+    },
+    {
+      "when": "remote_actions_observation_needed",
+      "select": [
+        "observe.github-actions"
+      ]
+    }
+  ]
+}

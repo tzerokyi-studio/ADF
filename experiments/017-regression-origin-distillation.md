@@ -1,0 +1,21 @@
+# Distillation 015 — regression origin and causal repair
+
+Base ADF: 2fed7419920f3140e7ba8783c0dc1affd2a3857c. Source slices reviewed at pinned revisions; upstream code not copied or installed.
+
+| Source | Effect / disposition |
+| --- | --- |
+| [Addy debugging and error recovery](https://github.com/addyosmani/agent-skills/blob/e997ac5b9a74eab332d5e9793bb38a38c8cfdd74/skills/debugging-and-error-recovery/SKILL.md) (a078674507959e787e0bc031aaf65fa919382375) | Reproduce, localize by bisection, reduce, repair cause, guard and verify. Existing ADF feedback owns failure classification and repair scope; extract the reusable historical localization/causal replay composition. Production triage, observability and general recovery remain separate. |
+| [Addy Git workflow](https://github.com/addyosmani/agent-skills/blob/e997ac5b9a74eab332d5e9793bb38a38c8cfdd74/skills/git-workflow-and-versioning/SKILL.md) (0cf257bcc172a0b508f5696352c8b4fa516c65b6) | Native Git bisect, isolated checkout, commit/diff evidence and restoration. Reuse existing Git, not a wrapper or new node. Branch/release policy is not adopted here. |
+| [Pstack fix root causes](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/principle-fix-root-causes/SKILL.md) (b5e41168eb5944f583cf1d225e39552a48473dfe) | Locate the first wrong decision, verify the causal mechanism and repair it rather than hiding the symptom. A unique historical transition alone is not causal proof; replay the actual code with the same known-answer probe. Wider pattern audit and permanent production signals remain owner-specific. |
+
+Existing FEEDBACK.md already owns reproduce/repair/recheck and the kernel distinguishes FAIL from UNKNOWN. Existing premise-recovery handles repeated failed fixes; blast-radius handles downstream safety; verifier-sensitivity establishes detection by the verifier. None narrows a historical interval and validates its transition. Preserve this distinct multi-step recipe as preset.regression-origin; no new executable capability, runner, schema, kernel instruction or external dependency. The probe is an experiment, not a general product runner.
+
+## Actual local verification
+
+Python 3.13.5 / Git 2.47.3. Direct local clone could not resolve github.com; all ADF/source contract reads were through the GitHub connector at pinned revisions. The new self-contained fixture uses only actual local Git and Python subprocesses on its own temporary repositories. No existing production tool bytes were changed or needed. Trusted known-answer probe resides outside the tested history, so the historical change cannot replace its expected output.
+
+- 17 commits, one monotone behavioral regression (normalization stopped case-folding at step 7); unrelated file changes at every commit. Endpoint observations 0 and 1; native bisect returned 0 with four good/bad classification lines in its log and the exact inserted bad commit, observed temporary SHA 308519b57d41869450d3396eb612a53ae460d961. Reset restored original tip; direct adjacent replays returned 0/1. The product diff showed the removed case-folding operation; same probe returned 1 at the tip and 0 after restoring the operation in a new fixture commit. Final status clean.
+- Three-commit history with unavailable middle revision: actual probe exit 125. Native bisect exited 2 and reported both the skipped revision and known bad tip as possible first bad commits. No unique origin; reset restored the clean original tip.
+- Both unittest methods passed in 9.600 s. Exact fixture blob: 2cfe15169f049467b68ccd5fbff6dd1af74182e7. Reproduce from ADF root: `python3 experiments/fixtures/regression_origin_probe.py`. Temporary fixture commit IDs change between runs.
+
+The fixture's property is a particular wrong return value; exceptions during its product call are treated as unavailable, not silently promoted to that specific failure. A general probe requires explicit error normalization (including crashes and timeouts) and isolation. No general runner was built. No claim about nonmonotone or merge histories, flaky tests, actual ADF product regressions, full regression suite, remote CI, independent agent routing or complete upstream-skill parity. Candidate with scoped behavioral evidence.

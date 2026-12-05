@@ -1,0 +1,62 @@
+{
+  "schema": "adf/skill-parity@1",
+  "contract": {
+    "source_sha256": "946ddb47e9878b1ced851324d5ff208ef4b319b0076147d1e04ce3ed4c7886e3",
+    "candidate_sha256": "98e285e152fbeeddf91b2765644afec7f065de556204f49032499169c8681d09",
+    "environment_sha256": "d14990bba5b500055affda6f112709439908da626a0f9f0d71d6cc6ebca92357",
+    "grader_sha256": "11a5089f2eccd35c24d06d98fb8ca58cc06bd79f044bfd31bcef19dcba6a31b4",
+    "required_effects": [
+      "abfs.regular-declared-observed-difference"
+    ],
+    "cases": [
+      {
+        "id": "footprints",
+        "task_sha256": "f792b49e02352bb19a4a730e563eef49d5d462412ddb46096659d37195ee4436",
+        "trials": 1,
+        "criteria": [
+          {
+            "id": "known-answer",
+            "effect": "abfs.regular-declared-observed-difference",
+            "requirement": "all frozen finite outputs equal independent known answers"
+          }
+        ]
+      }
+    ]
+  },
+  "observations": [
+    {
+      "case": "footprints",
+      "trial": 1,
+      "arm": "source",
+      "contract_sha256": "4ce6eb4fc5960a4e452a02c598a099023c01563d3010fcadf620bb3c71c92425",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/2/footprints/source",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-footprints-source",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION footprints source"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "footprints",
+      "trial": 1,
+      "arm": "candidate",
+      "contract_sha256": "4ce6eb4fc5960a4e452a02c598a099023c01563d3010fcadf620bb3c71c92425",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/2/footprints/candidate",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-footprints-candidate",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION footprints candidate"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schema": "adf/skill-parity@1",
+  "contract": {
+    "source_sha256": "d5468c3270852b296fc9a48ba26346c0201362226b26d8c7ac0937ba4f92d578",
+    "candidate_sha256": "be1375ecdaa555551d92bd1d8075b030072ecbc72d0640019e71f6ca0ee1ec1b",
+    "environment_sha256": "d14990bba5b500055affda6f112709439908da626a0f9f0d71d6cc6ebca92357",
+    "grader_sha256": "38869d59d44dc30eba7c5e39b0dc4e9607e79950efb2785b61102584fd7c3c90",
+    "required_effects": [
+      "abfs.unchanged-subtree-pruning"
+    ],
+    "cases": [
+      {
+        "id": "tree-pruning",
+        "task_sha256": "5a0495eb29757f4bc1755f3ff7db9433bf32148a9b9413724485155acf41d379",
+        "trials": 1,
+        "criteria": [
+          {
+            "id": "known-answer",
+            "effect": "abfs.unchanged-subtree-pruning",
+            "requirement": "finite outputs equal independently established answers"
+          }
+        ]
+      }
+    ]
+  },
+  "observations": [
+    {
+      "case": "tree-pruning",
+      "trial": 1,
+      "arm": "source",
+      "contract_sha256": "107b92e6528f0b61e709806bcd6f94b497c2ab8d06d0c2b84b970d463715589a",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/tree-pruning/source",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-tree-pruning-source",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION tree-pruning source"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "tree-pruning",
+      "trial": 1,
+      "arm": "candidate",
+      "contract_sha256": "107b92e6528f0b61e709806bcd6f94b497c2ab8d06d0c2b84b970d463715589a",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/tree-pruning/candidate",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-tree-pruning-candidate",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION tree-pruning candidate"
+          ]
+        }
+      ]
+    }
+  ]
+}

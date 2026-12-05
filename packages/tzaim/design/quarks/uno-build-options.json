@@ -1,0 +1,14 @@
+{
+  "uno": {
+    "wasm_trim": "WasmShellILLinkerEnabled",
+    "wasm_aot": {
+      "property": "WasmShellMonoRuntimeExecutionMode",
+      "example": "InterpreterAndAOT"
+    },
+    "desktop_aot": {
+      "property": "PublishAot",
+      "example": true,
+      "configuration": "Release"
+    }
+  }
+}

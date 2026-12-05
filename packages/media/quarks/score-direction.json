@@ -1,0 +1,69 @@
+{
+  "status": "reference-candidate",
+  "sources": [
+    "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/audio-craft/music-supervision-scoring/SKILL.md",
+    "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/audio-craft/audio-mixing-mastering/SKILL.md",
+    "https://github.com/langchain-ai/design-agent/blob/20c44326aa18e4d65e03c5e195432fca5a087e7e/skills/sound/scripts/score-video.mjs"
+  ],
+  "recipes": {
+    "cue_function": {
+      "fields": [
+        "stable cue identity",
+        "in/out on output clock",
+        "dramatic job",
+        "sync point",
+        "emotional change",
+        "rights and edit status",
+        "stem/loop/handles"
+      ],
+      "method": [
+        "Score narrative changes rather than every cut.",
+        "Describe tempo, density, instruments and contour rather than asking for an imitation of a named recording.",
+        "Use composition and recording clearance separately where applicable; do not assume platform-library portability."
+      ]
+    },
+    "bed_automation": {
+      "intent_modes": {
+        "riser/swell": "under cue",
+        "transition/hero/flash": "before event",
+        "shimmer/chime/reveal": "under cue plus optional lead",
+        "signature/logo/sting": "under cue plus optional lead",
+        "speech": "under accepted voice window"
+      },
+      "method": [
+        "Supply explicit lead, depth in dB, attack and release to sound_edit.cue_ducks.",
+        "Use sound_edit.bed_gain with the strongest concurrent reduction; source automation constants are not universal.",
+        "Existing mix and mux consume the accepted gain and output plan."
+      ],
+      "check": [
+        "unmapped intent stays unresolved",
+        "sample-clock alignment",
+        "listen for pumping and masking",
+        "remeasure encoded output"
+      ]
+    },
+    "loudness_measure": {
+      "provider": "FFmpeg loudnorm or ebur128",
+      "example_argv": [
+        "ffmpeg",
+        "-nostdin",
+        "-i",
+        "APPROVED_INPUT",
+        "-map",
+        "0:a:0",
+        "-af",
+        "loudnorm=print_format=json",
+        "-f",
+        "null",
+        "-"
+      ],
+      "optional": "dual_mono=true only for intended dual-mono playback; measure decoded delivery again",
+      "check": [
+        "input_i and input_tp not output_i/output_tp",
+        "missing stream or nonfinite/silence not PASS",
+        "explicit target tolerance and true peak ceiling",
+        "momentary measurement for short cue versus integrated for program"
+      ]
+    }
+  }
+}

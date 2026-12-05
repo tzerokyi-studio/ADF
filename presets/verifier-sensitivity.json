@@ -1,0 +1,18 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.verifier-sensitivity",
+  "rules": [
+    {
+      "when": "committed_verifier_identity_needed",
+      "select": [
+        "verify.source-anchor"
+      ]
+    },
+    {
+      "when": "relevant_change_observation_needed",
+      "select": [
+        "observe.git-delta"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "dark-documentary",
+  "effect": "Analytic scanning reconstruction",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/dark-documentary/STYLE.md",
+    "reviewed": "bounded excerpt of materials/rendering section"
+  },
+  "methods": [
+    "Use one world scan plane shared by material layers, with separate bright front and aging trails",
+    "Use real or explicitly schematic geometry; keep scan and projected contours independent of render history"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "scanEnvelope"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "planeSide"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "afterglow"
+    }
+  ],
+  "acceptance": "Check scan crossing time and data labels.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

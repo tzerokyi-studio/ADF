@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Tzaim Playground</title>
+<style>
+html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#17191e;color:#e6eaf2;font-family:system-ui,sans-serif}
+canvas{display:block;width:100%;height:100%;touch-action:none;outline:none}
+#status{position:absolute;inset:0;display:grid;place-content:center;padding:24px;text-align:center;pointer-events:none}
+#status[hidden]{display:none}
+</style>
+</head>
+<body>
+<canvas id="tzaim_canvas" aria-label="Tzaim Rust component gallery"></canvas>
+<div id="status" role="status">짜임 Playground · Rust/WASM 로딩 중…</div>
+<noscript>JavaScript와 WebAssembly가 필요합니다.</noscript>
+<script type="module">
+import init from './gallery.js';
+try { await init(); }
+catch(error) { document.getElementById('status').textContent = 'WASM loading failed: ' + error; }
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "schema": "adf/github-job@1",
+  "repository": "tzerokyi-studio/tzaim",
+  "workflow_path": ".github/workflows/verify.yml",
+  "workflow_id": 419595095,
+  "workflow_blob": "9510a282af9d24e036e3c918ab5c2bc8cc46d63b",
+  "event": "pull_request",
+  "job": "native",
+  "checkout_step": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+  "verify_step": "Format or verify exact revision",
+  "scope": "tzaim/native-linux/1.99.1/workspace-all-targets-all-features/lib-tests/gallery-window-builds",
+  "script_group_start": "##[group]Run set -euo pipefail",
+  "script_sha256": "8d12fadbe0940388db8dc18f99a7239825b8599a3961f11f828f9d510dbe88e5",
+  "revision_prefix": "TZ_REVISION=",
+  "pass_prefix": "TZ_NATIVE_PASS revision=",
+  "reject_markers": [
+    "TZ_FORMAT_LOCK_ONLY"
+  ],
+  "gates": [
+    "rust.fmt",
+    "rust.clippy",
+    "rust.test",
+    "rust.build",
+    "tzaim.audit-tests",
+    "tzaim.window-no-default-features"
+  ]
+}

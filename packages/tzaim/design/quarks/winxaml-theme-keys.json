@@ -1,0 +1,14 @@
+{
+  "winui": {
+    "surface": "CardBackgroundFillColorDefaultBrush",
+    "text": "TextFillColorPrimaryBrush",
+    "acrylic": "AcrylicInAppFillColorDefaultBrush"
+  },
+  "uwp": {
+    "text": "SystemControlForegroundBaseHighBrush",
+    "acrylic": "SystemControlAcrylicWindowBrush"
+  },
+  "uno": {
+    "surface": "ApplicationPageBackgroundThemeBrush"
+  }
+}

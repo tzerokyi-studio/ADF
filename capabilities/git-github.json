@@ -1,0 +1,558 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "git-github",
+  "entries": [
+    {
+      "id": "observe.git-delta",
+      "roles": [
+        "Explore"
+      ],
+      "effect": "Observe exact local Git or approved file-snapshot change scope; typed local handoff, no impact or CI verdict.",
+      "entry": {
+        "label": "contract",
+        "target": "tools/verify/GIT_DELTA.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "cli",
+          "path": "tools/verify/git_delta.py",
+          "symbol": "main",
+          "argv": [
+            "python3",
+            "tools/verify/git_delta.py"
+          ]
+        },
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/verify/git_delta.py",
+          "symbol": "observe_tracked_content",
+          "scope": "Approved tracked regular file content at observed local HEAD; stable trusted checkout; not CI, mode, index or full worktree evidence"
+        }
+      ],
+      "domain": "git-github"
+    },
+    {
+      "id": "transform.advance-ref",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Reconcile an authorized local bare Git fast-forward by exact expected and desired ref.",
+      "entry": {
+        "label": "contract",
+        "target": "tools/transform/ADVANCE_REF.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "cli",
+          "path": "tools/transform/advance_ref.py",
+          "symbol": "main",
+          "argv": [
+            "python3",
+            "-m",
+            "tools.transform.advance_ref"
+          ]
+        }
+      ],
+      "domain": "git-github"
+    },
+    {
+      "id": "preset.rebase-evidence",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Assess whether specific evidence survives changed revision/patch under policy.",
+      "entry": {
+        "label": "recipe",
+        "target": "presets/rebase-evidence.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "rebase_reuse",
+          "scope": "Evaluate eligibility of a single authentic prior PASS across exact observed immutable revision/footprint identities, approved contract and unchanged method/environment; no new evidence receipt or mutation permission"
+        }
+      ],
+      "domain": "git-github"
+    },
+    {
+      "id": "observe.git-branches",
+      "roles": [
+        "Explore"
+      ],
+      "effect": "Query bounded local/tracking branch refs and commit containment.",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/verify/GIT_QUERY.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/verify/git_query.py",
+          "symbol": "branches"
+        }
+      ],
+      "domain": "git-github"
+    },
+    {
+      "id": "observe.git-history",
+      "roles": [
+        "Explore"
+      ],
+      "effect": "Query bounded pinned commit history (git log) with optional literal path and date filters.",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/verify/GIT_QUERY.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/verify/git_query.py",
+          "symbol": "history"
+        }
+      ],
+      "domain": "git-github"
+    },
+    {
+      "id": "observe.git-status",
+      "roles": [
+        "Explore"
+      ],
+      "effect": "Observe local Git index/worktree status with explicit freshness and hidden-entry limits.",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/verify/GIT_QUERY.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/verify/git_query.py",
+          "symbol": "status"
+        }
+      ],
+      "domain": "git-github"
+    },
+    {
+      "id": "observe.git-patch",
+      "roles": [
+        "Explore"
+      ],
+      "effect": "Query bounded native Git diff patches: staged, unstaged, worktree or committed range.",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/verify/GIT_QUERY.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/verify/git_query.py",
+          "symbol": "patch"
+        }
+      ],
+      "domain": "git-github"
+    },
+    {
+      "id": "observe.git-object",
+      "roles": [
+        "Explore"
+      ],
+      "effect": "Query a pinned Git commit, exact text blob or tree (git show).",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/verify/GIT_QUERY.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/verify/git_query.py",
+          "symbol": "show"
+        }
+      ],
+      "domain": "git-github"
+    },
+    {
+      "id": "observe.git-remotes",
+      "roles": [
+        "Explore"
+      ],
+      "effect": "Query local Git remote names; withhold URL values.",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/verify/GIT_QUERY.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/verify/git_query.py",
+          "symbol": "remotes"
+        }
+      ],
+      "domain": "git-github"
+    },
+    {
+      "id": "transform.git-stage",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Stage authorized exact Git file paths in a trusted worktree (git add).",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/transform/GIT_CHANGE.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/transform/git_change.py",
+          "symbol": "stage"
+        }
+      ],
+      "domain": "git-github"
+    },
+    {
+      "id": "transform.git-unstage",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Unstage selected exact Git paths without resetting worktree files.",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/transform/GIT_CHANGE.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/transform/git_change.py",
+          "symbol": "unstage"
+        }
+      ],
+      "domain": "git-github"
+    },
+    {
+      "id": "transform.git-commit",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Commit exact approved staged Git path set and observe parent/tree.",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/transform/GIT_CHANGE.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/transform/git_change.py",
+          "symbol": "commit"
+        }
+      ],
+      "domain": "git-github"
+    },
+    {
+      "id": "transform.git-create-branch",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Create a local Git branch at an approved exact commit, without overwrite.",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/transform/GIT_CHANGE.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/transform/git_change.py",
+          "symbol": "create_branch"
+        }
+      ],
+      "domain": "git-github"
+    },
+    {
+      "id": "transform.git-switch",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Switch clean Git worktree to an approved pinned local branch (checkout).",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/transform/GIT_CHANGE.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/transform/git_change.py",
+          "symbol": "switch"
+        }
+      ],
+      "domain": "git-github"
+    },
+    {
+      "id": "transform.git-merge-ff",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Merge a pinned fast-forward into an approved clean current Git branch.",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/transform/GIT_CHANGE.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/transform/git_change.py",
+          "symbol": "merge_ff"
+        }
+      ],
+      "domain": "git-github"
+    },
+    {
+      "id": "observe.github-pr-review",
+      "roles": [
+        "Explore"
+      ],
+      "effect": "Read GitHub pull request review threads, current/original diff coordinates, reviews and comment identities.",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/verify/GITHUB_QUERY.md#pull-request-review"
+      },
+      "domain": "git-github"
+    },
+    {
+      "id": "transform.github-pr-review",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Submit scoped GitHub pull request review with pending review ownership, pinned head and inline comments.",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/verify/GITHUB_QUERY.md#pull-request-review"
+      },
+      "domain": "git-github"
+    },
+    {
+      "id": "transform.github-issue-lifecycle",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Create or change GitHub issues with duplicate search, supported type and explicit closure reason.",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/verify/GITHUB_QUERY.md#issue-lifecycle"
+      },
+      "domain": "git-github"
+    },
+    {
+      "id": "analyze.github-project-page",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Construct next GitHub Projects item page request with stable fields, filters, scope and cursor.",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/verify/GITHUB_QUERY.md#project-items"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/github_project.py",
+          "symbol": "next_item_page"
+        }
+      ],
+      "domain": "git-github"
+    },
+    {
+      "id": "transform.github-project-items",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Change GitHub Projects items using observed field and item identities and bounded batch reconciliation.",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/verify/GITHUB_QUERY.md#project-items"
+      },
+      "domain": "git-github"
+    },
+    {
+      "id": "transform.github-pr-delivery",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Prepare or merge GitHub pull request with template, exact reviewed head, current checks and delivery readback; MergeShot completes authorized merge and safe source-branch retirement.",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/verify/GITHUB_QUERY.md#pull-request-delivery"
+      },
+      "domain": "git-github",
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/merge_shot.py",
+          "symbol": "advance",
+          "scope": "MergeShot molecule: exact scoped PR, CI, merge and source-ref closure; bounded trusted host continuation and route recovery; no independent authority",
+          "effect_id": "transform.github-pr-delivery:merge-shot"
+        }
+      ]
+    },
+    {
+      "id": "transform.git-merge-commit",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Merge exact divergent Git commits in a trusted clean exclusive integration worktree; preflight conflicts, verify two-parent result.",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/transform/GIT_CHANGE.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/transform/git_change.py",
+          "symbol": "merge_commit"
+        }
+      ],
+      "domain": "git-github"
+    },
+    {
+      "id": "observe.github-repository",
+      "roles": [
+        "Explore"
+      ],
+      "effect": "Observe GitHub repository search, pinned remote files/tree, commit history, blame, branches, tags and releases through an authorized provider.",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/verify/GITHUB_QUERY.md#repository-observation"
+      },
+      "domain": "git-github"
+    },
+    {
+      "id": "transform.github-remote-change",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Create or update GitHub remote files, branch, tree, commit and ref with exact reviewed scope and non-force expected-head readback.",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/verify/GITHUB_QUERY.md#remote-changes"
+      },
+      "domain": "git-github"
+    },
+    {
+      "id": "observe.github-pr-state",
+      "roles": [
+        "Explore"
+      ],
+      "effect": "Observe GitHub PR head/base, diff, changed files, commit status, check runs, reviews and merge state.",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/verify/GITHUB_QUERY.md#pull-request-delivery"
+      },
+      "domain": "git-github"
+    },
+    {
+      "id": "observe.github-actions",
+      "roles": [
+        "Explore"
+      ],
+      "effect": "Observe GitHub Actions workflow, run attempt, job, log, artifact and exact commit state; use existing job verifier for gate evidence.",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/verify/GITHUB_QUERY.md#actions"
+      },
+      "domain": "git-github"
+    },
+    {
+      "id": "transform.github-actions",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Trigger, rerun or cancel exact GitHub Actions workflows and runs with explicit authority and observed result.",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/verify/GITHUB_QUERY.md#actions"
+      },
+      "domain": "git-github"
+    },
+    {
+      "id": "observe.github-issues",
+      "roles": [
+        "Explore"
+      ],
+      "effect": "Observe GitHub issues, issue types/fields, comments, labels, hierarchy and blocking dependencies through existing provider.",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/verify/GITHUB_QUERY.md#issue-lifecycle"
+      },
+      "domain": "git-github"
+    },
+    {
+      "id": "observe.github-governance",
+      "roles": [
+        "Explore"
+      ],
+      "effect": "Observe GitHub rulesets, branch requirements, custom properties, quality/scanning/dependency alerts and advisories.",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/verify/GITHUB_QUERY.md#governance"
+      },
+      "domain": "git-github"
+    },
+    {
+      "id": "analyze.github-project-batch",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Reconcile GitHub Projects per-item batch mutation response against the exact approved node IDs, preserving success, failure and uncertainty.",
+      "entry": {
+        "label": "candidate",
+        "target": "tools/verify/GITHUB_QUERY.md#project-items"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/github_project.py",
+          "symbol": "reconcile_item_batch"
+        }
+      ],
+      "domain": "git-github"
+    },
+    {
+      "id": "verify.github-job",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Check trusted GitHub workflow, job, log and required step evidence against an exact approved revision and gate contract.",
+      "entry": {
+        "label": "existing verifier",
+        "target": "tools/verify/GITHUB_QUERY.md#actions"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/verify/github_job.py",
+          "symbol": "assess",
+          "scope": "Trusted API bundle, exact approved workflow contract, revision and scope; no CI execution"
+        }
+      ],
+      "domain": "git-github"
+    }
+  ]
+}

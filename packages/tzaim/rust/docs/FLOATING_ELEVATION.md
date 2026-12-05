@@ -1,0 +1,3 @@
+# UX-E01 · floating elevation
+
+Independent island, popup, dialog and temporary overlay regions require shared elevation in both themes. A temporarily opened drawer or split that floats over the viewport uses Island; a permanently joined structural layout stays flat (avoid double shadows and false depth). Do not substitute a border for elevation. Apply the shadow once at the outer owning surface, never per nested card. Global native window and popup shadows must not be disabled. UI029 checks that explicit bypass; `elevation::valid` checks registered effective shadows, not arbitrary uninstrumented rendering. Visual acceptance (clipping, separation, light/dark contrast) remains separate.

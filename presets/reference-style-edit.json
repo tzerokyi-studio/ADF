@@ -1,0 +1,18 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.reference-style-edit",
+  "rules": [
+    {
+      "when": "reference_observation_missing",
+      "select": [
+        "preset.media-edit-proof"
+      ]
+    },
+    {
+      "when": "authorized_edit_and_comparison_needed",
+      "select": [
+        "preset.media-edit-proof"
+      ]
+    }
+  ]
+}

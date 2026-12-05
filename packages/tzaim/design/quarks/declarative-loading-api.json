@@ -1,0 +1,17 @@
+{
+  "flutter": {
+    "snapshot": "AsyncSnapshot",
+    "fields": [
+      "connectionState",
+      "hasError",
+      "hasData"
+    ],
+    "builders": [
+      "FutureBuilder",
+      "StreamBuilder"
+    ]
+  },
+  "swiftui": {
+    "control": "ProgressView"
+  }
+}

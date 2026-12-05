@@ -1,0 +1,34 @@
+{
+  "winui": {
+    "accessibility": [
+      "Accessibility Insights FastPass"
+    ],
+    "automation": [
+      "WinAppDriver",
+      "Appium"
+    ]
+  },
+  "uwp": {
+    "accessibility": [
+      "Narrator",
+      "Accessibility Insights"
+    ],
+    "automation": [
+      "WinAppDriver",
+      "Appium"
+    ]
+  },
+  "uno": {
+    "accessibility": {
+      "ios": "VoiceOver",
+      "android": "TalkBack",
+      "windows": "Narrator"
+    },
+    "automation": [
+      "Uno.UITest"
+    ],
+    "render": [
+      "target screenshots"
+    ]
+  }
+}

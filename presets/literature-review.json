@@ -1,0 +1,24 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.literature-review",
+  "rules": [
+    {
+      "when": "supported_query_or_page_effect_needed",
+      "select": [
+        "research.query-page"
+      ]
+    },
+    {
+      "when": "record_identity_reconciliation_needed",
+      "select": [
+        "research.reconcile-records"
+      ]
+    },
+    {
+      "when": "citation_metadata_comparison_needed",
+      "select": [
+        "research.check-citation-metadata"
+      ]
+    }
+  ]
+}

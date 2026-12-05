@@ -1,0 +1,30 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.search-visibility-audit",
+  "rules": [
+    {
+      "when": "static_head_metadata_needed",
+      "select": [
+        "observe.html-search-metadata"
+      ]
+    },
+    {
+      "when": "finite_canonical_mapping_needed",
+      "select": [
+        "analyze.canonical-chain"
+      ]
+    },
+    {
+      "when": "actual_browser_observation_needed",
+      "select": [
+        "preset.browser-runtime-proof"
+      ]
+    },
+    {
+      "when": "comparable_performance_claim",
+      "select": [
+        "preset.measured-improvement"
+      ]
+    }
+  ]
+}

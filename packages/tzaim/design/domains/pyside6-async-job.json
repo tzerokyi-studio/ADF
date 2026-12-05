@@ -1,0 +1,55 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.pyside6-qss.async-job",
+  "rules": [
+    {
+      "when": "managed_worker_needed",
+      "select": [
+        "pyside6-qss.worker-dispatch"
+      ]
+    },
+    {
+      "when": "one_shot_worker_needed",
+      "select": [
+        "pyside6-qss.worker-one-shot",
+        "pyside6-qss.queued-result"
+      ]
+    },
+    {
+      "when": "gui_delay_needed",
+      "select": [
+        "pyside6-qss.defer-ui"
+      ]
+    },
+    {
+      "when": "progress_throttle_needed",
+      "select": [
+        "pyside6-qss.progress-throttle"
+      ]
+    },
+    {
+      "when": "progress_display_needed",
+      "select": [
+        "pyside6-qss.progress-display"
+      ]
+    },
+    {
+      "when": "cancellation_needed",
+      "select": [
+        "pyside6-qss.cancel-worker"
+      ]
+    },
+    {
+      "when": "stale_result_guard_needed",
+      "select": [
+        "pyside6-qss.result-identity"
+      ]
+    },
+    {
+      "when": "managed_close_needed",
+      "select": [
+        "pyside6-qss.close-pending"
+      ]
+    }
+  ]
+}

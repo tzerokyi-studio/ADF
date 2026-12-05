@@ -1,0 +1,32 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "marker-paper",
+  "effect": "Density-based marker ribbon",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/marker-paper/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Build smoothed variable-width paths and reveal by traveled length; use actual glyph masks for lettering",
+    "Accumulate per-color pigment density and convert it to transmission instead of treating each overlap as opaque paint"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "brushRibbon"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "inkOverprint"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "densityTransmission"
+    }
+  ],
+  "acceptance": "Check partial letters and overlap darkening.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

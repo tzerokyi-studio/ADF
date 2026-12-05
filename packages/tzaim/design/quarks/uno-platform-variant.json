@@ -1,0 +1,17 @@
+{
+  "uno": {
+    "xaml_namespaces": [
+      "android",
+      "ios",
+      "wasm"
+    ],
+    "compile_symbols": [
+      "__IOS__",
+      "__ANDROID__",
+      "__WASM__",
+      "__DESKTOP__",
+      "WINDOWS"
+    ],
+    "windows_handle_api": "WinRT.Interop.WindowNative.GetWindowHandle(MainWindow)"
+  }
+}

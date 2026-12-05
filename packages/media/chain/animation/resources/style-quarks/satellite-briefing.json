@@ -1,0 +1,29 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "satellite-briefing",
+  "effect": "Georeferenced imagery comparison",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/satellite-briefing/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Register dated rasters in the same geographic frame; select resolution by projected footprint",
+    "Use soft reveal across aligned acquisitions; preserve capture dates and source attribution",
+    "Project marks through same map/camera; distinguish observed boundary and claim"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "lodWeights"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "cameraPoint"
+    }
+  ],
+  "acceptance": "Verify coordinate reference, coverage, date and spatial alignment.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

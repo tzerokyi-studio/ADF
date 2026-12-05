@@ -1,0 +1,14 @@
+{
+  "revision": "0381e617060d383f5b45f7c75453541d14f9fe3d",
+  "scope": "Fourteen finite known-answer cases of actual pinned Snapshot.Equals with a string Hash stub versus complete ordered typed keyed-row projections: root, seven repository fields, ordered repository membership and ordered conflicts. Excludes snapshot capture, hash encoding, restore, remote refs and coherence of live observations.",
+  "verifier": "verify.keyed-rows",
+  "obligations": [
+    {
+      "gate": "abfs.composite-workspace-equality",
+      "verdict": "PASS",
+      "source": "https://example.invalid/adf/blob/redacted/experiments/fixtures/abfs_workspace_comparison.py#L55 (pinned Go source assertion executed in https://example.invalid/adf/actions/runs/redacted/job/141435834146)",
+      "candidate": "https://example.invalid/adf/blob/redacted/experiments/fixtures/abfs_workspace_comparison.py#L56 (keyed-row candidate assertion executed in https://example.invalid/adf/actions/runs/redacted/job/141435834146)",
+      "comparison": "https://example.invalid/adf/actions/runs/redacted/job/141435834146 — ABFS_WORKSPACE_EQUALITY 14 PASS, 2026-11-29T17:46:59.2634943Z; marker emitted only after both assertions match the same frozen known answers"
+    }
+  ]
+}

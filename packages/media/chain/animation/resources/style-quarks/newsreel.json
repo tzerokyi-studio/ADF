@@ -1,0 +1,24 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "newsreel",
+  "effect": "Stable archival film appearance",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/newsreel/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Determine tonal endpoints once per clip; apply a consistent grayscale conversion and soft highlight compression",
+    "Restrict simulated projector movement, scratches and grain to the picture layer; keep modern labels legible"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "clipGrade"
+    }
+  ],
+  "acceptance": "No per-frame grade pumping; preserve original source attribution.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

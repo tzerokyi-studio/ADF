@@ -1,0 +1,11 @@
+{
+  "flutter": {
+    "snippet": "ListView.builder(itemCount: items.length, itemBuilder: (context, i) => ItemRow(key: ValueKey(items[i].id), item: items[i]))"
+  },
+  "swiftui": {
+    "snippet": "ScrollView { LazyVStack { ForEach(items) { item in ItemRow(item: item) } } }"
+  },
+  "jetpack-compose": {
+    "snippet": "LazyColumn { items(items, key = { it.id }) { item -> ItemRow(item) } }"
+  }
+}

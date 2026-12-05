@@ -1,0 +1,147 @@
+{
+  "source": "https://github.com/kmilo93sd/agent-video-editor/tree/8e32c0aff64c445ef1e2b87bc04408a34d68c973/skills/editing-videos/graphics/",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+  "entries": [
+    {
+      "id": "arrow-straight",
+      "category": "arrows",
+      "description": "Straight arrow that draws on from tail to head. Rotate it with --gfx-angle.",
+      "when": "Point at one UI element or value the voice names right now: anchor data-start to that word (at most 0.5 s before it). Use one arrow per idea.",
+      "avoid": "Not as decoration, not on something the cursor already points at, and not several arrows at once on a busy screen. If the target needs a frame, use box-highlight or ring-highlight.",
+      "duration": 2.5,
+      "enter": 0.5,
+      "exit": 0.25,
+      "variables": [
+        "--gfx-accent",
+        "--gfx-stroke",
+        "--gfx-x",
+        "--gfx-y",
+        "--gfx-w",
+        "--gfx-angle"
+      ],
+      "call": "gfx.arrowStraight(tl, el, opts)",
+      "options": "at, duration (default: the element's data-start and data-duration)",
+      "source_path": "skills/editing-videos/graphics/arrows/arrow-straight.html",
+      "source_blob": "cfd023f67af7814214258509619c8ecf821aeb9b",
+      "html": "<!-- gfx:arrow-straight | CC0-1.0 | agent-video-editor graphics kit -->\n<style>\n  .gfx-arrow-straight {\n    --gfx-accent: #ffc531;\n    --gfx-stroke: 14;\n    --gfx-x: 700px;\n    --gfx-y: 470px;\n    --gfx-w: 420px;\n    --gfx-angle: 0deg;\n    position: absolute;\n    inset: 0;\n    pointer-events: none;\n  }\n  .gfx-arrow-straight .gfx-body {\n    position: absolute;\n    left: var(--gfx-x);\n    top: var(--gfx-y);\n    width: var(--gfx-w);\n  }\n  .gfx-arrow-straight svg {\n    display: block;\n    width: 100%;\n    height: auto;\n    overflow: visible;\n    transform: rotate(var(--gfx-angle));\n    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.35));\n  }\n  .gfx-arrow-straight path {\n    fill: none;\n    stroke: var(--gfx-accent);\n    stroke-width: var(--gfx-stroke);\n    stroke-linecap: round;\n    stroke-linejoin: round;\n    stroke-dasharray: 100;\n    stroke-dashoffset: 100;\n  }\n</style>\n<div class=\"clip gfx-arrow-straight\" id=\"gfx-arrow-straight-1\" data-start=\"0\" data-duration=\"2.5\" data-track-index=\"3\">\n  <div class=\"gfx-body\">\n    <svg viewBox=\"0 0 400 100\" aria-hidden=\"true\">\n      <path class=\"gfx-shaft\" pathLength=\"100\" d=\"M20 50 H362\" />\n      <path class=\"gfx-head\" pathLength=\"100\" d=\"M326 20 L372 50 L326 80\" />\n    </svg>\n  </div>\n</div>\n<script>\n  window.gfx = window.gfx || {};\n  window.gfx.arrowStraight = function (tl, el, o = {}) {\n    const at = o.at ?? +el.dataset.start;\n    const dur = o.duration ?? +el.dataset.duration;\n    const body = el.querySelector(\".gfx-body\");\n    tl.fromTo(body, { opacity: 0 }, { opacity: 1, duration: 0.1 }, at);\n    tl.fromTo(el.querySelector(\".gfx-shaft\"), { strokeDashoffset: 100 }, { strokeDashoffset: 0, duration: 0.35, ease: \"power2.out\" }, at);\n    tl.fromTo(el.querySelector(\".gfx-head\"), { strokeDashoffset: 100 }, { strokeDashoffset: 0, duration: 0.18, ease: \"power2.out\" }, at + 0.3);\n    tl.fromTo(body, { opacity: 1 }, { opacity: 0, duration: 0.25, ease: \"power1.in\", immediateRender: false }, at + dur - 0.25);\n    return tl;\n  };\n</script>\n"
+    },
+    {
+      "id": "arrow-curved",
+      "category": "arrows",
+      "description": "Curved arrow that draws on along a smooth arc. Flip it with --gfx-flip: -1 and rotate it with --gfx-angle.",
+      "when": "Point at a target from text or a label placed beside it, or link two things on screen (\"this value goes here\"). Anchor it to the word that names the target.",
+      "avoid": "Not for a straight short hop (use arrow-straight) and not to show a process with several steps (use a diagram).",
+      "duration": 2.5,
+      "enter": 0.6,
+      "exit": 0.25,
+      "variables": [
+        "--gfx-accent",
+        "--gfx-stroke",
+        "--gfx-x",
+        "--gfx-y",
+        "--gfx-w",
+        "--gfx-angle",
+        "--gfx-flip"
+      ],
+      "call": "gfx.arrowCurved(tl, el, opts)",
+      "options": "at, duration (default: the element's data-start and data-duration)",
+      "source_path": "skills/editing-videos/graphics/arrows/arrow-curved.html",
+      "source_blob": "298fce182bc5fd8d98f653f9a032fd6b331d3623",
+      "html": "<!-- gfx:arrow-curved | CC0-1.0 | agent-video-editor graphics kit -->\n<style>\n  .gfx-arrow-curved {\n    --gfx-accent: #ffc531;\n    --gfx-stroke: 12;\n    --gfx-x: 700px;\n    --gfx-y: 380px;\n    --gfx-w: 420px;\n    --gfx-angle: 0deg;\n    --gfx-flip: 1;\n    position: absolute;\n    inset: 0;\n    pointer-events: none;\n  }\n  .gfx-arrow-curved .gfx-body {\n    position: absolute;\n    left: var(--gfx-x);\n    top: var(--gfx-y);\n    width: var(--gfx-w);\n  }\n  .gfx-arrow-curved svg {\n    display: block;\n    width: 100%;\n    height: auto;\n    overflow: visible;\n    transform: rotate(var(--gfx-angle)) scaleX(var(--gfx-flip));\n    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.35));\n  }\n  .gfx-arrow-curved path {\n    fill: none;\n    stroke: var(--gfx-accent);\n    stroke-width: var(--gfx-stroke);\n    stroke-linecap: round;\n    stroke-linejoin: round;\n    stroke-dasharray: 100;\n    stroke-dashoffset: 100;\n  }\n</style>\n<div class=\"clip gfx-arrow-curved\" id=\"gfx-arrow-curved-1\" data-start=\"0\" data-duration=\"2.5\" data-track-index=\"3\">\n  <div class=\"gfx-body\">\n    <svg viewBox=\"0 0 400 240\" aria-hidden=\"true\">\n      <path class=\"gfx-shaft\" pathLength=\"100\" d=\"M30 210 C80 60 260 30 360 110\" />\n      <path class=\"gfx-head\" pathLength=\"100\" d=\"M345 73 L360 110 L321 104\" />\n    </svg>\n  </div>\n</div>\n<script>\n  window.gfx = window.gfx || {};\n  window.gfx.arrowCurved = function (tl, el, o = {}) {\n    const at = o.at ?? +el.dataset.start;\n    const dur = o.duration ?? +el.dataset.duration;\n    const body = el.querySelector(\".gfx-body\");\n    tl.fromTo(body, { opacity: 0 }, { opacity: 1, duration: 0.1 }, at);\n    tl.fromTo(el.querySelector(\".gfx-shaft\"), { strokeDashoffset: 100 }, { strokeDashoffset: 0, duration: 0.45, ease: \"power2.inOut\" }, at);\n    tl.fromTo(el.querySelector(\".gfx-head\"), { strokeDashoffset: 100 }, { strokeDashoffset: 0, duration: 0.18, ease: \"power2.out\" }, at + 0.4);\n    tl.fromTo(body, { opacity: 1 }, { opacity: 0, duration: 0.25, ease: \"power1.in\", immediateRender: false }, at + dur - 0.25);\n    return tl;\n  };\n</script>\n"
+    },
+    {
+      "id": "arrow-hand-drawn",
+      "category": "arrows",
+      "description": "Loose, marker-style arrow with a wobbly shaft, drawn on like a pen stroke.",
+      "when": "Informal explainers or a casual aside (\"this little button\") where a hand-drawn look fits the brand skin.",
+      "avoid": "Not in a clean, corporate skin that uses straight shapes elsewhere: mixing both styles breaks brand consistency.",
+      "duration": 2.5,
+      "enter": 0.7,
+      "exit": 0.25,
+      "variables": [
+        "--gfx-accent",
+        "--gfx-stroke",
+        "--gfx-x",
+        "--gfx-y",
+        "--gfx-w",
+        "--gfx-angle",
+        "--gfx-flip"
+      ],
+      "call": "gfx.arrowHandDrawn(tl, el, opts)",
+      "options": "at, duration (default: the element's data-start and data-duration)",
+      "source_path": "skills/editing-videos/graphics/arrows/arrow-hand-drawn.html",
+      "source_blob": "577435679db411bdba91ae34f6961a35b3efc0bf",
+      "html": "<!-- gfx:arrow-hand-drawn | CC0-1.0 | agent-video-editor graphics kit -->\n<style>\n  .gfx-arrow-hand-drawn {\n    --gfx-accent: #ff5a4e;\n    --gfx-stroke: 10;\n    --gfx-x: 700px;\n    --gfx-y: 420px;\n    --gfx-w: 420px;\n    --gfx-angle: 0deg;\n    --gfx-flip: 1;\n    position: absolute;\n    inset: 0;\n    pointer-events: none;\n  }\n  .gfx-arrow-hand-drawn .gfx-body {\n    position: absolute;\n    left: var(--gfx-x);\n    top: var(--gfx-y);\n    width: var(--gfx-w);\n  }\n  .gfx-arrow-hand-drawn svg {\n    display: block;\n    width: 100%;\n    height: auto;\n    overflow: visible;\n    transform: rotate(var(--gfx-angle)) scaleX(var(--gfx-flip));\n  }\n  .gfx-arrow-hand-drawn path {\n    fill: none;\n    stroke: var(--gfx-accent);\n    stroke-width: var(--gfx-stroke);\n    stroke-linecap: round;\n    stroke-linejoin: round;\n    stroke-dasharray: 100;\n    stroke-dashoffset: 100;\n  }\n</style>\n<div class=\"clip gfx-arrow-hand-drawn\" id=\"gfx-arrow-hand-drawn-1\" data-start=\"0\" data-duration=\"2.5\" data-track-index=\"3\">\n  <div class=\"gfx-body\">\n    <svg viewBox=\"0 0 400 200\" aria-hidden=\"true\">\n      <path class=\"gfx-shaft\" pathLength=\"100\" d=\"M24 170 C60 152 72 124 120 114 S210 92 252 96 S330 72 362 52\" />\n      <path class=\"gfx-head\" pathLength=\"100\" d=\"M316 48 Q340 53 364 50 Q350 70 338 92\" />\n    </svg>\n  </div>\n</div>\n<script>\n  window.gfx = window.gfx || {};\n  window.gfx.arrowHandDrawn = function (tl, el, o = {}) {\n    const at = o.at ?? +el.dataset.start;\n    const dur = o.duration ?? +el.dataset.duration;\n    const body = el.querySelector(\".gfx-body\");\n    tl.fromTo(body, { opacity: 0 }, { opacity: 1, duration: 0.1 }, at);\n    tl.fromTo(el.querySelector(\".gfx-shaft\"), { strokeDashoffset: 100 }, { strokeDashoffset: 0, duration: 0.5, ease: \"power1.inOut\" }, at);\n    tl.fromTo(el.querySelector(\".gfx-head\"), { strokeDashoffset: 100 }, { strokeDashoffset: 0, duration: 0.2, ease: \"power2.out\" }, at + 0.48);\n    tl.fromTo(body, { opacity: 1 }, { opacity: 0, duration: 0.25, ease: \"power1.in\", immediateRender: false }, at + dur - 0.25);\n    return tl;\n  };\n</script>\n"
+    },
+    {
+      "id": "circle-hand-drawn",
+      "category": "highlights",
+      "description": "Hand-drawn loop that circles a word, number or button, drawn on in one stroke.",
+      "when": "Mark the single value the voice is talking about (a total, an error message). Enters with its word.",
+      "avoid": "Not around large areas (use spotlight-dim) and not to circle several things one after another in the same shot; pick the one that matters.",
+      "duration": 2.5,
+      "enter": 0.6,
+      "exit": 0.25,
+      "variables": [
+        "--gfx-accent",
+        "--gfx-stroke",
+        "--gfx-x",
+        "--gfx-y",
+        "--gfx-w"
+      ],
+      "call": "gfx.circleHandDrawn(tl, el, opts)",
+      "options": "at, duration (default: the element's data-start and data-duration)",
+      "source_path": "skills/editing-videos/graphics/highlights/circle-hand-drawn.html",
+      "source_blob": "dcb2b937db102d4afe4f0a8d8549ac3461407581",
+      "html": "<!-- gfx:circle-hand-drawn | CC0-1.0 | agent-video-editor graphics kit -->\n<style>\n  .gfx-circle-hand-drawn {\n    --gfx-accent: #ff5a4e;\n    --gfx-stroke: 9;\n    --gfx-x: 760px;\n    --gfx-y: 420px;\n    --gfx-w: 400px;\n    position: absolute;\n    inset: 0;\n    pointer-events: none;\n  }\n  .gfx-circle-hand-drawn .gfx-body {\n    position: absolute;\n    left: var(--gfx-x);\n    top: var(--gfx-y);\n    width: var(--gfx-w);\n  }\n  .gfx-circle-hand-drawn svg {\n    display: block;\n    width: 100%;\n    height: auto;\n    overflow: visible;\n  }\n  .gfx-circle-hand-drawn path {\n    fill: none;\n    stroke: var(--gfx-accent);\n    stroke-width: var(--gfx-stroke);\n    stroke-linecap: round;\n    stroke-linejoin: round;\n    stroke-dasharray: 100;\n    stroke-dashoffset: 100;\n  }\n</style>\n<div class=\"clip gfx-circle-hand-drawn\" id=\"gfx-circle-hand-drawn-1\" data-start=\"0\" data-duration=\"2.5\" data-track-index=\"3\">\n  <div class=\"gfx-body\">\n    <svg viewBox=\"0 0 400 220\" aria-hidden=\"true\">\n      <path class=\"gfx-loop\" pathLength=\"100\" d=\"M60 122 C48 52 328 30 360 100 C386 164 124 206 62 162 C34 140 70 78 152 62\" />\n    </svg>\n  </div>\n</div>\n<script>\n  window.gfx = window.gfx || {};\n  window.gfx.circleHandDrawn = function (tl, el, o = {}) {\n    const at = o.at ?? +el.dataset.start;\n    const dur = o.duration ?? +el.dataset.duration;\n    const body = el.querySelector(\".gfx-body\");\n    tl.fromTo(body, { opacity: 0 }, { opacity: 1, duration: 0.1 }, at);\n    tl.fromTo(el.querySelector(\".gfx-loop\"), { strokeDashoffset: 100 }, { strokeDashoffset: 0, duration: 0.6, ease: \"power1.inOut\" }, at);\n    tl.fromTo(body, { opacity: 1 }, { opacity: 0, duration: 0.25, ease: \"power1.in\", immediateRender: false }, at + dur - 0.25);\n    return tl;\n  };\n</script>\n"
+    },
+    {
+      "id": "ring-highlight",
+      "category": "highlights",
+      "description": "Clean elliptical ring that settles in from a larger size and sends out one soft echo pulse.",
+      "when": "Highlight a round or compact target (an icon, an avatar, a toggle) in a clean UI tutorial.",
+      "avoid": "Not on rectangular rows or fields (use box-highlight), and no repeating pulse: one pulse is enough.",
+      "duration": 2.5,
+      "enter": 0.4,
+      "exit": 0.25,
+      "variables": [
+        "--gfx-accent",
+        "--gfx-ring",
+        "--gfx-x",
+        "--gfx-y",
+        "--gfx-w",
+        "--gfx-h"
+      ],
+      "call": "gfx.ringHighlight(tl, el, opts)",
+      "options": "at, duration (default: the element's data-start and data-duration)",
+      "source_path": "skills/editing-videos/graphics/highlights/ring-highlight.html",
+      "source_blob": "8ee472de827f031a3c046d779d3f596c5109fb74",
+      "html": "<!-- gfx:ring-highlight | CC0-1.0 | agent-video-editor graphics kit -->\n<style>\n  .gfx-ring-highlight {\n    --gfx-accent: #ffc531;\n    --gfx-ring: 8px;\n    --gfx-x: 820px;\n    --gfx-y: 400px;\n    --gfx-w: 280px;\n    --gfx-h: 280px;\n    position: absolute;\n    inset: 0;\n    pointer-events: none;\n  }\n  .gfx-ring-highlight .gfx-body {\n    position: absolute;\n    left: var(--gfx-x);\n    top: var(--gfx-y);\n    width: var(--gfx-w);\n    height: var(--gfx-h);\n  }\n  .gfx-ring-highlight .gfx-ring,\n  .gfx-ring-highlight .gfx-echo {\n    position: absolute;\n    inset: 0;\n    border-radius: 50%;\n    border: var(--gfx-ring) solid var(--gfx-accent);\n    box-shadow: 0 0 24px rgba(0, 0, 0, 0.35), inset 0 0 18px rgba(0, 0, 0, 0.2);\n  }\n  .gfx-ring-highlight .gfx-echo {\n    box-shadow: none;\n    opacity: 0;\n  }\n</style>\n<div class=\"clip gfx-ring-highlight\" id=\"gfx-ring-highlight-1\" data-start=\"0\" data-duration=\"2.5\" data-track-index=\"3\">\n  <div class=\"gfx-body\">\n    <div class=\"gfx-echo\"></div>\n    <div class=\"gfx-ring\"></div>\n  </div>\n</div>\n<script>\n  window.gfx = window.gfx || {};\n  window.gfx.ringHighlight = function (tl, el, o = {}) {\n    const at = o.at ?? +el.dataset.start;\n    const dur = o.duration ?? +el.dataset.duration;\n    const body = el.querySelector(\".gfx-body\");\n    const ring = el.querySelector(\".gfx-ring\");\n    const echo = el.querySelector(\".gfx-echo\");\n    tl.fromTo(body, { opacity: 0 }, { opacity: 1, duration: 0.2 }, at);\n    tl.fromTo(ring, { scale: 1.25 }, { scale: 1, duration: 0.4, ease: \"power3.out\" }, at);\n    tl.fromTo(echo, { scale: 1, opacity: 0.8 }, { scale: 1.35, opacity: 0, duration: 0.7, ease: \"power2.out\" }, at + 0.4);\n    tl.fromTo(body, { opacity: 1 }, { opacity: 0, duration: 0.25, ease: \"power1.in\", immediateRender: false }, at + dur - 0.25);\n    return tl;\n  };\n</script>\n"
+    },
+    {
+      "id": "box-highlight",
+      "category": "highlights",
+      "description": "Rounded rectangle outline that frames a row, field or panel.",
+      "when": "Frame a table row, an input or a menu item the voice names. Position and size with --gfx-x, --gfx-y, --gfx-w, --gfx-h in composition pixels.",
+      "avoid": "Not while the frame's content is still animating in the app (wait for the result, rule 3), and not together with a zoom on the same target in the same second.",
+      "duration": 2.5,
+      "enter": 0.35,
+      "exit": 0.25,
+      "variables": [
+        "--gfx-accent",
+        "--gfx-border",
+        "--gfx-radius",
+        "--gfx-x",
+        "--gfx-y",
+        "--gfx-w",
+        "--gfx-h"
+      ],
+      "call": "gfx.boxHighlight(tl, el, opts)",
+      "options": "at, duration (default: the element's data-start and data-duration)",
+      "source_path": "skills/editing-videos/graphics/highlights/box-highlight.html",
+      "source_blob": "520e59e3fe34bafad9310bb0a774c81122ec0bf2",
+      "html": "<!-- gfx:box-highlight | CC0-1.0 | agent-video-editor graphics kit -->\n<style>\n  .gfx-box-highlight {\n    --gfx-accent: #ffc531;\n    --gfx-border: 6px;\n    --gfx-radius: 14px;\n    --gfx-x: 640px;\n    --gfx-y: 420px;\n    --gfx-w: 640px;\n    --gfx-h: 120px;\n    position: absolute;\n    inset: 0;\n    pointer-events: none;\n  }\n  .gfx-box-highlight .gfx-body {\n    position: absolute;\n    left: var(--gfx-x);\n    top: var(--gfx-y);\n    width: var(--gfx-w);\n    height: var(--gfx-h);\n  }\n  .gfx-box-highlight .gfx-frame {\n    position: absolute;\n    inset: 0;\n    border: var(--gfx-border) solid var(--gfx-accent);\n    border-radius: var(--gfx-radius);\n    box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.25), 0 8px 28px rgba(0, 0, 0, 0.35);\n  }\n</style>\n<div class=\"clip gfx-box-highlight\" id=\"gfx-box-highlight-1\" data-start=\"0\" data-duration=\"2.5\" data-track-index=\"3\">\n  <div class=\"gfx-body\">\n    <div class=\"gfx-frame\"></div>\n  </div>\n</div>\n<script>\n  window.gfx = window.gfx || {};\n  window.gfx.boxHighlight = function (tl, el, o = {}) {\n    const at = o.at ?? +el.dataset.start;\n    const dur = o.duration ?? +el.dataset.duration;\n    const body = el.querySelector(\".gfx-body\");\n    tl.fromTo(body, { opacity: 0, scale: 1.06 }, { opacity: 1, scale: 1, duration: 0.35, ease: \"power3.out\" }, at);\n    tl.fromTo(body, { opacity: 1 }, { opacity: 0, duration: 0.25, ease: \"power1.in\", immediateRender: false }, at + dur - 0.25);\n    return tl;\n  };\n</script>\n"
+    }
+  ]
+}

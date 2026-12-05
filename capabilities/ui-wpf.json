@@ -1,0 +1,498 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "ui-wpf",
+  "entries": [
+    {
+      "id": "wpf.xaml-scope",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind XAML to code and namescope",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#xaml-scope"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.data-context",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind view to owner state",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#data-context"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.binding-update",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Select binding update timing",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#binding-update"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.property-notify",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Notify bound property changes",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#property-notify"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.collection-notify",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Notify collection membership",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#collection-notify"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.value-converter",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Convert bound display value",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#value-converter"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.dependency-property",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Expose bindable custom-control property",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#dependency-property"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.canonical-command",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind action and availability",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#canonical-command"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.key-binding",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind keyboard to same command",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#key-binding"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.routed-event",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Handle routed event at owner",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#routed-event"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.validation",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Expose field validation errors",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#validation"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.grid-layout",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Allocate proportional layout",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#grid-layout"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.stack-layout",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Lay out simple sequential group",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#stack-layout"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.dock-layout",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Allocate shell regions",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#dock-layout"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.scroll-viewport",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Provide constrained overflow",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#scroll-viewport"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.resource-dictionary",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Load shared WPF resources",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#resource-dictionary"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.style-role",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Apply implicit or named style",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#style-role"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.resource-binding",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Choose resource resolution",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#resource-binding"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.control-template",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Define control appearance",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#control-template"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.data-template",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Define bound data appearance",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#data-template"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.freeze-resource",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Freeze immutable render resource",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#freeze-resource"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.theme-mode",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Switch selected native theme",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#theme-mode"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.async-io",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Execute nonblocking I/O",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#async-io"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.cpu-task",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Execute CPU work off UI thread",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#cpu-task"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.ui-dispatch",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Marshal UI-owned changes",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#ui-dispatch"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.progress-context",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Deliver progress to UI context",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#progress-context"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.async-command",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind async command lifecycle",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#async-command"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.virtualized-list",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Realize list containers on demand",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#virtualized-list"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.exception-boundary",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve dispatcher exception",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#exception-boundary"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.accessible-name",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Expose semantic control identity",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#accessible-name"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.keyboard-focus",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Make keyboard focus reachable",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#keyboard-focus"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.high-contrast",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Honor high-contrast resources",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#high-contrast"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.logical-dpi",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Render in device-independent units",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#logical-dpi"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.monitor-dpi",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Declare supported per-monitor awareness",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#monitor-dpi"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.startup",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Initialize existing host",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#startup"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.service-lifetime",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind services to host lifetime",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#service-lifetime"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.message-scope",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Scope message delivery to live owner",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#message-scope"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.view-code",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Keep view-only behavior local",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#view-code"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.profile-render",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Measure actual performance",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#profile-render"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.model-test",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Verify model/service contract",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#model-test"
+      },
+      "domain": "ui-wpf"
+    },
+    {
+      "id": "wpf.automation-test",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Verify desktop interaction",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/wpf.md#automation-test"
+      },
+      "domain": "ui-wpf"
+    }
+  ]
+}

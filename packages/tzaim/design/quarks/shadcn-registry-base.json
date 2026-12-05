@@ -1,0 +1,23 @@
+{
+  "radix": {
+    "composition": "asChild where exposed"
+  },
+  "base_ui": {
+    "composition": "render where exposed"
+  },
+  "react_aria": {
+    "link": "anchor",
+    "action": "button"
+  },
+  "cli": {
+    "source_commands": [
+      "init --base <supported-base>",
+      "add <item> --dry-run",
+      "add <item> --diff"
+    ],
+    "registry_types": [
+      "registry:base",
+      "registry:font"
+    ]
+  }
+}

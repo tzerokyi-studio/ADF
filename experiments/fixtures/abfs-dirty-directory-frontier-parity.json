@@ -1,0 +1,62 @@
+{
+  "schema": "adf/skill-parity@1",
+  "contract": {
+    "source_sha256": "765ebeb899d166a440a9417c5c131d4e038ec9814f3e22a7c4688b20ddcc7c45",
+    "candidate_sha256": "82c08ea4eb46d4fa6c80182dd4f594eadd8e636dac5b73a041c9ae7a9a236e32",
+    "environment_sha256": "d14990bba5b500055affda6f112709439908da626a0f9f0d71d6cc6ebca92357",
+    "grader_sha256": "9e5947b6063dee0589bb6558c5a5c5e1f3059927834c0ba88fa2c7a3fa20aa42",
+    "required_effects": [
+      "abfs.dirty-directory-recompute-frontier"
+    ],
+    "cases": [
+      {
+        "id": "dirty-directory-frontier",
+        "task_sha256": "b8d953e6970cbcfc4843d8ad8a75c6f4cdd7e0c9b38c32d6dc4045f43e10f92d",
+        "trials": 1,
+        "criteria": [
+          {
+            "id": "known-answer",
+            "effect": "abfs.dirty-directory-recompute-frontier",
+            "requirement": "finite outputs equal independently established answers"
+          }
+        ]
+      }
+    ]
+  },
+  "observations": [
+    {
+      "case": "dirty-directory-frontier",
+      "trial": 1,
+      "arm": "source",
+      "contract_sha256": "93789cfc2b631c2d1e9afeb253a1d42e264e09ab29c7b85927027776ea5410ad",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/dirty-directory-frontier/source",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-dirty-directory-frontier-source",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION dirty-directory-frontier source"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "dirty-directory-frontier",
+      "trial": 1,
+      "arm": "candidate",
+      "contract_sha256": "93789cfc2b631c2d1e9afeb253a1d42e264e09ab29c7b85927027776ea5410ad",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/dirty-directory-frontier/candidate",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-dirty-directory-frontier-candidate",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION dirty-directory-frontier candidate"
+          ]
+        }
+      ]
+    }
+  ]
+}

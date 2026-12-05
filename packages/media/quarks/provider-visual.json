@@ -1,0 +1,160 @@
+{
+  "status": "historical-provider-reference-candidate",
+  "source_revision": "8c85352d5d75d4dcbe58480bd138e37b9742bab1",
+  "source_fact_date": "2026-07-10 snapshot; not current verification",
+  "boundary": "Independent on-demand provider records; no current model/price/availability claim, installation, credential, paid request or provider admission. Common authority, retry and output proof stay with existing ADF owners.",
+  "records": {
+    "adobe-firefly-image": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/image-generation/adobe-firefly-image/SKILL.md",
+      "boundary": "Image 5 generation versus uploaded-mask fill; seed count follows requested variations; reference role must be explicit."
+    },
+    "alibaba-image-models": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/image-generation/alibaba-image-models/SKILL.md",
+      "boundary": "Region/account/workspace-specific DashScope route; source notes Beijing/Singapore endpoint ambiguity; resolve exact model contract before use."
+    },
+    "amazon-nova-canvas": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/image-generation/amazon-nova-canvas/SKILL.md",
+      "boundary": "Task-specific request shapes; inpaint/outpaint/virtual try-on inherit input geometry rather than specifying output width/height."
+    },
+    "black-forest-labs-flux": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/image-generation/black-forest-labs-flux/SKILL.md",
+      "boundary": "Erase fixed-intent removal, Outpainting extends canvas, Fill takes semantic masked content; hosted and weights separate."
+    },
+    "bria-fibo-image": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/image-generation/bria-fibo-image/SKILL.md",
+      "boundary": "Structured prompt versus combined structured/text prompt; canonical request and async job/webhook evidence."
+    },
+    "bytedance-seedream": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/image-generation/bytedance-seedream/SKILL.md",
+      "boundary": "Region and endpoint/model identifier; grouped outputs, multi-reference and request-scoped SSE are separate modes."
+    },
+    "google-gemini-image": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/image-generation/google-gemini-image/SKILL.md",
+      "boundary": "Separate direct generation from conversational revision; rebind reference roles after drift; verify output typography."
+    },
+    "ideogram-image": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/image-generation/ideogram-image/SKILL.md",
+      "boundary": "V3 legacy edit migration to inpaint with image field and black edit region; V4 generation vs V3 reference/edit capability."
+    },
+    "image-generation-gateways": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/image-generation/image-generation-gateways/SKILL.md",
+      "boundary": "Per-model request schema, attempt identity and dated monetary ceiling; fal queue versus synchronous compatible endpoints; preserve request on retry reconciliation."
+    },
+    "kling-kolors-image": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/image-generation/kling-kolors-image/SKILL.md",
+      "boundary": "Hosted product and local Kolors checkpoint have distinct controls; do not assume hosted API accepts local parameters."
+    },
+    "leonardo-image": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/image-generation/leonardo-image/SKILL.md",
+      "boundary": "V1/V2 shapes differ; uploaded and generated asset IDs differ; distinguish controlnets, masked edit and training."
+    },
+    "luma-photon": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/image-generation/luma-photon/SKILL.md",
+      "boundary": "Reference count documentation conflict (four vs eight); source conservative four, polling route; recheck before use."
+    },
+    "midjourney-image": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/image-generation/midjourney-image/SKILL.md",
+      "boundary": "Manual web/Discord surfaces; assign style-reference separately from identity/layout; no presumed public unattended API."
+    },
+    "openai-gpt-image": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/image-generation/openai-gpt-image/SKILL.md",
+      "boundary": "Direct images vs conversational edit; alpha mask for constrained edit, reference index roles; validate unchanged regions and exact text."
+    },
+    "recraft-image-design": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/image-generation/recraft-image-design/SKILL.md",
+      "boundary": "Raster versus vector models; source reports V4.1 image-to-image conflict and V3-only localized edits; verify live contract."
+    },
+    "runway-image": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/image-generation/runway-image/SKILL.md",
+      "boundary": "Text image vs tagged reference image; model-specific required reference counts; async retrieval."
+    },
+    "stability-ai-image": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/image-generation/stability-ai-image/SKILL.md",
+      "boundary": "Binary bytes versus JSON/base64 response; retain content type, request ID, finish reason and seed; hosted and weights rights separate."
+    },
+    "xai-grok-imagine-image": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/image-generation/xai-grok-imagine-image/SKILL.md",
+      "boundary": "Base64/URL/Files lifecycles separate; never send API auth to artifact CDN; reference edit versus text mode."
+    },
+    "alibaba-wan-video": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/video-generation/alibaba-wan-video/SKILL.md",
+      "boundary": "Hosted async DashScope header and separate local open-weight route; pin exact model and hardware/weights license."
+    },
+    "amazon-nova-reel": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/video-generation/amazon-nova-reel/SKILL.md",
+      "boundary": "Manual multishot six-second segments versus text-video insert; source documents silent 24fps output; independently add soundtrack."
+    },
+    "google-gemini-omni-video": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/video-generation/google-gemini-omni-video/SKILL.md",
+      "boundary": "Task under generation_config.video_config; REST model_output step differs SDK output_video; source excludes audio reference and extension."
+    },
+    "google-veo": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/video-generation/google-veo/SKILL.md",
+      "boundary": "Developer versus Cloud route and generation mode; source first-party schema/card conflicts require preflight; do not use generic fields blindly."
+    },
+    "higgsfield-video": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/video-generation/higgsfield-video/SKILL.md",
+      "boundary": "DoP camera preset, Soul ID continuity and Cinema Studio multi-shot controls distinct from underlying model; partial API boundary."
+    },
+    "kling-video": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/video-generation/kling-video/SKILL.md",
+      "boundary": "V3 start/end frame and single/multi-shot versus Omni reference video, Elements, edit; reference combinations model-specific."
+    },
+    "ltx-2-video": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/video-generation/ltx-2-video/SKILL.md",
+      "boundary": "Hosted and local weights different; last-frame control source limited to 2.3 I2V; probe source streams before send."
+    },
+    "luma-ray-video": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/video-generation/luma-ray-video/SKILL.md",
+      "boundary": "Generation, edit, reframe and keyframes distinct; source Ray 3.2 route; actual generation status/artifact required."
+    },
+    "midjourney-video": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/video-generation/midjourney-video/SKILL.md",
+      "boundary": "Manual starting-frame animation and continuation, not image-model version or unattended service API."
+    },
+    "minimax-hailuo-video": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/video-generation/minimax-hailuo-video/SKILL.md",
+      "boundary": "Video Agent/template separate from general generation; no documented audio controls on ordinary clip route in source."
+    },
+    "moonvalley-marey": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/video-generation/moonvalley-marey/SKILL.md",
+      "boundary": "Silent shot output and filmmaker control route; audio/lip sync handled separately; verify licensed-data claims vs terms."
+    },
+    "nvidia-cosmos-video": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/video-generation/nvidia-cosmos-video/SKILL.md",
+      "boundary": "Full local omni weights versus smaller NIM generation package not equivalent; pin checkpoint, task and hardware profile."
+    },
+    "pika-video": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/video-generation/pika-video/SKILL.md",
+      "boundary": "Pikaframes still-to-still transitions, Pikaformance audio-driven face, ordinary clip generation/edit tools distinct."
+    },
+    "runway-video": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/video-generation/runway-video/SKILL.md",
+      "boundary": "Gen-4.5 T2V versus I2V different aspect sets; explicit first-image position; Gen-4 Turbo requires image."
+    },
+    "seedance-2-0": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/video-generation/seedance-2-0/SKILL.md",
+      "boundary": "Assign image reference to subject/style, video to motion, audio to timbre/rhythm; first/last-frame mode versus joint A/V."
+    },
+    "tencent-hunyuanvideo": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/video-generation/tencent-hunyuanvideo/SKILL.md",
+      "boundary": "TokenHub hosted vs local HunyuanVideo-1.5 weights; check region/license and GPU/disk scope separately."
+    },
+    "video-generation-gateways": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/video-generation/video-generation-gateways/SKILL.md",
+      "boundary": "Gateway async submit/status/artifact contracts differ; failover must preserve intent and avoid duplicate paid calls."
+    },
+    "vidu-video": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/video-generation/vidu-video/SKILL.md",
+      "boundary": "Q-series clip generation and S1 interactive digital-human session use different endpoints, billing and media/control paths."
+    },
+    "xai-grok-imagine-video": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/video-generation/xai-grok-imagine-video/SKILL.md",
+      "boundary": "Consumer Grok product naming not API model slug; video generation/edit operation and rate/duration approval distinct from image."
+    },
+    "topaz-video-enhancement": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/video-enhancement/topaz-video-enhancement/SKILL.md",
+      "boundary": "Select enhancement, upscale or interpolation by defect; compare source/target edges, cadence and invented detail; no original generation."
+    }
+  }
+}

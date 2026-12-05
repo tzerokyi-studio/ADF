@@ -1,0 +1,33 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "ascii-crt",
+  "effect": "Monochrome phosphor glyphs",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/ascii-crt/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Measure glyph coverage and sort density ramp; average source into cells",
+    "Select glyph by tone with cell-based dither and optional local contrast",
+    "Use analytic phosphor decay, monochrome scanline treatment without RGB grille"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "densityGlyph"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "afterglow"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "scanlineGain"
+    }
+  ],
+  "acceptance": "Check monotonic density and frame-order independence, readable silhouettes.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

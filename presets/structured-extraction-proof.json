@@ -1,0 +1,18 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.structured-extraction-proof",
+  "rules": [
+    {
+      "when": "source_population_unknown",
+      "select": [
+        "observe.subject-inventory"
+      ]
+    },
+    {
+      "when": "comparable_cost_claim",
+      "select": [
+        "preset.measured-improvement"
+      ]
+    }
+  ]
+}

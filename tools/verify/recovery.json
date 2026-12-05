@@ -1,0 +1,12 @@
+{
+  "schema": "adf/recovery@1",
+  "events": {
+    "execution_error": "DIAGNOSE",
+    "fail": "REPAIR",
+    "unknown": "OBSERVE_OR_STOP",
+    "premise_mismatch": "RECOMPOSE",
+    "intent_ambiguity": "RESOLVE_INTENT",
+    "external_blocker": "ALTERNATIVE_OR_STOP",
+    "permission_missing": "RESOLVE_AUTHORITY"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "engraving",
+  "effect": "Form-following crosshatch",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/engraving/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Clip multiple hatch families to actual occluding geometry",
+    "Modulate line width along individual tapered strokes; density follows shading",
+    "Scale hatch spacing by object size; paper remains registered during zoom"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "brushRibbon"
+    }
+  ],
+  "acceptance": "Check clipped hatching, distant shape legibility and world-space registration.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

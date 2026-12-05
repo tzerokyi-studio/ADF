@@ -1,0 +1,586 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "ui-pyside6-qss",
+  "entries": [
+    {
+      "id": "pyside6-qss.theme-mode",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Apply inherited toolkit theme",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#theme-mode"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.theme-accent",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Apply theme-owned accent",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#theme-accent"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.label-role",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Choose themed text role",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#label-role"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.fluent-layout",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Apply selected library layout",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#fluent-layout"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.fluent-card",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Construct themed card",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#fluent-card"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.fluent-page",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Register shell page",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#fluent-page"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.navigation-icon",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind navigation glyph",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#navigation-icon"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.content-height",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Keep content widget at natural height",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#content-height"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.layout-spacing",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Apply explicit spacing",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#layout-spacing"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.scroll-viewport",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Make overflowing Qt content reachable",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#scroll-viewport"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.retained-page",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Retain page state",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#retained-page"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.minimum-window",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Set measured minimum geometry",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#minimum-window"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.layout-weight",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Allocate primary task space",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#layout-weight"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.property-animation",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Animate one owned property",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#property-animation"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.easing-curve",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Choose settling curve",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#easing-curve"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.animation-retrigger",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve an interrupted animation",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#animation-retrigger"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.reduced-motion",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Set final state without motion when required",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#reduced-motion"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.worker-one-shot",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Execute bounded one-shot computation off GUI thread",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#worker-one-shot"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.worker-affinity",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Move an unparented worker to its worker thread",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#worker-affinity"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.worker-start",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Start managed work",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#worker-start"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.queued-result",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Marshal worker result to GUI owner",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#queued-result"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.defer-ui",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Schedule GUI delay without blocking",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#defer-ui"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.progress-throttle",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Coalesce progress signals",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#progress-throttle"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.progress-display",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Render known or unknown work progress",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#progress-display"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.cancel-worker",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Request cooperative cancellation",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#cancel-worker"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.result-identity",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Ignore stale job results",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#result-identity"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.worker-quit",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "End event loop after work finishes",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#worker-quit"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.worker-dispose",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Dispose after thread completion",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#worker-dispose"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.close-pending",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Defer owner close until worker stops",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#close-pending"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.model-view",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind collection model to native view",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#model-view"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.delegate-paint",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Paint rows without per-row widgets",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#delegate-paint"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.model-reset",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Reset model data",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#model-reset"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.model-delta",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Notify scoped model mutation",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#model-delta"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.restore-selection",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Restore relevant selected item",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#restore-selection"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.dialog-owner",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Create owner-scoped confirmation",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#dialog-owner"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.safe-default",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Set non-destructive initial dialog choice",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#safe-default"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.accessible-name",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Name icon control for accessibility",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#accessible-name"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.keyboard-focus",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Make Qt control reachable",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#keyboard-focus"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.label-buddy",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Associate label to field",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#label-buddy"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.search-control",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Use selected search input",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#search-control"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.input-validator",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Constrain line input",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#input-validator"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.spin-range",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Constrain numeric spin input",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#spin-range"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.antialias",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Antialias vector paint",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#antialias"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.dpr-buffer",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Allocate DPR-correct paint buffer",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#dpr-buffer"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.paint-cache",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Reuse valid painted artwork",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#paint-cache"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.hidden-paint",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Skip hidden paint work",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#hidden-paint"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "pyside6-qss.worker-dispatch",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Configure managed Qt worker and queued GUI result delivery",
+      "entry": {
+        "label": "molecule candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#worker-dispatch"
+      },
+      "domain": "ui-pyside6-qss"
+    },
+    {
+      "id": "preset.pyside6-qss.async-job",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Select applicable Qt asynchronous work, progress and lifecycle effects",
+      "entry": {
+        "label": "preset candidate",
+        "target": "packages/tzaim/design/domains/pyside6-qss.md#async-job"
+      },
+      "domain": "ui-pyside6-qss",
+      "quarks": [
+        "packages/tzaim/design/domains/pyside6-async-job.json"
+      ],
+      "route": "packages/tzaim/design/domains/pyside6-async-job.json"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "isometric-picture-book",
+  "effect": "Footprint-sorted illustration",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/isometric-picture-book/STYLE.md",
+    "reviewed": "bounded excerpt of materials/rendering section"
+  },
+  "methods": [
+    "Use floor-footprint sorting rather than elevated center for billboards and objects",
+    "Use flat face tones and actual cutaway geometry; handle interlocking items explicitly"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "isoPoint"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "faceTone"
+    }
+  ],
+  "acceptance": "Check seated figures and front/back overlap.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

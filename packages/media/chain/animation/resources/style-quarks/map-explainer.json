@@ -1,0 +1,32 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "map-explainer",
+  "effect": "Geographic terrain route film",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/map-explainer/STYLE.md",
+    "reviewed": "bounded excerpt of materials/rendering section"
+  },
+  "methods": [
+    "Register elevation and imagery by CRS and measured units; manage overlapping resolution levels without double surfaces",
+    "Use source-based bathymetry and routes, projected minimum line width, length-addressed reveal and moving head"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "lodWeights"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "pathPoint"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "scaledStroke"
+    }
+  ],
+  "acceptance": "Check geographic registration, units and route source; not navigation without real data.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

@@ -1,0 +1,14 @@
+# Candidate score isolation proof (木) — experimental composition candidate
+
+**Trigger:** an allegedly candidate-independent scoring stage is being evaluated for safe reuse across different candidate batches, or unexplained batch/position effects need localization. Not for intentionally joint scoring, ordinary ranking quality evaluation, or a requirement to cache. Input: authorized representative scorer, fixed request/context, version, anchor identities and feature snapshots, independently specified companion/order variations, numeric comparison policy and allowed nondeterminism. Return: observed per-anchor discrepancies, missing/duplicate observations, tested scope and unresolved applicability.
+
+| Role | Existing connection |
+| --- | --- |
+| 水 | [Execution-path](../atoms/subject-observation.md#observeexecution-path-水): locate the actual scoring stage before any intentionally joint normalization, diversity or selection, and identify all result-affecting inputs. Observe actual scores, not just ranks. |
+| 金 | Freeze the scoring invariant and required anchor IDs. Hold request, features, version and randomness policy fixed; choose representative singleton/companion additions, removals, permutations and repeats where supported. A missing anchor is not dropped from the expected population. |
+| 火/土 | Invoke the authorized scorer on each declared case; compare the same anchor projection using [keyed-rows](../tools/verify/KEYED_ROWS.md) for exact supported types, or an existing numerical comparator with explicitly adopted tolerance. Treat missing, duplicate or malformed observations as failure/UNKNOWN under the actual contract, not agreement. |
+| 金/土 | Localize observed differences to the actual changed boundary. A changed score does not alone prove cross-candidate causation if other inputs drifted. Reuse [metric-trial](../tools/verify/METRIC_TRIAL.md) for separately measured optimization claims. |
+
+**Bypass:** intentional joint scorers need a context-aware reuse contract, not a forced isolation gate. For a single ordinary keyed comparison call its owner directly. Use [retrieval-context-proof](retrieval-context-proof.md) when final delivered context is the required effect. Score invariance on finite tests neither proves general independence nor establishes cache identity completeness, authorization, calibration, quality, or speed. No new atom, scorer, caching engine, fixed tolerance or mandatory pipeline stages.
+
+[Fixture](../experiments/fixtures/ecc_score_isolation_probe.py) exercises synthetic integer scorers and the existing keyed-row verifier. Source: ECC recsys-pipeline-architect; the broader six-stage pattern is attributed by ECC to xAI's open-source recommendation algorithm. No production model, independently selected preset trial or cost gain demonstrated.

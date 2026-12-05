@@ -1,0 +1,65 @@
+{
+  "recipes": {
+    "shot_color_match": {
+      "group": "finishing",
+      "source": "skills/still-to-film/references/finishing.md",
+      "parameters": {
+        "filters": [
+          "eq",
+          "colorbalance"
+        ],
+        "working_format": "gbrp",
+        "interval": "explicit",
+        "keys": [
+          "sat",
+          "contrast",
+          "bright",
+          "gamma",
+          "rs",
+          "gs",
+          "bs",
+          "rm",
+          "gm",
+          "bm",
+          "rh",
+          "gh",
+          "bh"
+        ]
+      },
+      "operation": "Correct shots before global grade; compare neighbors.",
+      "failure_boundary": "Bind exact interval boundaries."
+    },
+    "film_look": {
+      "group": "finishing",
+      "source": "skills/still-to-film/references/finishing.md",
+      "parameters": {
+        "example_colorbalance": {
+          "rs": -0.025,
+          "gs": -0.005,
+          "bs": 0.04,
+          "rh": 0.035,
+          "gh": 0.01,
+          "bh": -0.03
+        },
+        "contrast": 1.04,
+        "saturation": 0.97,
+        "grain": 3,
+        "vignette": "PI/5.8",
+        "output": "bt709 limited yuv420p"
+      },
+      "operation": "Optional grade, temporal grain, vignette.",
+      "failure_boundary": "HOME example only; check metadata, casts."
+    },
+    "music_fade": {
+      "group": "finishing",
+      "source": "skills/still-to-film/references/finishing.md",
+      "parameters": {
+        "filter": "afade",
+        "curve": "qsin",
+        "example_gain_db": -3
+      },
+      "operation": "Fade approved music from chosen time to end; measure gain.",
+      "failure_boundary": "Use existing mix; no implicit music."
+    }
+  }
+}

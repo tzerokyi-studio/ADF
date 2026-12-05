@@ -1,0 +1,19 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "spy-titles",
+  "effect": "Cutout silhouette title animation",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/spy-titles/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Cache cutout edge irregularity in object coordinates; use contrasting narrow separators between overlapping pieces",
+    "Use stable silhouette identifiers and let accent color communicate motion or focus"
+  ],
+  "available_helpers": [],
+  "acceptance": "Check silhouettes in thumbnail and fixed edge shape under motion.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

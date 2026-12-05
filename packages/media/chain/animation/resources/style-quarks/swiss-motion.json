@@ -1,0 +1,24 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "swiss-motion",
+  "effect": "Modular typography composition",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/swiss-motion/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Derive grid modules from semantic content and align layout through a shared camera transform",
+    "Join adjacent solid cells to avoid seams; keep hierarchy clear without decorative effects"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "cameraPoint"
+    }
+  ],
+  "acceptance": "Check content-driven alignment and actual reading bounds.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

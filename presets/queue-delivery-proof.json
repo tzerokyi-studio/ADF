@@ -1,0 +1,18 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.queue-delivery-proof",
+  "rules": [
+    {
+      "when": "claim_commit_ack_path_unclear",
+      "select": [
+        "observe.execution-path"
+      ]
+    },
+    {
+      "when": "population_accounting_needed",
+      "select": [
+        "preset.data-movement-proof"
+      ]
+    }
+  ]
+}

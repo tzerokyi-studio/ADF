@@ -1,0 +1,14 @@
+{
+  "react": {
+    "ref_prop": "19",
+    "useActionState": "19",
+    "useOptimistic": "19",
+    "useEffectEvent": "19.2",
+    "source_rsc_floor": "19.2.1 (historical source recommendation; not current security assurance)"
+  },
+  "nextjs": {
+    "proxy_file": "16",
+    "cache_components": "16",
+    "source_cache_reference": "16.2+"
+  }
+}

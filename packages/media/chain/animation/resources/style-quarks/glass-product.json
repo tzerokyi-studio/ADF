@@ -1,0 +1,24 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "glass-product",
+  "effect": "Physical transparent product lighting",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/glass-product/STYLE.md",
+    "reviewed": "bounded excerpt of materials/rendering section"
+  },
+  "methods": [
+    "Use geometric emissive strip cards in reflection environment rather than fake screen highlights",
+    "Choose transparent/frosted material by physical effect; include appropriate opaque backing and verify provider transmission limits"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "fresnelWeight"
+    }
+  ],
+  "acceptance": "Check moving highlights and transmission, actual product geometry.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

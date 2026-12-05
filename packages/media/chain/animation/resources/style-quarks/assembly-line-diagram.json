@@ -1,0 +1,28 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "assembly-line-diagram",
+  "effect": "Vector process cutaway",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/assembly-line-diagram/STYLE.md",
+    "reviewed": "bounded excerpt of materials/rendering section"
+  },
+  "methods": [
+    "Represent flow channels and chambers explicitly; draw pipe rim, fill and masked highlight from same path",
+    "Keep plate registration fixed; scale detail and labels with camera; anchor flow to actual process order"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "scaledStroke"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "pathPoint"
+    }
+  ],
+  "acceptance": "Check continuity and process labels.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

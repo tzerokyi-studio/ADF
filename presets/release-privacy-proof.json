@@ -1,0 +1,24 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.release-privacy-proof",
+  "rules": [
+    {
+      "when": "committed_change_scope_needed",
+      "select": [
+        "observe.git-delta"
+      ]
+    },
+    {
+      "when": "staged_secret_hint_triage_needed",
+      "select": [
+        "observe.staged-secret-hint"
+      ]
+    },
+    {
+      "when": "supported_scanner_report_check_needed",
+      "select": [
+        "verify.scanner-report"
+      ]
+    }
+  ]
+}

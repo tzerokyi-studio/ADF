@@ -1,0 +1,9 @@
+{
+  "typescript": {
+    "snippet": "const noSpaces: ValidatorFn = control => typeof control.value === 'string' && control.value.includes(' ') ? { noSpaces: true } : null;",
+    "valid_return": null,
+    "invalid_return": {
+      "noSpaces": true
+    }
+  }
+}

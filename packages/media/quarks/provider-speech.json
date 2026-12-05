@@ -1,0 +1,132 @@
+{
+  "status": "historical-provider-reference-candidate",
+  "source_revision": "8c85352d5d75d4dcbe58480bd138e37b9742bab1",
+  "source_fact_date": "2026-07-10 snapshot; not current verification",
+  "boundary": "Independent on-demand provider records; no current model/price/availability claim, installation, credential, paid request or provider admission. Common authority, retry and output proof stay with existing ADF owners.",
+  "records": {
+    "d-id-avatar-video": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/avatar-video/d-id-avatar-video/SKILL.md",
+      "boundary": "Portrait talk/presenter generation vs realtime agent; script/voice/consent requirements differ."
+    },
+    "hedra-character-video": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/avatar-video/hedra-character-video/SKILL.md",
+      "boundary": "Image+audio avatar model, duration driven by audio; progress and ETA from actual job."
+    },
+    "heygen-avatar-video": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/avatar-video/heygen-avatar-video/SKILL.md",
+      "boundary": "Direct avatar script/video vs cinematic avatar prompt vs translation/lipsync of existing picture; don't regenerate accepted picture unnecessarily."
+    },
+    "synthesia-avatar-video": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/avatar-video/synthesia-avatar-video/SKILL.md",
+      "boundary": "From-scratch /v2/videos vs published-template fromTemplate; template variables and consent separate."
+    },
+    "tavus-replica-video": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/avatar-video/tavus-replica-video/SKILL.md",
+      "boundary": "Face ID becomes replica_id for generation; async video and CVI/PAL conversation are distinct."
+    },
+    "kling-advanced-lip-sync": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/lip-sync/kling-advanced-lip-sync/SKILL.md",
+      "boundary": "Identify face then explicitly select face and accepted audio interval before task; final picture sync QA."
+    },
+    "sync-labs-lipsync": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/lip-sync/sync-labs-lipsync/SKILL.md",
+      "boundary": "Choose frontal baseline versus profile/occluded-mouth model; evaluate mouth texture, preserve non-mouth regions."
+    },
+    "azure-speech": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/speech-and-voice/azure-speech/SKILL.md",
+      "boundary": "Batch/fast/stream STT and TTS/translation/avatars separate; short-audio REST not real-time diarization."
+    },
+    "deepgram-speech": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/speech-and-voice/deepgram-speech/SKILL.md",
+      "boundary": "Separate ASR model/language/diarization from Aura TTS, preserve timestamps/confidence and channels."
+    },
+    "elevenlabs-dubbing-voice-conversion": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/speech-and-voice/elevenlabs-dubbing-voice-conversion/SKILL.md",
+      "boundary": "Dubbing translates existing media; voice changer transforms same-language performance; isolation separates signal."
+    },
+    "google-cloud-speech": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/speech-and-voice/google-cloud-speech/SKILL.md",
+      "boundary": "STT V2 recognize/stream/batch vs cloud TTS and separate prompted Gemini TTS route."
+    },
+    "nvidia-speech-nim": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/speech-and-voice/nvidia-speech-nim/SKILL.md",
+      "boundary": "ASR→NMT→TTS composition not equivalent to native duplex VoiceChat; select exact service profile."
+    },
+    "openai-audio": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/speech-and-voice/openai-audio/SKILL.md",
+      "boundary": "File speech, transcribe, translation and audio chat separate; diarized output lacks word timestamp options in source; inspect exact model contract."
+    },
+    "amazon-transcribe": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/speech-to-text/amazon-transcribe/SKILL.md",
+      "boundary": "Channel identity vs speaker diarization distinct; speaker labels not human identities; bind selected mode and actual sample rate."
+    },
+    "assemblyai-transcription": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/speech-to-text/assemblyai-transcription/SKILL.md",
+      "boundary": "Async file, short sync, streaming turn events; milliseconds and partial/final distinction; close session on termination."
+    },
+    "elevenlabs-scribe": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/speech-to-text/elevenlabs-scribe/SKILL.md",
+      "boundary": "Word/character/none timing granularity; source duration conflict for multichannel; preserve separate channels and final timing evidence."
+    },
+    "amazon-polly": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/text-to-speech/amazon-polly/SKILL.md",
+      "boundary": "Standard/neural/long-form/generative engines differ in SSML and speech marks; generative lacks speech marks in source."
+    },
+    "byteplus-seed-speech-tts": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/text-to-speech/byteplus-seed-speech-tts/SKILL.md",
+      "boundary": "Protocol/model-dependent timestamps and normalization; monotonic bounded word timings must be observed."
+    },
+    "cartesia-sonic": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/text-to-speech/cartesia-sonic/SKILL.md",
+      "boundary": "HTTP/SSE/WebSocket routes and voice-changer separate; phoneme/pronunciation controls tied to selected model."
+    },
+    "elevenlabs-tts": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/text-to-speech/elevenlabs-tts/SKILL.md",
+      "boundary": "Voice library notice/disable times; model-specific pronunciation and acting controls; preserve approved voice fallback."
+    },
+    "fish-audio-tts": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/text-to-speech/fish-audio-tts/SKILL.md",
+      "boundary": "Hosted API and local open weights distinct commercial-license conditions; verify exact release before deployment."
+    },
+    "hume-octave": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/text-to-speech/hume-octave/SKILL.md",
+      "boundary": "Utterance continuation and acting description model-dependent; source Octave 1 description vs Octave 2 preview constraints."
+    },
+    "kokoro-tts": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/text-to-speech/kokoro-tts/SKILL.md",
+      "boundary": "Local fixed 24kHz mono, Misaki/espeak pronunciation; existing ADF Kokoro owner; no new TTS engine."
+    },
+    "minimax-speech": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/text-to-speech/minimax-speech/SKILL.md",
+      "boundary": "Sync HTTP/WebSocket vs long async T2A; voice design/clone separate."
+    },
+    "qwen3-tts": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/text-to-speech/qwen3-tts/SKILL.md",
+      "boundary": "Local weights and hosted models for built-in, instruction, design and clone variants; language and GPU proof per selected checkpoint."
+    },
+    "resemble-chatterbox": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/text-to-speech/resemble-chatterbox/SKILL.md",
+      "boundary": "Local Chatterbox/Multi vs hosted Turbo and streaming; voice reference permission and model-specific languages."
+    },
+    "volcengine-doubao-speech-tts": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/text-to-speech/volcengine-doubao-speech-tts/SKILL.md",
+      "boundary": "Seed TTS 1.0/2.0 and ICL resource IDs tied to protocol; reconcile async result before retry."
+    },
+    "elevenlabs-agents": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/voice-agents/elevenlabs-agents/SKILL.md",
+      "boundary": "Realtime turn taking, interruptions, knowledge and tool calls; measure first-audio latency and tool reliability separately."
+    },
+    "gemini-live-audio": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/voice-agents/gemini-live-audio/SKILL.md",
+      "boundary": "Stateful Live WebSocket vs Interactions and Cloud surfaces; translation session distinct; transport and access version-specific."
+    },
+    "hume-evi": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/voice-agents/hume-evi/SKILL.md",
+      "boundary": "Stream small audio buffers; tool-call support depends on supplemental LLM configuration."
+    },
+    "openai-realtime-voice": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/providers/voice-agents/openai-realtime-voice/SKILL.md",
+      "boundary": "Speech-to-speech realtime vs chained STT/text/TTS; transcription/translation separate session types; WebRTC browser and server WebSocket."
+    }
+  }
+}

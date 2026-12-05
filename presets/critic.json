@@ -1,0 +1,49 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.critic",
+  "rules": [
+    {
+      "when": "subject_boundary_missing",
+      "select": [
+        "observe.subject-inventory"
+      ]
+    },
+    {
+      "when": "actual_behavior_unclear",
+      "select": [
+        "observe.execution-path"
+      ]
+    },
+    {
+      "when": "affected_structure_unclear",
+      "select": [
+        "analyze.subject-map",
+        "analyze.change-impact"
+      ]
+    },
+    {
+      "when": "external_evidence_missing",
+      "select": [
+        "preset.discovery-research"
+      ]
+    },
+    {
+      "when": "consequential_alternatives_unresolved",
+      "select": [
+        "preset.design-alternatives"
+      ]
+    },
+    {
+      "when": "repeated_failed_fixes_share_premise",
+      "select": [
+        "preset.premise-recovery"
+      ]
+    },
+    {
+      "when": "grounded_finding_needs_action",
+      "select": [
+        "analyze.actionable-feedback"
+      ]
+    }
+  ]
+}

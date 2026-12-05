@@ -1,0 +1,7 @@
+{
+  "typescript": {
+    "snippet": "renderer.setAnimationLoop((timestamp) => { timer.update(timestamp); const dt = timer.getDelta(); update(dt); renderer.render(scene, camera); });",
+    "stop": "renderer.setAnimationLoop(null)",
+    "timer_cleanup": "timer.dispose() where supported"
+  }
+}

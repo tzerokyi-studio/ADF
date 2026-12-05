@@ -1,0 +1,36 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "precise-mechanism",
+  "effect": "Kinematically accurate section diagram",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/precise-mechanism/STYLE.md",
+    "reviewed": "bounded excerpt of materials/rendering section"
+  },
+  "methods": [
+    "Use correct tooth count/module and involute profiles; couple rotations by actual transmission ratio",
+    "Use housing-only section plane with world-anchored hatching; highlight propagation from actual contact or energy entry"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "involutePoint"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "meshedGearAngle"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "planeSide"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "revealAmount"
+    }
+  ],
+  "acceptance": "Check gear ratio, tooth geometry and motion clearance; not manufacturing validation.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

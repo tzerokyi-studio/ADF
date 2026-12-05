@@ -1,0 +1,62 @@
+{
+  "schema": "adf/skill-parity@1",
+  "contract": {
+    "source_sha256": "45da8f543a12088f4d3c37af870362c3b7422ed03c2e2473a200807ebaae4994",
+    "candidate_sha256": "8dfc272f65768ea1914f6e3539f3a0ae2ed873a5d6f5da1d5839eef17d66c670",
+    "environment_sha256": "d14990bba5b500055affda6f112709439908da626a0f9f0d71d6cc6ebca92357",
+    "grader_sha256": "38869d59d44dc30eba7c5e39b0dc4e9607e79950efb2785b61102584fd7c3c90",
+    "required_effects": [
+      "abfs.typed-dependency-match"
+    ],
+    "cases": [
+      {
+        "id": "typed-dependency-match",
+        "task_sha256": "e74b9ed89734057133a3194e087439a7829b12fc37765682346fc3dafc418f94",
+        "trials": 1,
+        "criteria": [
+          {
+            "id": "known-answer",
+            "effect": "abfs.typed-dependency-match",
+            "requirement": "finite outputs equal independently established answers"
+          }
+        ]
+      }
+    ]
+  },
+  "observations": [
+    {
+      "case": "typed-dependency-match",
+      "trial": 1,
+      "arm": "source",
+      "contract_sha256": "fb4a3697c29afaa4be00f5bd9051f817839441144c8503f1118706e56e50533b",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/typed-dependency-match/source",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-typed-dependency-match-source",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION typed-dependency-match source"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "typed-dependency-match",
+      "trial": 1,
+      "arm": "candidate",
+      "contract_sha256": "fb4a3697c29afaa4be00f5bd9051f817839441144c8503f1118706e56e50533b",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/typed-dependency-match/candidate",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-typed-dependency-match-candidate",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION typed-dependency-match candidate"
+          ]
+        }
+      ]
+    }
+  ]
+}

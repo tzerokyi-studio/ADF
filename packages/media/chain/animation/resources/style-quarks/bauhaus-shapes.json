@@ -1,0 +1,19 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "bauhaus-shapes",
+  "effect": "Geometric composition and construction",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/bauhaus-shapes/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Use hard-edged opaque geometry, construction paths and actual geometric constraints",
+    "Hold material texture fixed while shapes move; crop decoration deliberately but retain compared geometry"
+  ],
+  "available_helpers": [],
+  "acceptance": "Check shared axes, visible comparison and meaningful construction marks.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

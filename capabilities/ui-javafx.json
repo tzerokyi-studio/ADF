@@ -1,0 +1,606 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "ui-javafx",
+  "entries": [
+    {
+      "id": "javafx.stage-start",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Initialize application stage",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#stage-start"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.fxml-load",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Load FXML and bind controller",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#fxml-load"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.classpath-resource",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve packaged resources",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#classpath-resource"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.module-access",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Declare required module access",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#module-access"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.package-app",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Package selected JavaFX runtime",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#package-app"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.writable-path",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve user-writable log/cache path",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#writable-path"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.css-role",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind semantic JavaFX style role",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#css-role"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.theme-switch",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Switch owned stylesheet",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#theme-switch"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.icon-provider",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Select compatible icon implementation",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#icon-provider"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.native-control",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Select semantic native control",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#native-control"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.shell-layout",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Allocate shell",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#shell-layout"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.form-layout",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Allocate form rows/columns",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#form-layout"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.group-layout",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Allocate sequential groups",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#group-layout"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.table-empty",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Expose empty data state",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#table-empty"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.table-columns",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind table column/sort/filter",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#table-columns"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.selection-summary",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Show relevant selected data summary",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#selection-summary"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.observable-list",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind observable collection",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#observable-list"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.cell-value",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind typed table cell value",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#cell-value"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.property-binding",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind view property to owner state",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#property-binding"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.listener-lifetime",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Manage listener side effect lifetime",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#listener-lifetime"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.virtualized-collection",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Realize native collection rows on demand",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#virtualized-collection"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.cell-reuse",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Reset recycled cell state",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#cell-reuse"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.collection-bulk",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Apply bulk collection update",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#collection-bulk"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.paged-data",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Load scoped data pages",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#paged-data"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.restore-selection",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve selected stable identity",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#restore-selection"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.canonical-action",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind action handler to owner command",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#canonical-action"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.key-binding",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind keyboard accelerator",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#key-binding"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.label-for",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Associate label and input",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#label-for"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.accessible-name",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Expose accessible control text",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#accessible-name"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.input-formatter",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Constrain field input",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#input-formatter"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.field-error",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind specific inline field error",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#field-error"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.modal-owner",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Open owner-scoped dialog",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#modal-owner"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.background-task",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Execute JavaFX background computation",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#background-task"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.task-progress",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Publish task progress/message",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#task-progress"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.ui-dispatch",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Marshal effect to FX owner",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#ui-dispatch"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.background-image",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Load image without blocking FX thread",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#background-image"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.cancel-task",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Cancel task cooperatively",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#cancel-task"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.result-identity",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Reject stale task completion",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#result-identity"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.scene-content",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Swap owned content in retained scene",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#scene-content"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.view-cache",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Retain valid view state",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#view-cache"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.role-navigation",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Expose actual authorized navigation",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#role-navigation"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.page-transition",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Animate route transition",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#page-transition"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.workflow-state",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Render actual workflow state",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#workflow-state"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.retry-context",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Retry local failure with retained context",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#retry-context"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.screen-model",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind complex view to screen model",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#screen-model"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.controller-factory",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve controller dependencies",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#controller-factory"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.service-owner",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Route business effect to authorized service",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#service-owner"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.preferences",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Persist user preferences separately",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#preferences"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.interaction-test",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Verify actual JavaFX interaction",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#interaction-test"
+      },
+      "domain": "ui-javafx"
+    },
+    {
+      "id": "javafx.service-test",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Verify service success/failure",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/javafx.md#service-test"
+      },
+      "domain": "ui-javafx"
+    }
+  ]
+}

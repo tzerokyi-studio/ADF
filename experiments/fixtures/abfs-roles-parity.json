@@ -1,0 +1,62 @@
+{
+  "schema": "adf/skill-parity@1",
+  "contract": {
+    "source_sha256": "426cc0f1623bef926d3cc0c27312f653e61c65b3efc2c7c2ec66890ebe9893fb",
+    "candidate_sha256": "f10b1550fa94f9bf1708329208ab18fddaad31e7ec1d2449808cdb7e60013d2f",
+    "environment_sha256": "d14990bba5b500055affda6f112709439908da626a0f9f0d71d6cc6ebca92357",
+    "grader_sha256": "170c8f126563c3a5bc346a391c58c7db5027d56ddfc108aac29e15a717cf9512",
+    "required_effects": [
+      "abfs.typed-build-access-roles"
+    ],
+    "cases": [
+      {
+        "id": "build-access-roles",
+        "task_sha256": "974a761ec5c3ab87d10ed78886368470f7d97a9b3c0ce26a9310fbff453808b8",
+        "trials": 1,
+        "criteria": [
+          {
+            "id": "known-answer",
+            "effect": "abfs.typed-build-access-roles",
+            "requirement": "all finite role outputs equal known answers"
+          }
+        ]
+      }
+    ]
+  },
+  "observations": [
+    {
+      "case": "build-access-roles",
+      "trial": 1,
+      "arm": "source",
+      "contract_sha256": "cd4eb59f5023f721314be5e6de9a158dbb44adf2e3fd5b9e648a9a2050e8a23e",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/build-access-roles/source",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-build-access-roles-source",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION build-access-roles source"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "build-access-roles",
+      "trial": 1,
+      "arm": "candidate",
+      "contract_sha256": "cd4eb59f5023f721314be5e6de9a158dbb44adf2e3fd5b9e648a9a2050e8a23e",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/build-access-roles/candidate",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-build-access-roles-candidate",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION build-access-roles candidate"
+          ]
+        }
+      ]
+    }
+  ]
+}

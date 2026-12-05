@@ -1,0 +1,144 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "business",
+  "entries": [
+    {
+      "id": "preset.brand-discovery",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Resumable brand discovery and attributed stakeholder reconciliation into a scoped identity brief.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/brand-discovery.md"
+      },
+      "route": "presets/brand-discovery.json",
+      "quarks": [
+        "presets/brand-discovery.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        }
+      ],
+      "domain": "business"
+    },
+    {
+      "id": "preset.campaign-composition",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Shared positioning and claim dependencies across campaign deliverables, with targeted rework.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/campaign-composition.md"
+      },
+      "route": "presets/campaign-composition.json",
+      "quarks": [
+        "presets/campaign-composition.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        }
+      ],
+      "domain": "business"
+    },
+    {
+      "id": "preset.carrier-portfolio-scenarios",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Compare qualified bids and normal/outage allocations under shared carrier capacity; no procurement authority.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/carrier-portfolio-scenarios.md"
+      },
+      "domain": "business"
+    },
+    {
+      "id": "preset.customer-billing-remediation",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Reconcile subscription intent, contract and entitlement evidence before scoped customer remediation; no billing authority.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/customer-billing-remediation.md"
+      },
+      "route": "presets/customer-billing-remediation.json",
+      "quarks": [
+        "presets/customer-billing-remediation.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        }
+      ],
+      "domain": "business"
+    },
+    {
+      "id": "preset.energy-tariff-scenarios",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Compare interval energy and demand charges with scenario-specific historical billing floors; no procurement authority.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/energy-tariff-scenarios.md"
+      },
+      "domain": "business"
+    },
+    {
+      "id": "preset.lead-intelligence",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Evidence-based prospect qualification, graph-derived introduction options and recipient drafts; no delivery grant.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/lead-intelligence.md"
+      },
+      "route": {
+        "when": "source_voice_effect_needed",
+        "select": [
+          "preset.source-voice-adaptation"
+        ]
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        }
+      ],
+      "domain": "business"
+    },
+    {
+      "id": "preset.logistics-exception-reconciliation",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Reconcile disputed shipment evidence while preserving urgent mitigation and separate verified obligation clocks; no claim-filing authority.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/logistics-exception-reconciliation.md"
+      },
+      "domain": "business"
+    }
+  ]
+}

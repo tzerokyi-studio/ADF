@@ -1,0 +1,342 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "ui-vue",
+  "entries": [
+    {
+      "id": "vue.hydration-boundary",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Constrain SSR and client hydration boundary",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#hydration-boundary"
+      },
+      "domain": "ui-vue",
+      "quarks": [
+        "packages/tzaim/design/quarks/astro-client-directives.json"
+      ]
+    },
+    {
+      "id": "vue.prehydrate-adjust",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Apply supported pre-hydration DOM adjustment",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#prehydrate-adjust"
+      },
+      "domain": "ui-vue"
+    },
+    {
+      "id": "vue.async-data",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind SSR-safe Nuxt async data and payload",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#async-data"
+      },
+      "domain": "ui-vue",
+      "quarks": [
+        "packages/tzaim/design/quarks/nuxt-version-reference.json"
+      ]
+    },
+    {
+      "id": "vue.request-action",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Execute explicit Nuxt request from event or server",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#request-action"
+      },
+      "domain": "ui-vue"
+    },
+    {
+      "id": "vue.ssr-state",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Own serializable Nuxt shared state",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#ssr-state"
+      },
+      "domain": "ui-vue"
+    },
+    {
+      "id": "vue.once-init",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Initialize Nuxt shared state once at intended scope",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#once-init"
+      },
+      "domain": "ui-vue"
+    },
+    {
+      "id": "vue.route-guard",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Apply framework navigation guard",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#route-guard"
+      },
+      "domain": "ui-vue"
+    },
+    {
+      "id": "vue.lazy-hydration",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Select supported component hydration timing",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#lazy-hydration"
+      },
+      "domain": "ui-vue",
+      "quarks": [
+        "packages/tzaim/design/quarks/astro-client-directives.json"
+      ]
+    },
+    {
+      "id": "vue.cookie-state",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind SSR-safe cookie value",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#cookie-state"
+      },
+      "domain": "ui-vue"
+    },
+    {
+      "id": "vue.cookie-refresh",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Refresh externally changed Nuxt cookie ref",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#cookie-refresh"
+      },
+      "domain": "ui-vue"
+    },
+    {
+      "id": "vue.nuxt-migration",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Resolve Nuxt version compatibility",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#nuxt-migration"
+      },
+      "domain": "ui-vue",
+      "quarks": [
+        "packages/tzaim/design/quarks/nuxt-version-reference.json"
+      ]
+    },
+    {
+      "id": "vue.ui-root",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind selected Nuxt UI app provider",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#ui-root"
+      },
+      "domain": "ui-vue"
+    },
+    {
+      "id": "vue.ui-slot-style",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Apply scoped Nuxt UI style override",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#ui-slot-style"
+      },
+      "domain": "ui-vue"
+    },
+    {
+      "id": "vue.ui-icons",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve Nuxt UI icon identity",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#ui-icons"
+      },
+      "domain": "ui-vue"
+    },
+    {
+      "id": "vue.ui-overlay",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Open controlled Nuxt UI overlay",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#ui-overlay"
+      },
+      "domain": "ui-vue"
+    },
+    {
+      "id": "vue.ui-table",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind Nuxt UI table data",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#ui-table"
+      },
+      "domain": "ui-vue"
+    },
+    {
+      "id": "vue.ui-table-sort",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Sort table through existing column owner",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#ui-table-sort"
+      },
+      "domain": "ui-vue"
+    },
+    {
+      "id": "vue.ui-feedback",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind Nuxt UI operation feedback",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#ui-feedback"
+      },
+      "domain": "ui-vue"
+    },
+    {
+      "id": "vue.ui-theme-toggle",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind fixed Tzaim theme command in Nuxt UI",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#ui-theme-toggle"
+      },
+      "domain": "ui-vue"
+    },
+    {
+      "id": "vue.ui-shortcuts",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind conditional Nuxt UI shortcuts",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#ui-shortcuts"
+      },
+      "domain": "ui-vue"
+    },
+    {
+      "id": "vue.ui-locale",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind Nuxt UI locale",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#ui-locale"
+      },
+      "domain": "ui-vue"
+    },
+    {
+      "id": "vue.ui-splitter",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind stable resizable Nuxt UI panels",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#ui-splitter"
+      },
+      "domain": "ui-vue"
+    },
+    {
+      "id": "vue.ui-file-input",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind Nuxt UI file selection",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#ui-file-input"
+      },
+      "domain": "ui-vue"
+    },
+    {
+      "id": "vue.ui-selection-limit",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Enforce actual checkbox selection limit",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#ui-selection-limit"
+      },
+      "domain": "ui-vue"
+    },
+    {
+      "id": "vue.ui-marquee",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Present controllable repeating content",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#ui-marquee"
+      },
+      "domain": "ui-vue"
+    },
+    {
+      "id": "vue.ui-chart",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind selected Nuxt UI chart renderer",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#ui-chart"
+      },
+      "domain": "ui-vue"
+    },
+    {
+      "id": "vue.ui-component-detection",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Restrict Nuxt UI component build detection",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/vue.md#ui-component-detection"
+      },
+      "domain": "ui-vue"
+    }
+  ]
+}

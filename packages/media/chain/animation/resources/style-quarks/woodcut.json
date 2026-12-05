@@ -1,0 +1,29 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "woodcut",
+  "effect": "Carved negative marks",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/woodcut/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Cut thin contours and broader highlight grooves out of dark relief mask",
+    "Orient hatch paths by surface direction and illumination; taper ends",
+    "Distinguish cut block view from printed impression; irregular edge and ink dropout"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "brushRibbon"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "inkOverprint"
+    }
+  ],
+  "acceptance": "Verify light marks are removed ink and form follows cuts.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

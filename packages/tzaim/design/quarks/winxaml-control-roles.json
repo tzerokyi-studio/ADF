@@ -1,0 +1,122 @@
+{
+  "navigation": {
+    "winui": {
+      "control": "NavigationView",
+      "properties": [
+        "MenuItems",
+        "PaneDisplayMode"
+      ]
+    },
+    "uwp": {
+      "control": "NavigationView",
+      "properties": [
+        "MenuItems"
+      ]
+    },
+    "uno": {
+      "control": "NavigationView",
+      "properties": [
+        "MenuItems"
+      ]
+    }
+  },
+  "status": {
+    "winui": {
+      "control": "InfoBar",
+      "properties": [
+        "IsOpen",
+        "Severity",
+        "Title"
+      ]
+    }
+  },
+  "onboarding": {
+    "winui": {
+      "control": "TeachingTip",
+      "properties": [
+        "Target",
+        "Title"
+      ]
+    }
+  },
+  "hierarchy": {
+    "winui": {
+      "control": "BreadcrumbBar",
+      "properties": [
+        "ItemsSource"
+      ]
+    }
+  },
+  "numeric": {
+    "winui": {
+      "control": "NumberBox",
+      "properties": [
+        "Value",
+        "Minimum",
+        "Maximum",
+        "SpinButtonPlacementMode"
+      ]
+    }
+  },
+  "collapse": {
+    "winui": {
+      "control": "Expander",
+      "properties": [
+        "Header",
+        "Content"
+      ]
+    }
+  },
+  "progress": {
+    "winui": {
+      "indeterminate": "ProgressRing.IsActive",
+      "determinate": "ProgressBar"
+    }
+  },
+  "actions": {
+    "uwp": {
+      "control": "CommandBar",
+      "item": "AppBarButton"
+    },
+    "uno": {
+      "control": "CommandBar",
+      "item": "AppBarButton"
+    }
+  },
+  "suggestion": {
+    "uwp": {
+      "control": "AutoSuggestBox",
+      "events": [
+        "TextChanged",
+        "SuggestionChosen",
+        "QuerySubmitted"
+      ]
+    }
+  },
+  "date": {
+    "uwp": {
+      "control": "CalendarDatePicker"
+    }
+  },
+  "time": {
+    "uwp": {
+      "control": "TimePicker"
+    }
+  },
+  "avatar": {
+    "uwp": {
+      "control": "PersonPicture",
+      "properties": [
+        "DisplayName",
+        "ProfilePicture"
+      ]
+    }
+  },
+  "boolean": {
+    "uno": {
+      "control": "ToggleSwitch",
+      "property": "IsOn",
+      "binding_mode": "TwoWay"
+    }
+  }
+}

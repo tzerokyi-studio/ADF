@@ -1,0 +1,9 @@
+# Resume Verification (木) — preset.resume-verification
+
+**Trigger:** a bounded set of read-only verification units must be executed or resumed under a real call budget. Not for modifying tasks, mandatory fresh checks, or mutable/unobserved state. **Inputs:** existing ordered plan, complete declared read footprints, actual policy, trusted current snapshot and scope, genuine prior receipts if any. **Return:** remaining verification units, supported evidence and outstanding conditions.
+
+[Resume connection Quark](resume-verification.json) → `resume_verification` in [structural path](../tools/analyze/structural_path.py) invokes the existing [batch-plan](../tools/analyze/BATCH_PLAN.md) atom directly. Bind the currently observed snapshot and scope; retain the returned contract digest and actual receipts at the mission owner. Only `dependency_ready` is a candidate for an authorized check; UNKNOWN means observe/replan. NO_PENDING closes the read-only plan only. Reobserve snapshot/policy on interruption; retain actual result/UNKNOWN, including timeouts. Use the existing CLI with `--current-snapshot <observed-digest> --current-scope <approved-scope>` to consume this same connection. Plain CLI retains ordinary planning.
+
+Use the record format and exit semantics at the effect owner, not an invented scheduler. Pairwise independence is advisory, never dispatch permission. Changed semantic contract, environment/scope or snapshot invalidates the corresponding receipts; do not turn a state-changing retry into a read-only resume. No second state store.
+
+**Proof / reproduction:** [resume distillation](../experiments/006-resume-distillation.md) and [fresh composed replay](../experiments/012-preset-restoration.md). Current test_batch_plan.py includes timeout, conflicting evidence, policy and stale-scope cases. Candidate until host integration and fresh-agent selection are demonstrated.

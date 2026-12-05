@@ -1,0 +1,126 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "ui-laravel",
+  "entries": [
+    {
+      "id": "laravel.csrf-form",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind protected Laravel form transport",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/laravel.md#csrf-form"
+      },
+      "domain": "ui-laravel"
+    },
+    {
+      "id": "laravel.eager-load",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Load Laravel relationships without N+1",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/laravel.md#eager-load"
+      },
+      "domain": "ui-laravel"
+    },
+    {
+      "id": "laravel.fragment-cache",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Cache scoped Laravel rendered fragment",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/laravel.md#fragment-cache"
+      },
+      "domain": "ui-laravel"
+    },
+    {
+      "id": "laravel.queue-job",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Dispatch authorized Laravel background work",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/laravel.md#queue-job"
+      },
+      "domain": "ui-laravel"
+    },
+    {
+      "id": "laravel.route-model",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve bound Laravel route model",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/laravel.md#route-model"
+      },
+      "domain": "ui-laravel"
+    },
+    {
+      "id": "laravel.response-cache",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Set Laravel HTTP cache policy",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/laravel.md#response-cache"
+      },
+      "domain": "ui-laravel"
+    },
+    {
+      "id": "laravel.resource-policy",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Authorize actual Laravel resource operation",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/laravel.md#resource-policy"
+      },
+      "domain": "ui-laravel"
+    },
+    {
+      "id": "laravel.upload-store",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Validate and store authorized Laravel upload",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/laravel.md#upload-store"
+      },
+      "domain": "ui-laravel"
+    },
+    {
+      "id": "laravel.signed-link",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Create scoped Laravel signed link",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/laravel.md#signed-link"
+      },
+      "domain": "ui-laravel"
+    },
+    {
+      "id": "laravel.inertia-shared",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Expose minimal Inertia shared props",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/laravel.md#inertia-shared"
+      },
+      "domain": "ui-laravel"
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "documents",
+  "entries": [
+    {
+      "id": "presentation.extract-content",
+      "roles": [
+        "Explore"
+      ],
+      "effect": "Extract bounded trusted PPTX text, image bytes and notes; not layout parity.",
+      "entry": {
+        "label": "Candidate",
+        "target": "packages/presentation/README.md#presentationextract-content"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/presentation/deck.py",
+          "symbol": "extract_pptx",
+          "scope": "Trusted bounded PPTX, existing python-pptx dependency; content only"
+        }
+      ],
+      "domain": "documents"
+    },
+    {
+      "id": "presentation.compose-html",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Construct bounded standalone browser deck from slide records and theme resources.",
+      "entry": {
+        "label": "Candidate",
+        "target": "packages/presentation/README.md#presentationcompose-html"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/presentation/deck.py",
+          "symbol": "render",
+          "scope": "Trusted bounded slide records, standalone HTML; no layout or delivery proof"
+        }
+      ],
+      "quarks": [
+        "packages/presentation/themes.py"
+      ],
+      "domain": "documents"
+    },
+    {
+      "id": "verify.docs-governance",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Read-only mapped documentation-role, link, ADR, evidence-reference and selected-module integrity checks; not semantic truth or completion proof.",
+      "entry": {
+        "label": "contract",
+        "target": "tools/verify/DOCS_GOVERNANCE.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "cli",
+          "path": "tools/verify/docs_governance/audit_docs.py",
+          "symbol": "main",
+          "argv": [
+            "python3",
+            "tools/verify/docs_governance/audit_docs.py"
+          ]
+        }
+      ],
+      "domain": "documents"
+    },
+    {
+      "id": "preset.document-field-placement",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Shared draft placement plus composer calibration/digest checks and separately authorized delivery.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/document-field-placement.md"
+      },
+      "route": "presets/document-field-placement.json",
+      "quarks": [
+        "presets/document-field-placement.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        }
+      ],
+      "domain": "documents"
+    },
+    {
+      "id": "preset.documentation-reconcile",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Reconcile code/document claims or review prose/comments without losing constraints.",
+      "entry": {
+        "label": "recipe",
+        "target": "presets/documentation-reconcile.md"
+      },
+      "route": "presets/documentation-reconcile.json",
+      "quarks": [
+        "presets/documentation-reconcile.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only classified missing registered effects; actual scope, behavior, authority and other owner obligations remain separate"
+        }
+      ],
+      "domain": "documents"
+    },
+    {
+      "id": "preset.esign-field-draft",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "E-sign draft/dry-run via shared field placement; stops before sending/signing.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/esign-field-draft.md"
+      },
+      "route": "presets/esign-field-draft.json",
+      "quarks": [
+        "presets/esign-field-draft.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        }
+      ],
+      "domain": "documents"
+    },
+    {
+      "id": "preset.knowledge-reconciliation",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Reconcile authorized canonical knowledge changes and derived views with per-target evidence.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/knowledge-reconciliation.md"
+      },
+      "route": {
+        "when": "existing_record_recall_or_current_identity_needed",
+        "select": [
+          "preset.context-handoff"
+        ]
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only explicitly classified missing effects; remaining semantic, provider and authorization obligations stay at their owners"
+        }
+      ],
+      "domain": "documents"
+    },
+    {
+      "id": "preset.presentation-production",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Compose slide content, theme, browser fit and conditional PDF delivery.",
+      "entry": {
+        "label": "Candidate",
+        "target": "presets/presentation-production.md"
+      },
+      "route": "presets/presentation-production.json",
+      "quarks": [
+        "presets/presentation-production.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only explicit classified domain effect needs; input binding, owner proof and provider execution remain separate"
+        }
+      ],
+      "domain": "documents"
+    },
+    {
+      "id": "preset.sealed-record-amendment",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Retain finalized original and link separately authorized corrections with lifecycle and audit readback.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/sealed-record-amendment.md"
+      },
+      "route": "presets/sealed-record-amendment.json",
+      "quarks": [
+        "presets/sealed-record-amendment.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        }
+      ],
+      "domain": "documents"
+    },
+    {
+      "id": "preset.source-voice-adaptation",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Reusable source-derived voice and claim-grounded channel drafts; no publishing grant.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/source-voice-adaptation.md"
+      },
+      "route": {
+        "when": "consequential_factual_preservation_check_needed",
+        "select": [
+          "preset.documentation-reconcile"
+        ]
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        }
+      ],
+      "domain": "documents"
+    }
+  ]
+}

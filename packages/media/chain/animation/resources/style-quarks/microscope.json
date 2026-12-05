@@ -1,0 +1,29 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "microscope",
+  "effect": "Registered resolution pyramid",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/microscope/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Map each resolution plate to common specimen coordinates and use valid coverage masks",
+    "Choose/blend levels by projected sampling ratio; do not invent missing detail",
+    "Keep annotations attached to specimen and show units from calibration"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "lodWeights"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "cameraPoint"
+    }
+  ],
+  "acceptance": "Check cross-level registration and calibrated measurements.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

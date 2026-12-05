@@ -1,0 +1,61 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.startup",
+  "rules": [
+    {
+      "when": "project_state_unknown",
+      "select": [
+        "preset.project-entry"
+      ]
+    },
+    {
+      "when": "scope_or_acceptance_missing",
+      "select": [
+        "preset.spec-scope"
+      ]
+    },
+    {
+      "when": "consequential_owner_decision_missing",
+      "select": [
+        "preset.intent-clarification"
+      ]
+    },
+    {
+      "when": "implementation_path_unclear",
+      "select": [
+        "analyze.mission-path"
+      ]
+    },
+    {
+      "when": "native_ui_contract_needed",
+      "select": [
+        "tzaim.design-contract",
+        "tzaim.rust-components"
+      ]
+    },
+    {
+      "when": "remote_change_needed",
+      "select": [
+        "transform.github-remote-change"
+      ]
+    },
+    {
+      "when": "remote_runner_evidence_needed",
+      "select": [
+        "observe.github-actions"
+      ]
+    },
+    {
+      "when": "rust_verification_needed",
+      "select": [
+        "preset.rust-change-evidence"
+      ]
+    },
+    {
+      "when": "continuity_checkpoint_needed",
+      "select": [
+        "preset.context-handoff"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.mail-send-proof",
+  "rules": [
+    {
+      "when": "actual_account_or_payload_path_unclear",
+      "select": [
+        "observe.execution-path"
+      ]
+    },
+    {
+      "when": "serialized_mail_observation_needed",
+      "select": [
+        "observe.mail-wire"
+      ]
+    }
+  ]
+}

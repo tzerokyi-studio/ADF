@@ -1,0 +1,24 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "kino-montage",
+  "effect": "Constructivist montage",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/kino-montage/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Arrange angled graphic blocks, documentary windows, cutout figures and type along a shared visual axis",
+    "Create a stable print-tone conversion per source and use licensed masks or segmentation for cutouts"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "clipGrade"
+    }
+  ],
+  "acceptance": "Check readable composition and legitimate asset provenance.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

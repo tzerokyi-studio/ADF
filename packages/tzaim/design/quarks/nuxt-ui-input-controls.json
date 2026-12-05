@@ -1,0 +1,25 @@
+{
+  "date": {
+    "component": "UInputDate",
+    "binding": "v-model",
+    "range": "range"
+  },
+  "tags": {
+    "component": "UInputTags",
+    "binding": "v-model",
+    "limit": "max"
+  },
+  "color": {
+    "component": "UColorPicker",
+    "binding": "v-model",
+    "format": "format"
+  },
+  "rich_text": {
+    "component": "UEditor",
+    "binding": "v-model"
+  },
+  "chat_prompt": {
+    "component": "UChatPrompt",
+    "binding": "v-model"
+  }
+}

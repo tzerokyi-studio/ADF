@@ -1,0 +1,24 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "text-flash-cuts",
+  "effect": "Hard graphic cuts with isolated art",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/text-flash-cuts/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Composite flat-color character masks and polygon graphics; recolor from reusable alpha silhouette",
+    "Reserve ghosted poses for deliberate motion accents; use actual readable text timing and avoid unsafe rapid flashing"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "steppedFrame"
+    }
+  ],
+  "acceptance": "Check reading windows and flash safety; no copied generated artwork.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

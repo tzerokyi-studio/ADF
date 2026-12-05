@@ -1,0 +1,15 @@
+{
+  "winui": {
+    "namespace": "Microsoft.UI.Xaml",
+    "package": "Microsoft.WindowsAppSDK"
+  },
+  "uwp": {
+    "namespace": "Windows.UI.Xaml",
+    "alternative": "selected WinUI 2 control namespace"
+  },
+  "uno": {
+    "namespace": "Microsoft.UI.Xaml",
+    "sdk": "Uno.Sdk",
+    "package": "Uno.WinUI"
+  }
+}

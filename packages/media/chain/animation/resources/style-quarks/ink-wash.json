@@ -1,0 +1,29 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "ink-wash",
+  "effect": "Wet/dry ink separation",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/ink-wash/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Build pressure-modulated paths with unequal bristle loading across width",
+    "Wet pigment diffusion and edge darkening; dry mask retains paper tooth",
+    "Keep unpainted negative space for water/mist, reduce contrast with distance"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "brushRibbon"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "inkOverprint"
+    }
+  ],
+  "acceptance": "Wet and dry layers must remain distinguishable; no temporal noise crawl.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

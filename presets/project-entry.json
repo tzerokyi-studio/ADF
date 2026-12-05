@@ -1,0 +1,36 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.project-entry",
+  "rules": [
+    {
+      "when": "entries_unknown",
+      "select": [
+        "observe.subject-inventory"
+      ]
+    },
+    {
+      "when": "behavior_boundary_unclear",
+      "select": [
+        "observe.execution-path"
+      ]
+    },
+    {
+      "when": "relationship_unclear",
+      "select": [
+        "analyze.subject-map"
+      ]
+    },
+    {
+      "when": "next_effect_unclear",
+      "select": [
+        "analyze.mission-path"
+      ]
+    },
+    {
+      "when": "continuity_needed",
+      "select": [
+        "preset.context-handoff"
+      ]
+    }
+  ]
+}

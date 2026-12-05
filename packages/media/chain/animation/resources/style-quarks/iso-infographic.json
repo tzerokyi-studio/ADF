@@ -1,0 +1,28 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "iso-infographic",
+  "effect": "Layered axonometric diagram",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/iso-infographic/STYLE.md",
+    "reviewed": "bounded excerpt of materials/rendering section"
+  },
+  "methods": [
+    "Project all geometry and labels with one isometric transform; light faces from normals in three tones",
+    "Sort simple objects by depth, explicitly group interlocking assemblies"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "isoPoint"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "faceTone"
+    }
+  ],
+  "acceptance": "Check overlap, projection and factual dimensions.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

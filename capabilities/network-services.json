@@ -1,0 +1,162 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "network-services",
+  "entries": [
+    {
+      "id": "observe.mail-wire",
+      "roles": [
+        "Explore"
+      ],
+      "effect": "Observe exact supplied MIME wire and decoded leaf identities, selected headers; not SMTP envelope or delivery.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "tools/analyze/MAIL_WIRE.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/mail_wire.py",
+          "symbol": "observe_mail"
+        }
+      ],
+      "domain": "network-services"
+    },
+    {
+      "id": "preset.mail-send-proof",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Bind authorized message, transport envelope and per-recipient send evidence; draft-only bypasses send.",
+      "entry": {
+        "label": "existing candidate",
+        "target": "presets/mail-send-proof.md"
+      },
+      "route": "presets/mail-send-proof.json",
+      "quarks": [
+        "presets/mail-send-proof.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only explicitly classified missing effects; remaining semantic, provider and authorization obligations stay at their owners"
+        }
+      ],
+      "domain": "network-services"
+    },
+    {
+      "id": "preset.network-review",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Protected, relationship-aware network retain/change proposals; no mutation grant.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/network-review.md"
+      },
+      "route": {
+        "when": "candidate_or_bridge_evidence_needed",
+        "select": [
+          "preset.lead-intelligence"
+        ]
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        }
+      ],
+      "domain": "network-services"
+    },
+    {
+      "id": "preset.notification-consolidation",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Reconcile causal notification occurrences, owner routing and uncertain delivery; no send grant.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/notification-consolidation.md"
+      },
+      "route": {
+        "when": "applicable_queue_provider_proof_needed",
+        "select": [
+          "preset.queue-delivery-proof"
+        ]
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        },
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/verify/effect_receipts.py",
+          "symbol": "assess",
+          "scope": "Receiver commit comparison only when exactly-one expected operation contract applies; not event identity, routing or send authority"
+        }
+      ],
+      "domain": "network-services"
+    },
+    {
+      "id": "preset.service-readiness-proof",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Distinguish service liveness, workload readiness and actual admission across scoped lifecycle transitions.",
+      "entry": {
+        "label": "existing candidate",
+        "target": "presets/service-readiness-proof.md"
+      },
+      "route": "presets/service-readiness-proof.json",
+      "quarks": [
+        "presets/service-readiness-proof.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        }
+      ],
+      "domain": "network-services"
+    },
+    {
+      "id": "preset.telemetry-proof",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Prove relevant operational observations and correlation through actual paths.",
+      "entry": {
+        "label": "recipe",
+        "target": "presets/telemetry-proof.md"
+      },
+      "route": "presets/telemetry-proof.json",
+      "quarks": [
+        "presets/telemetry-proof.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only explicitly classified missing effects; remaining semantic, provider and authorization obligations stay at their owners"
+        }
+      ],
+      "domain": "network-services"
+    }
+  ]
+}

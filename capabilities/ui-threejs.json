@@ -1,0 +1,360 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "ui-threejs",
+  "entries": [
+    {
+      "id": "threejs.renderer-owner",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Create and retain Three.js renderer",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#renderer-owner"
+      },
+      "domain": "ui-threejs"
+    },
+    {
+      "id": "threejs.pixel-budget",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Set renderer pixel density budget",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#pixel-budget"
+      },
+      "domain": "ui-threejs"
+    },
+    {
+      "id": "threejs.resize-view",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resize Three.js viewport and projection",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#resize-view"
+      },
+      "domain": "ui-threejs"
+    },
+    {
+      "id": "threejs.camera-frame",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Frame subject with Three.js camera",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#camera-frame"
+      },
+      "domain": "ui-threejs"
+    },
+    {
+      "id": "threejs.orbit-control",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind camera orbit interaction",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#orbit-control"
+      },
+      "domain": "ui-threejs",
+      "quarks": [
+        "packages/tzaim/design/quarks/threejs-addon-imports.json"
+      ]
+    },
+    {
+      "id": "threejs.drag-orbit",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Compute custom bounded orbit from pointer drag",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#drag-orbit"
+      },
+      "domain": "ui-threejs"
+    },
+    {
+      "id": "threejs.geometry-build",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Construct reusable Three.js geometry",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#geometry-build"
+      },
+      "domain": "ui-threejs"
+    },
+    {
+      "id": "threejs.buffer-update",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Update mutable GPU attribute",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#buffer-update"
+      },
+      "domain": "ui-threejs"
+    },
+    {
+      "id": "threejs.material-choice",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve Three.js material and reuse",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#material-choice"
+      },
+      "domain": "ui-threejs"
+    },
+    {
+      "id": "threejs.resource-release",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Release owned Three.js GPU resources",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#resource-release"
+      },
+      "domain": "ui-threejs"
+    },
+    {
+      "id": "threejs.light-setup",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind Three.js lighting for lit scene",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#light-setup"
+      },
+      "domain": "ui-threejs"
+    },
+    {
+      "id": "threejs.shadow-setup",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Enable selective Three.js shadows",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#shadow-setup"
+      },
+      "domain": "ui-threejs"
+    },
+    {
+      "id": "threejs.pointer-ndc",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Map pointer to canvas normalized coordinates",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#pointer-ndc"
+      },
+      "domain": "ui-threejs",
+      "quarks": [
+        "packages/tzaim/design/quarks/threejs-pointer-ndc-example.json"
+      ]
+    },
+    {
+      "id": "threejs.ray-pick",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve Three.js ray hit",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#ray-pick"
+      },
+      "domain": "ui-threejs"
+    },
+    {
+      "id": "threejs.hover-feedback",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind canvas hover cue to current hit",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#hover-feedback"
+      },
+      "domain": "ui-threejs"
+    },
+    {
+      "id": "threejs.render-loop",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Run a single scoped Three.js render driver",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#render-loop"
+      },
+      "domain": "ui-threejs",
+      "quarks": [
+        "packages/tzaim/design/quarks/threejs-frame-timer-example.json"
+      ]
+    },
+    {
+      "id": "threejs.frame-delta",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve frame time for Three.js animation",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#frame-delta"
+      },
+      "domain": "ui-threejs",
+      "quarks": [
+        "packages/tzaim/design/quarks/threejs-frame-timer-example.json"
+      ]
+    },
+    {
+      "id": "threejs.pointer-smoothing",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Smooth target-follow motion",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#pointer-smoothing"
+      },
+      "domain": "ui-threejs"
+    },
+    {
+      "id": "threejs.timeline",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind selected GSAP scene animation",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#timeline"
+      },
+      "domain": "ui-threejs"
+    },
+    {
+      "id": "threejs.scroll-path",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind scoped scroll-driven scene motion",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#scroll-path"
+      },
+      "domain": "ui-threejs"
+    },
+    {
+      "id": "threejs.instance-batch",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Batch repeated meshes through instancing",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#instance-batch"
+      },
+      "domain": "ui-threejs"
+    },
+    {
+      "id": "threejs.color-output",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve renderer color pipeline",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#color-output"
+      },
+      "domain": "ui-threejs"
+    },
+    {
+      "id": "threejs.fog-depth",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Apply intentional fog to scene",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#fog-depth"
+      },
+      "domain": "ui-threejs"
+    },
+    {
+      "id": "threejs.particle-cloud",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Construct efficient point cloud",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#particle-cloud"
+      },
+      "domain": "ui-threejs"
+    },
+    {
+      "id": "threejs.gltf-load",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Load and configure scoped glTF scene",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#gltf-load"
+      },
+      "domain": "ui-threejs",
+      "quarks": [
+        "packages/tzaim/design/quarks/threejs-addon-imports.json"
+      ]
+    },
+    {
+      "id": "threejs.distance-lod",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Select Three.js distance detail level",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#distance-lod"
+      },
+      "domain": "ui-threejs"
+    },
+    {
+      "id": "threejs.canvas-access",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind accessible Three.js interaction surface",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#canvas-access"
+      },
+      "domain": "ui-threejs"
+    },
+    {
+      "id": "threejs.package-release",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Resolve compatible Three.js module graph",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/threejs.md#package-release"
+      },
+      "domain": "ui-threejs",
+      "quarks": [
+        "packages/tzaim/design/quarks/threejs-addon-imports.json"
+      ]
+    }
+  ]
+}

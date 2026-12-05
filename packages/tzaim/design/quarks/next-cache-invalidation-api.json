@@ -1,0 +1,7 @@
+{
+  "nextjs": {
+    "read_your_own_writes": "updateTag(tag)",
+    "stale_while_revalidate": "revalidateTag(tag, 'max')",
+    "path": "revalidatePath(path)"
+  }
+}

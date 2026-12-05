@@ -1,0 +1,29 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "watercolor",
+  "effect": "Pressure-sensitive translucent strokes",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/watercolor/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Variable-width ribbon along arc-length; seeded irregular sides and broken bristle traces",
+    "Accumulate translucent washes with separately varied edges; paper fibres stable in world space",
+    "Cache completed paint layers; animate stroke tip and only unfinished pigment"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "brushRibbon"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "inkOverprint"
+    }
+  ],
+  "acceptance": "Inspect exposed stroke length, pigment edge and repeated seeks.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

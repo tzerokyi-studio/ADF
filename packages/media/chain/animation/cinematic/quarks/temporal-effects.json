@@ -1,0 +1,53 @@
+{
+  "recipes": {
+    "slow_motion": {
+      "group": "time",
+      "source": "skills/shot-director/references/time-and-space.md",
+      "parameters": {
+        "source_rate": "explicit",
+        "output_rate": "explicit"
+      },
+      "operation": "Stretch interval.",
+      "failure_boundary": "Sampling/interpolation and audio policy."
+    },
+    "speed_ramp": {
+      "group": "time",
+      "source": "skills/shot-director/references/time-and-space.md",
+      "parameters": {
+        "curve": "positive rate over time",
+        "anchor": "impact/beat"
+      },
+      "operation": "Integrate rate to map output to source time.",
+      "failure_boundary": "Sync and continuity."
+    },
+    "time_lapse": {
+      "group": "time",
+      "source": "skills/shot-director/references/time-and-space.md",
+      "parameters": {
+        "world_span": "explicit",
+        "screen_span": "explicit"
+      },
+      "operation": "Compress time; moving variant hyperlapse.",
+      "failure_boundary": "Avoid aliasing and spatial jumps."
+    },
+    "reverse": {
+      "group": "time",
+      "source": "skills/shot-director/references/time-and-space.md",
+      "parameters": {
+        "interval": "explicit"
+      },
+      "operation": "Sample backwards.",
+      "failure_boundary": "Audio separate."
+    },
+    "freeze": {
+      "group": "time",
+      "source": "skills/shot-director/references/time-and-space.md",
+      "parameters": {
+        "source_frame": "explicit",
+        "hold_frames": "explicit"
+      },
+      "operation": "Hold source time; optionally move virtual camera.",
+      "failure_boundary": "No unknown geometry from single still."
+    }
+  }
+}

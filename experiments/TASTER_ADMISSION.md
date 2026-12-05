@@ -1,0 +1,3 @@
+# Skill Taster admission check — historical correction
+
+PR #75 separated REA provider proofs from distilled history and introduced a registration check. The earlier source lookup implementation and standalone workflow are superseded by [verify.intake-admission](../tools/verify/INTAKE_ADMISSION.md) and the existing [source-intake workflow](../.github/workflows/source-intake-proof.yml). No new registry or claim of REA reasoning parity. Historical provider evidence and the pinned baseline remain unchanged. The verifier is scoped to registration consistency; proof semantics stay with the existing owners. Independent agent trials remain unobserved.

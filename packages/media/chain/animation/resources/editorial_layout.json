@@ -1,0 +1,144 @@
+{
+  "source": "https://github.com/kmilo93sd/agent-video-editor/tree/8e32c0aff64c445ef1e2b87bc04408a34d68c973/skills/editing-videos/graphics/",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+  "entries": [
+    {
+      "id": "countdown",
+      "category": "progress",
+      "description": "3-2-1 countdown with a ring that empties; digits swap on exact seconds.",
+      "when": "Before a challenge or a \"try it yourself\" moment, or before a reveal the voice sets up.",
+      "avoid": "Not as filler before content starts, and not in the first 30 s of a tutorial.",
+      "duration": 3.4,
+      "enter": 0.25,
+      "exit": 0.25,
+      "variables": [
+        "--gfx-paper",
+        "--gfx-ink",
+        "--gfx-accent",
+        "--gfx-track",
+        "--gfx-font",
+        "--gfx-size"
+      ],
+      "call": "gfx.countdown(tl, el, opts)",
+      "options": "at, duration (default: the element's data-start and data-duration); step (seconds per digit, default 1); add or remove .gfx-digit elements to change the count",
+      "source_path": "skills/editing-videos/graphics/progress/countdown.html",
+      "source_blob": "0e079aabcddbf1c3b8619c40535e3d0bb4a1a4f5",
+      "html": "<!-- gfx:countdown | CC0-1.0 | agent-video-editor graphics kit -->\n<style>\n  .gfx-countdown {\n    --gfx-paper: rgba(17, 20, 24, 0.85);\n    --gfx-ink: #ffffff;\n    --gfx-accent: #ffc531;\n    --gfx-track: rgba(255, 255, 255, 0.18);\n    --gfx-font: system-ui, sans-serif;\n    --gfx-size: 360px;\n    position: absolute;\n    inset: 0;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    pointer-events: none;\n    font-family: var(--gfx-font);\n  }\n  .gfx-countdown .gfx-body {\n    position: relative;\n    width: var(--gfx-size);\n    height: var(--gfx-size);\n    border-radius: 50%;\n    background: var(--gfx-paper);\n    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);\n  }\n  .gfx-countdown svg {\n    position: absolute;\n    inset: 0;\n    width: 100%;\n    height: 100%;\n    transform: rotate(-90deg);\n  }\n  .gfx-countdown circle {\n    fill: none;\n    stroke-width: 10;\n  }\n  .gfx-countdown .gfx-ring-track {\n    stroke: var(--gfx-track);\n  }\n  .gfx-countdown .gfx-ring {\n    stroke: var(--gfx-accent);\n    stroke-linecap: butt;\n    stroke-dasharray: 100;\n    stroke-dashoffset: 0;\n  }\n  .gfx-countdown .gfx-digit {\n    position: absolute;\n    inset: 0;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    margin: 0;\n    color: var(--gfx-ink);\n    font-size: calc(var(--gfx-size) * 0.5);\n    font-weight: 800;\n    line-height: 1;\n    font-variant-numeric: tabular-nums;\n    opacity: 0;\n  }\n</style>\n<div class=\"clip gfx-countdown\" id=\"gfx-countdown-1\" data-start=\"0\" data-duration=\"3.4\" data-track-index=\"3\">\n  <div class=\"gfx-body\">\n    <svg viewBox=\"0 0 100 100\" aria-hidden=\"true\">\n      <circle class=\"gfx-ring-track\" cx=\"50\" cy=\"50\" r=\"44\" />\n      <circle class=\"gfx-ring\" cx=\"50\" cy=\"50\" r=\"44\" pathLength=\"100\" />\n    </svg>\n    <p class=\"gfx-digit\">3</p>\n    <p class=\"gfx-digit\">2</p>\n    <p class=\"gfx-digit\">1</p>\n  </div>\n</div>\n<script>\n  window.gfx = window.gfx || {};\n  window.gfx.countdown = function (tl, el, o = {}) {\n    const at = o.at ?? +el.dataset.start;\n    const dur = o.duration ?? +el.dataset.duration;\n    const step = o.step ?? 1;\n    const body = el.querySelector(\".gfx-body\");\n    const digits = [...el.querySelectorAll(\".gfx-digit\")];\n    const total = digits.length * step;\n    tl.fromTo(body, { opacity: 0, scale: 0.92 }, { opacity: 1, scale: 1, duration: 0.25, ease: \"power3.out\" }, at);\n    tl.fromTo(el.querySelector(\".gfx-ring\"), { strokeDashoffset: 0 }, { strokeDashoffset: 100, duration: total, ease: \"none\" }, at);\n    digits.forEach((d, i) => {\n      const t = at + i * step;\n      tl.fromTo(d, { opacity: 0, scale: 1.25 }, { opacity: 1, scale: 1, duration: 0.2, ease: \"power3.out\" }, t);\n      if (i < digits.length - 1) tl.fromTo(d, { opacity: 1 }, { opacity: 0, duration: 0.12, immediateRender: false }, t + step - 0.12);\n    });\n    tl.fromTo(body, { opacity: 1 }, { opacity: 0, duration: 0.25, ease: \"power1.in\", immediateRender: false }, at + dur - 0.25);\n    return tl;\n  };\n</script>\n"
+    },
+    {
+      "id": "checkmark",
+      "category": "status",
+      "description": "Green disc that pops in and draws a check mark.",
+      "when": "Confirm that something worked or matches (\"it balances\"), anchored to the word or the moment the app shows the result.",
+      "avoid": "Not when the app's own success state is clearly visible; one confirmation is enough.",
+      "duration": 2,
+      "enter": 0.55,
+      "exit": 0.25,
+      "variables": [
+        "--gfx-accent",
+        "--gfx-mark",
+        "--gfx-x",
+        "--gfx-y",
+        "--gfx-w"
+      ],
+      "call": "gfx.checkmark(tl, el, opts)",
+      "options": "at, duration (default: the element's data-start and data-duration)",
+      "source_path": "skills/editing-videos/graphics/status/checkmark.html",
+      "source_blob": "19446b71a9b9be688d7afe20357833d99abfd1e6",
+      "html": "<!-- gfx:checkmark | CC0-1.0 | agent-video-editor graphics kit -->\n<style>\n  .gfx-checkmark {\n    --gfx-accent: #16a34a;\n    --gfx-mark: #ffffff;\n    --gfx-x: 860px;\n    --gfx-y: 440px;\n    --gfx-w: 200px;\n    position: absolute;\n    inset: 0;\n    pointer-events: none;\n  }\n  .gfx-checkmark .gfx-body {\n    position: absolute;\n    left: var(--gfx-x);\n    top: var(--gfx-y);\n    width: var(--gfx-w);\n  }\n  .gfx-checkmark svg {\n    display: block;\n    width: 100%;\n    height: auto;\n    overflow: visible;\n    filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.35));\n  }\n  .gfx-checkmark .gfx-disc {\n    fill: var(--gfx-accent);\n  }\n  .gfx-checkmark .gfx-stroke {\n    fill: none;\n    stroke: var(--gfx-mark);\n    stroke-width: 12;\n    stroke-linecap: round;\n    stroke-linejoin: round;\n    stroke-dasharray: 100;\n    stroke-dashoffset: 100;\n  }\n</style>\n<div class=\"clip gfx-checkmark\" id=\"gfx-checkmark-1\" data-start=\"0\" data-duration=\"2\" data-track-index=\"3\">\n  <div class=\"gfx-body\">\n    <svg viewBox=\"0 0 100 100\" aria-hidden=\"true\">\n      <circle class=\"gfx-disc\" cx=\"50\" cy=\"50\" r=\"46\" />\n      <path class=\"gfx-stroke\" pathLength=\"100\" d=\"M28 52 L44 67 L73 36\" />\n    </svg>\n  </div>\n</div>\n<script>\n  window.gfx = window.gfx || {};\n  window.gfx.checkmark = function (tl, el, o = {}) {\n    const at = o.at ?? +el.dataset.start;\n    const dur = o.duration ?? +el.dataset.duration;\n    const body = el.querySelector(\".gfx-body\");\n    const strokes = [...el.querySelectorAll(\".gfx-stroke\")];\n    tl.fromTo(body, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: \"back.out(1.6)\" }, at);\n    strokes.forEach((s, i) => {\n      tl.fromTo(s, { strokeDashoffset: 100 }, { strokeDashoffset: 0, duration: 0.35, ease: \"power2.out\" }, at + 0.2 + i * 0);\n    });\n    tl.fromTo(body, { opacity: 1 }, { opacity: 0, duration: 0.25, ease: \"power1.in\", immediateRender: false }, at + dur - 0.25);\n    return tl;\n  };\n</script>\n"
+    },
+    {
+      "id": "cross",
+      "category": "status",
+      "description": "Red disc that pops in and draws an X in two strokes.",
+      "when": "Mark a wrong option or a common mistake, usually paired with a checkmark on the right one.",
+      "avoid": "Not on the viewer's likely choice without explaining why; not as a reaction to someone's work.",
+      "duration": 2,
+      "enter": 0.6,
+      "exit": 0.25,
+      "variables": [
+        "--gfx-accent",
+        "--gfx-mark",
+        "--gfx-x",
+        "--gfx-y",
+        "--gfx-w"
+      ],
+      "call": "gfx.cross(tl, el, opts)",
+      "options": "at, duration (default: the element's data-start and data-duration)",
+      "source_path": "skills/editing-videos/graphics/status/cross.html",
+      "source_blob": "55ccbbb390de698c8911a2371c167faac520e56b",
+      "html": "<!-- gfx:cross | CC0-1.0 | agent-video-editor graphics kit -->\n<style>\n  .gfx-cross {\n    --gfx-accent: #dc2626;\n    --gfx-mark: #ffffff;\n    --gfx-x: 860px;\n    --gfx-y: 440px;\n    --gfx-w: 200px;\n    position: absolute;\n    inset: 0;\n    pointer-events: none;\n  }\n  .gfx-cross .gfx-body {\n    position: absolute;\n    left: var(--gfx-x);\n    top: var(--gfx-y);\n    width: var(--gfx-w);\n  }\n  .gfx-cross svg {\n    display: block;\n    width: 100%;\n    height: auto;\n    overflow: visible;\n    filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.35));\n  }\n  .gfx-cross .gfx-disc {\n    fill: var(--gfx-accent);\n  }\n  .gfx-cross .gfx-stroke {\n    fill: none;\n    stroke: var(--gfx-mark);\n    stroke-width: 12;\n    stroke-linecap: round;\n    stroke-linejoin: round;\n    stroke-dasharray: 100;\n    stroke-dashoffset: 100;\n  }\n</style>\n<div class=\"clip gfx-cross\" id=\"gfx-cross-1\" data-start=\"0\" data-duration=\"2\" data-track-index=\"3\">\n  <div class=\"gfx-body\">\n    <svg viewBox=\"0 0 100 100\" aria-hidden=\"true\">\n      <circle class=\"gfx-disc\" cx=\"50\" cy=\"50\" r=\"46\" />\n      <path class=\"gfx-stroke\" pathLength=\"100\" d=\"M33 33 L67 67\" />\n      <path class=\"gfx-stroke\" pathLength=\"100\" d=\"M67 33 L33 67\" />\n    </svg>\n  </div>\n</div>\n<script>\n  window.gfx = window.gfx || {};\n  window.gfx.cross = function (tl, el, o = {}) {\n    const at = o.at ?? +el.dataset.start;\n    const dur = o.duration ?? +el.dataset.duration;\n    const body = el.querySelector(\".gfx-body\");\n    const strokes = [...el.querySelectorAll(\".gfx-stroke\")];\n    tl.fromTo(body, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: \"back.out(1.6)\" }, at);\n    strokes.forEach((s, i) => {\n      tl.fromTo(s, { strokeDashoffset: 100 }, { strokeDashoffset: 0, duration: 0.22, ease: \"power2.out\" }, at + 0.2 + i * 0.16);\n    });\n    tl.fromTo(body, { opacity: 1 }, { opacity: 0, duration: 0.25, ease: \"power1.in\", immediateRender: false }, at + dur - 0.25);\n    return tl;\n  };\n</script>\n"
+    },
+    {
+      "id": "before-after-split",
+      "category": "layouts",
+      "description": "Side-by-side Before and After panels with labels and a divider. Replace the sample text in each .gfx-slot with an <img> (a PNG frame) or keep text.",
+      "when": "Compare two states (manual vs automated, old vs new UI). Anchor afterAt to the word that introduces the After side.",
+      "avoid": "Not with video in both slots playing at once (the viewer cannot watch two motions), and not for more than two states.",
+      "duration": 6,
+      "enter": 0.6,
+      "exit": 0.3,
+      "variables": [
+        "--gfx-paper",
+        "--gfx-ink",
+        "--gfx-before",
+        "--gfx-after",
+        "--gfx-divider",
+        "--gfx-slot",
+        "--gfx-font",
+        "--gfx-label-size"
+      ],
+      "call": "gfx.beforeAfterSplit(tl, el, opts)",
+      "options": "at, duration (default: the element's data-start and data-duration); afterAt (default at + 1.2)",
+      "source_path": "skills/editing-videos/graphics/layouts/before-after-split.html",
+      "source_blob": "75e130eaa6962c0b90885a284f6b7bcebe6e96f6",
+      "html": "<!-- gfx:before-after-split | CC0-1.0 | agent-video-editor graphics kit -->\n<style>\n  .gfx-before-after-split {\n    --gfx-paper: #0f1720;\n    --gfx-ink: #ffffff;\n    --gfx-before: #dc2626;\n    --gfx-after: #16a34a;\n    --gfx-divider: #ffffff;\n    --gfx-slot: #1c2733;\n    --gfx-font: system-ui, sans-serif;\n    --gfx-label-size: 40px;\n    position: absolute;\n    inset: 0;\n    pointer-events: none;\n    font-family: var(--gfx-font);\n  }\n  .gfx-before-after-split .gfx-body {\n    position: absolute;\n    inset: 0;\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    gap: 48px;\n    align-items: center;\n    padding: 108px 192px;\n    background: var(--gfx-paper);\n  }\n  .gfx-before-after-split .gfx-side {\n    position: relative;\n  }\n  .gfx-before-after-split .gfx-slot {\n    position: relative;\n    aspect-ratio: 16 / 10;\n    overflow: hidden;\n    background: var(--gfx-slot);\n    border-radius: 16px;\n    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);\n  }\n  .gfx-before-after-split .gfx-slot img,\n  .gfx-before-after-split .gfx-slot video {\n    display: block;\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n  }\n  .gfx-before-after-split .gfx-slot .gfx-sample {\n    position: absolute;\n    inset: 0;\n    margin: 0;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    color: rgba(255, 255, 255, 0.6);\n    font-size: 44px;\n    font-weight: 700;\n  }\n  .gfx-before-after-split .gfx-label {\n    display: inline-block;\n    margin: 0 0 18px;\n    padding: 8px 22px;\n    color: var(--gfx-ink);\n    font-size: var(--gfx-label-size);\n    font-weight: 800;\n    line-height: 1.1;\n    border-radius: 10px;\n  }\n  .gfx-before-after-split .gfx-before .gfx-label {\n    background: var(--gfx-before);\n  }\n  .gfx-before-after-split .gfx-after .gfx-label {\n    background: var(--gfx-after);\n  }\n  .gfx-before-after-split .gfx-divider {\n    position: absolute;\n    left: 50%;\n    top: 108px;\n    bottom: 108px;\n    width: 6px;\n    margin-left: -3px;\n    background: var(--gfx-divider);\n    border-radius: 3px;\n    opacity: 0.85;\n    transform-origin: 50% 0;\n  }\n</style>\n<div class=\"clip gfx-before-after-split\" id=\"gfx-before-after-split-1\" data-start=\"0\" data-duration=\"6\" data-track-index=\"3\">\n  <div class=\"gfx-body\">\n    <div class=\"gfx-side gfx-before\">\n      <p class=\"gfx-label\">Before</p>\n      <div class=\"gfx-slot\"><p class=\"gfx-sample\">12 manual steps</p></div>\n    </div>\n    <div class=\"gfx-side gfx-after\">\n      <p class=\"gfx-label\">After</p>\n      <div class=\"gfx-slot\"><p class=\"gfx-sample\">1 click</p></div>\n    </div>\n    <div class=\"gfx-divider\"></div>\n  </div>\n</div>\n<script>\n  window.gfx = window.gfx || {};\n  window.gfx.beforeAfterSplit = function (tl, el, o = {}) {\n    const at = o.at ?? +el.dataset.start;\n    const dur = o.duration ?? +el.dataset.duration;\n    const afterAt = o.afterAt ?? at + 1.2;\n    const body = el.querySelector(\".gfx-body\");\n    tl.fromTo(body, { opacity: 0 }, { opacity: 1, duration: 0.3, ease: \"power1.out\" }, at);\n    tl.fromTo(el.querySelector(\".gfx-before\"), { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.5, ease: \"power3.out\" }, at + 0.1);\n    tl.fromTo(el.querySelector(\".gfx-divider\"), { scaleY: 0 }, { scaleY: 1, duration: 0.5, ease: \"power2.out\" }, at + 0.3);\n    tl.fromTo(el.querySelector(\".gfx-after\"), { opacity: 0, x: 40 }, { opacity: 1, x: 0, duration: 0.5, ease: \"power3.out\" }, afterAt);\n    tl.fromTo(body, { opacity: 1 }, { opacity: 0, duration: 0.3, ease: \"power1.in\", immediateRender: false }, at + dur - 0.3);\n    return tl;\n  };\n</script>\n"
+    },
+    {
+      "id": "end-screen",
+      "category": "layouts",
+      "description": "Background and heading for the last 5-20 s, with dashed zones where YouTube end-screen elements go: two 16:9 video zones (640x360) and one round subscribe zone, inside the title-safe area.",
+      "when": "The last 5-20 s of a video at least 25 s long. Add the real elements in YouTube Studio over the zones; YouTube allows up to four elements on 16:9 and publishes no pixel spec, so the zones are a layout guide. Hide the dashed zones with --gfx-zone: transparent if the elements cover them.",
+      "avoid": "Not with other graphics, lower thirds or subscribe prompts on top during those seconds: YouTube's elements need that area free.",
+      "duration": 20,
+      "enter": 1,
+      "exit": 0.5,
+      "variables": [
+        "--gfx-paper",
+        "--gfx-paper-2",
+        "--gfx-ink",
+        "--gfx-muted",
+        "--gfx-accent",
+        "--gfx-zone",
+        "--gfx-font"
+      ],
+      "call": "gfx.endScreen(tl, el, opts)",
+      "options": "at, duration (default: the element's data-start and data-duration)",
+      "source_path": "skills/editing-videos/graphics/layouts/end-screen.html",
+      "source_blob": "4a31d500fcd943e53bbc7f9e66a0a5bd8870c3a2",
+      "html": "<!-- gfx:end-screen | CC0-1.0 | agent-video-editor graphics kit -->\n<style>\n  .gfx-end-screen {\n    --gfx-paper: #0f1720;\n    --gfx-paper-2: #182433;\n    --gfx-ink: #ffffff;\n    --gfx-muted: #9fb0c3;\n    --gfx-accent: #ffc531;\n    --gfx-zone: rgba(255, 255, 255, 0.35);\n    --gfx-font: system-ui, sans-serif;\n    position: absolute;\n    inset: 0;\n    pointer-events: none;\n    font-family: var(--gfx-font);\n  }\n  .gfx-end-screen .gfx-body {\n    position: absolute;\n    inset: 0;\n    background: radial-gradient(120% 90% at 20% 10%, var(--gfx-paper-2), var(--gfx-paper));\n  }\n  .gfx-end-screen .gfx-head {\n    position: absolute;\n    left: 192px;\n    top: 120px;\n    margin: 0;\n    color: var(--gfx-ink);\n    font-size: 72px;\n    font-weight: 800;\n    line-height: 1.1;\n  }\n  .gfx-end-screen .gfx-sub {\n    position: absolute;\n    left: 192px;\n    top: 214px;\n    margin: 0;\n    color: var(--gfx-muted);\n    font-size: 40px;\n    line-height: 1.2;\n  }\n  .gfx-end-screen .gfx-zone {\n    position: absolute;\n    border: 4px dashed var(--gfx-zone);\n    border-radius: 14px;\n  }\n  .gfx-end-screen .gfx-video-1 {\n    left: 192px;\n    top: 340px;\n    width: 640px;\n    height: 360px;\n  }\n  .gfx-end-screen .gfx-video-2 {\n    left: 1088px;\n    top: 340px;\n    width: 640px;\n    height: 360px;\n  }\n  .gfx-end-screen .gfx-subscribe {\n    left: 850px;\n    top: 410px;\n    width: 220px;\n    height: 220px;\n    border-radius: 50%;\n  }\n  .gfx-end-screen .gfx-zone-label {\n    position: absolute;\n    left: 0;\n    right: 0;\n    top: 50%;\n    margin: -24px 0 0;\n    color: var(--gfx-zone);\n    font-size: 40px;\n    font-weight: 700;\n    line-height: 48px;\n    text-align: center;\n  }\n  .gfx-end-screen .gfx-rule {\n    position: absolute;\n    left: 192px;\n    top: 290px;\n    width: 200px;\n    height: 8px;\n    background: var(--gfx-accent);\n    border-radius: 4px;\n    transform-origin: 0 50%;\n  }\n</style>\n<div class=\"clip gfx-end-screen\" id=\"gfx-end-screen-1\" data-start=\"0\" data-duration=\"20\" data-track-index=\"4\">\n  <div class=\"gfx-body\">\n    <p class=\"gfx-head\">Keep going</p>\n    <p class=\"gfx-sub\">The next step is in one of these videos</p>\n    <div class=\"gfx-rule\"></div>\n    <div class=\"gfx-zone gfx-video-1\"><p class=\"gfx-zone-label\">Video</p></div>\n    <div class=\"gfx-zone gfx-subscribe\"><p class=\"gfx-zone-label\">Sub</p></div>\n    <div class=\"gfx-zone gfx-video-2\"><p class=\"gfx-zone-label\">Video</p></div>\n  </div>\n</div>\n<script>\n  window.gfx = window.gfx || {};\n  window.gfx.endScreen = function (tl, el, o = {}) {\n    const at = o.at ?? +el.dataset.start;\n    const dur = o.duration ?? +el.dataset.duration;\n    const body = el.querySelector(\".gfx-body\");\n    tl.fromTo(body, { opacity: 0 }, { opacity: 1, duration: 0.5, ease: \"power1.out\" }, at);\n    tl.fromTo(el.querySelector(\".gfx-head\"), { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.5, ease: \"power3.out\" }, at + 0.15);\n    tl.fromTo(el.querySelector(\".gfx-sub\"), { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.45, ease: \"power3.out\" }, at + 0.3);\n    tl.fromTo(el.querySelector(\".gfx-rule\"), { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: \"power3.out\" }, at + 0.3);\n    tl.fromTo(el.querySelectorAll(\".gfx-zone\"), { opacity: 0 }, { opacity: 1, duration: 0.4, ease: \"power1.out\" }, at + 0.5);\n    tl.fromTo(body, { opacity: 1 }, { opacity: 0, duration: 0.5, ease: \"power1.in\", immediateRender: false }, at + dur - 0.5);\n    return tl;\n  };\n</script>\n"
+    },
+    {
+      "id": "light-leak",
+      "category": "overlays",
+      "description": "Warm light leak made of blurred radial gradients that drift and fade, blended with screen. Procedural CSS, no stock footage.",
+      "when": "Soften a transition between chapters in an explainer, or warm up an intro or outro.",
+      "avoid": "Not over screen recordings that the viewer must read, and not inside a tutorial step.",
+      "duration": 2.5,
+      "enter": 0.8,
+      "exit": 0.8,
+      "variables": [
+        "--gfx-leak-1",
+        "--gfx-leak-2",
+        "--gfx-leak-3",
+        "--gfx-strength"
+      ],
+      "call": "gfx.lightLeak(tl, el, opts)",
+      "options": "at, duration (default: the element's data-start and data-duration)",
+      "source_path": "skills/editing-videos/graphics/overlays/light-leak.html",
+      "source_blob": "9aba3e516eaf9038c6a894e8b1840c781fa7f099",
+      "html": "<!-- gfx:light-leak | CC0-1.0 | agent-video-editor graphics kit -->\n<style>\n  .gfx-light-leak {\n    --gfx-leak-1: rgba(255, 140, 60, 0.75);\n    --gfx-leak-2: rgba(255, 70, 110, 0.55);\n    --gfx-leak-3: rgba(255, 220, 120, 0.6);\n    --gfx-strength: 0.85;\n    position: absolute;\n    inset: 0;\n    overflow: hidden;\n    pointer-events: none;\n    mix-blend-mode: screen;\n  }\n  .gfx-light-leak .gfx-body {\n    position: absolute;\n    inset: 0;\n    opacity: var(--gfx-strength);\n  }\n  .gfx-light-leak .gfx-blob {\n    position: absolute;\n    border-radius: 50%;\n    filter: blur(80px);\n  }\n  .gfx-light-leak .gfx-b1 {\n    left: -360px;\n    top: -260px;\n    width: 1100px;\n    height: 900px;\n    background: radial-gradient(closest-side, var(--gfx-leak-1), transparent);\n  }\n  .gfx-light-leak .gfx-b2 {\n    left: -200px;\n    top: 420px;\n    width: 900px;\n    height: 760px;\n    background: radial-gradient(closest-side, var(--gfx-leak-2), transparent);\n  }\n  .gfx-light-leak .gfx-b3 {\n    left: 1280px;\n    top: -320px;\n    width: 900px;\n    height: 800px;\n    background: radial-gradient(closest-side, var(--gfx-leak-3), transparent);\n  }\n</style>\n<div class=\"clip gfx-light-leak\" id=\"gfx-light-leak-1\" data-start=\"0\" data-duration=\"2.5\" data-track-index=\"7\">\n  <div class=\"gfx-body\">\n    <div class=\"gfx-blob gfx-b1\"></div>\n    <div class=\"gfx-blob gfx-b2\"></div>\n    <div class=\"gfx-blob gfx-b3\"></div>\n  </div>\n</div>\n<script>\n  window.gfx = window.gfx || {};\n  window.gfx.lightLeak = function (tl, el, o = {}) {\n    const at = o.at ?? +el.dataset.start;\n    const dur = o.duration ?? +el.dataset.duration;\n    const fade = Math.min(0.8, dur / 3);\n    const blobs = [...el.querySelectorAll(\".gfx-blob\")];\n    const drift = [[420, 60], [360, -80], [-380, 120]];\n    tl.fromTo(blobs, { opacity: 0 }, { opacity: 1, duration: fade, ease: \"sine.out\" }, at);\n    blobs.forEach((b, i) => {\n      tl.fromTo(b, { x: 0, y: 0 }, { x: drift[i][0], y: drift[i][1], duration: dur, ease: \"sine.inOut\" }, at);\n    });\n    tl.fromTo(blobs, { opacity: 1 }, { opacity: 0, duration: fade, ease: \"sine.in\", immediateRender: false }, at + dur - fade);\n    return tl;\n  };\n</script>\n"
+    }
+  ]
+}

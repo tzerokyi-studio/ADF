@@ -1,0 +1,62 @@
+{
+  "schema": "adf/skill-parity@1",
+  "contract": {
+    "source_sha256": "35a07dc6b62df6c904e331143b2a45a573f5dea1d192ee8a9c2142e6f5227a07",
+    "candidate_sha256": "327eb82821f5fb0c1306d58bc51a96e8334b70a20d3bd3baef514173ff4ac734",
+    "environment_sha256": "d14990bba5b500055affda6f112709439908da626a0f9f0d71d6cc6ebca92357",
+    "grader_sha256": "1c243ae3b07568a39e12185774319c66188742b9c34540ae4544f01f594f9a80",
+    "required_effects": [
+      "abfs.retention-watermark-decision"
+    ],
+    "cases": [
+      {
+        "id": "retention-watermarks",
+        "task_sha256": "861ae181f6b2f55d0b8fd17481eea2340d227e7bbd828ba45b21b21063a8ccb3",
+        "trials": 1,
+        "criteria": [
+          {
+            "id": "known-answer",
+            "effect": "abfs.retention-watermark-decision",
+            "requirement": "finite outputs equal independently established answers"
+          }
+        ]
+      }
+    ]
+  },
+  "observations": [
+    {
+      "case": "retention-watermarks",
+      "trial": 1,
+      "arm": "source",
+      "contract_sha256": "ba3c97024f1b6c843c5b77cf00dd9c30dbf92ef0f966f27b70663ba5e4d4d431",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/retention-watermarks/source",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-retention-watermarks-source",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION retention-watermarks source"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "retention-watermarks",
+      "trial": 1,
+      "arm": "candidate",
+      "contract_sha256": "ba3c97024f1b6c843c5b77cf00dd9c30dbf92ef0f966f27b70663ba5e4d4d431",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/retention-watermarks/candidate",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-retention-watermarks-candidate",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION retention-watermarks candidate"
+          ]
+        }
+      ]
+    }
+  ]
+}

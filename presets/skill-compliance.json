@@ -1,0 +1,61 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.skill-compliance",
+  "rules": [
+    {
+      "when": "scope_or_required_obligations_unclear",
+      "select": [
+        "preset.spec-scope"
+      ]
+    },
+    {
+      "when": "intake_coverage_unresolved",
+      "select": [
+        "analyze.subject-map",
+        "verify.mission-obligations"
+      ]
+    },
+    {
+      "when": "intake_admission_claim_needs_check",
+      "select": [
+        "verify.intake-admission"
+      ]
+    },
+    {
+      "when": "supported_trace_eligibility_needed",
+      "select": [
+        "verify.execution-trace"
+      ]
+    },
+    {
+      "when": "applicable_ordering_obligation",
+      "select": [
+        "verify.trace-order"
+      ]
+    },
+    {
+      "when": "paired_preservation_comparison",
+      "select": [
+        "verify.skill-parity"
+      ]
+    },
+    {
+      "when": "measured_cost_claim",
+      "select": [
+        "preset.measured-improvement"
+      ]
+    },
+    {
+      "when": "demonstrated_verifier_defect",
+      "select": [
+        "preset.verifier-sensitivity"
+      ]
+    },
+    {
+      "when": "continuity_checkpoint_needed",
+      "select": [
+        "preset.context-handoff"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schema": "adf/skill-parity@1",
+  "contract": {
+    "source_sha256": "68eb1e6991324fefceb382c48ac9a7eabacbb72b28e698cad346410eb0f05eba",
+    "candidate_sha256": "8ac9c188be4460f47b64d6a57f5301d1420682023f645bbac9ca57778540c294",
+    "environment_sha256": "d14990bba5b500055affda6f112709439908da626a0f9f0d71d6cc6ebca92357",
+    "grader_sha256": "38869d59d44dc30eba7c5e39b0dc4e9607e79950efb2785b61102584fd7c3c90",
+    "required_effects": [
+      "ninja.compiler-depfile-records"
+    ],
+    "cases": [
+      {
+        "id": "ninja-depfile",
+        "task_sha256": "36dd83cfd1470ce120455e3292b1bc2a23aab14c44789db9bf78918249b179c2",
+        "trials": 1,
+        "criteria": [
+          {
+            "id": "known-answer",
+            "effect": "ninja.compiler-depfile-records",
+            "requirement": "finite outputs equal independently established answers"
+          }
+        ]
+      }
+    ]
+  },
+  "observations": [
+    {
+      "case": "ninja-depfile",
+      "trial": 1,
+      "arm": "source",
+      "contract_sha256": "a12014016fec319944d295aa1be71d0670bb2e71c3b6d7c7b3103918c164400c",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/ninja-depfile/source",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-ninja-depfile-source",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION ninja-depfile source"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "ninja-depfile",
+      "trial": 1,
+      "arm": "candidate",
+      "contract_sha256": "a12014016fec319944d295aa1be71d0670bb2e71c3b6d7c7b3103918c164400c",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/ninja-depfile/candidate",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-ninja-depfile-candidate",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION ninja-depfile candidate"
+          ]
+        }
+      ]
+    }
+  ]
+}

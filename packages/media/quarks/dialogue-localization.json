@@ -1,0 +1,112 @@
+{
+  "status": "reference-candidate",
+  "sources": [
+    "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/audio-craft/dialogue-editing-adr/SKILL.md",
+    "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/audio-craft/localization-dubbing-production/SKILL.md",
+    "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/audio-craft/captions-media-accessibility/SKILL.md"
+  ],
+  "recipes": {
+    "targeted_repair": {
+      "order": [
+        [
+          "edit pop",
+          "boundary/short fade"
+        ],
+        [
+          "mouth click",
+          "local gain or spectral repair"
+        ],
+        [
+          "plosive",
+          "localized low-band reduction"
+        ],
+        [
+          "sibilance",
+          "narrow dynamic reduction"
+        ],
+        [
+          "hum/rumble",
+          "targeted notch or high-pass"
+        ],
+        [
+          "noise/reverb",
+          "conservative isolation"
+        ]
+      ],
+      "provider": "existing editor or FFmpeg filters when the effect is adequate; no mandatory chain",
+      "check": [
+        "bypass comparison",
+        "consonants and useful voice body",
+        "room continuity",
+        "revert worse repair"
+      ]
+    },
+    "adr_cue": {
+      "fields": [
+        "picture range and reason",
+        "exact approved line and alternatives",
+        "speaker objective and emotional turn",
+        "mouth closures/visible pauses/gesture anchors",
+        "display vs spoken pronunciation",
+        "mic distance and acoustic target",
+        "permission",
+        "takes"
+      ],
+      "take_variants": [
+        "timing-first",
+        "performance-first",
+        "diction-first",
+        "duration-safe alternate"
+      ],
+      "check": [
+        "compare final encoded picture",
+        "performance and phrase continuity",
+        "room/mic match"
+      ]
+    },
+    "localization_modes": {
+      "selection": {
+        "subtitle": "preserve original testimony/performance; verify reading load",
+        "voice_over": "documentary or training; original voice may remain audible",
+        "phrase_sync": "visible presenter without exact mouth-shape need",
+        "lip_sync": "close visible mouth where illusion is required and permission and QC exist"
+      },
+      "steps": [
+        "Meaning pass preserves claims and terminology.",
+        "Adapt duration, register, breath and mouth constraints separately.",
+        "Use project glossary plus locale overrides; UI labels match actual localized product.",
+        "If target speech is too long, rewrite without losing claims or recut only when permitted.",
+        "Build captions from localized audio, not a stale translated script."
+      ],
+      "line_fields": [
+        "source time range",
+        "speaker",
+        "original",
+        "literal meaning",
+        "approved performance text",
+        "sync constraint",
+        "pronunciation",
+        "review status"
+      ],
+      "check": [
+        "native review",
+        "no claim drift",
+        "localized picture/audio sync",
+        "consent"
+      ]
+    },
+    "audio_description": {
+      "method": [
+        "Identify essential information that is only visual.",
+        "Use existing narration where possible or schedule description in actual dialogue gaps.",
+        "If gaps insufficient, choose integrated description or approved extended version."
+      ],
+      "check": [
+        "no speech masking",
+        "no redundant narration",
+        "actual deliverable review"
+      ],
+      "note": "Caption readability checks are not audio description or accessibility compliance proof."
+    }
+  }
+}

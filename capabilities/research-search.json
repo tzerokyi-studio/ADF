@@ -1,0 +1,210 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "research-search",
+  "entries": [
+    {
+      "id": "observe.html-search-metadata",
+      "roles": [
+        "Explore"
+      ],
+      "effect": "Extract scoped declared head metadata from supplied HTML; no browser or index verdict.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "tools/analyze/SEARCH_SURFACE.md#observehtml-search-metadata"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/search_surface.py",
+          "symbol": "head_metadata"
+        }
+      ],
+      "domain": "research-search"
+    },
+    {
+      "id": "analyze.canonical-chain",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Follow declared canonical links in an observed finite URL map; distinguish cycle and unobserved targets.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "tools/analyze/SEARCH_SURFACE.md#analyzecanonical-chain"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/search_surface.py",
+          "symbol": "canonical_chain"
+        }
+      ],
+      "domain": "research-search"
+    },
+    {
+      "id": "research.query-page",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Build bounded scholarly query URLs and interpret page IDs/abstracts; no network execution.",
+      "entry": {
+        "label": "Candidate",
+        "target": "packages/literature/README.md#researchquery-page"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/literature/literature.py",
+          "symbol": "query_url",
+          "scope": "Construct supported query URL without retrieval"
+        },
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/literature/literature.py",
+          "symbol": "search_page",
+          "scope": "Interpret supplied observed page payload"
+        },
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/literature/literature.py",
+          "symbol": "abstract",
+          "scope": "Decode supplied OpenAlex inverted index"
+        }
+      ],
+      "domain": "research-search"
+    },
+    {
+      "id": "research.reconcile-records",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Group scholarly identifier observations and flag conflicting or ambiguous matches.",
+      "entry": {
+        "label": "Candidate",
+        "target": "packages/literature/README.md#researchreconcile-records"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/literature/literature.py",
+          "symbol": "reconcile",
+          "scope": "Group supplied bounded record observations"
+        }
+      ],
+      "domain": "research-search"
+    },
+    {
+      "id": "research.check-citation-metadata",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Check observed citation identity and bounded metadata, not claim support.",
+      "entry": {
+        "label": "Candidate",
+        "target": "packages/literature/README.md#researchcheck-citation-metadata"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/literature/literature.py",
+          "symbol": "check_citation",
+          "scope": "Compare supplied citation metadata only"
+        }
+      ],
+      "domain": "research-search"
+    },
+    {
+      "id": "preset.competitive-benchmark",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Scope competitors, compare separate evidence-linked dimensions and return decision-relevant tradeoffs.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/competitive-benchmark.md"
+      },
+      "route": "presets/competitive-benchmark.json",
+      "quarks": [
+        "presets/competitive-benchmark.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        }
+      ],
+      "domain": "research-search"
+    },
+    {
+      "id": "preset.discovery-research",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Investigate external repositories and distinct solution mechanisms; trace actual source, compare evidence and expose consequential unknowns.",
+      "entry": {
+        "label": "recipe",
+        "target": "presets/discovery-research.md"
+      },
+      "domain": "research-search"
+    },
+    {
+      "id": "preset.literature-review",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Connect scholarly query, record reconciliation, screening, synthesis and citation checks.",
+      "entry": {
+        "label": "Candidate",
+        "target": "presets/literature-review.md"
+      },
+      "route": "presets/literature-review.json",
+      "quarks": [
+        "presets/literature-review.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only explicit classified domain effect needs; input binding, owner proof and provider execution remain separate"
+        }
+      ],
+      "domain": "research-search"
+    },
+    {
+      "id": "preset.search-visibility-audit",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Compose page/deployment observations, search visibility findings and scoped rechecks.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/search-visibility-audit.md"
+      },
+      "route": "presets/search-visibility-audit.json",
+      "quarks": [
+        "presets/search-visibility-audit.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only explicitly classified missing effects; remaining semantic, provider and authorization obligations stay at their owners"
+        }
+      ],
+      "domain": "research-search"
+    }
+  ]
+}

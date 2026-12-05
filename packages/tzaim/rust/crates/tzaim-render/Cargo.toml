@@ -1,0 +1,28 @@
+[package]
+name = "tzaim-render"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+publish = false
+description = "CPU-compatible egui presentation for native Tzaim applications"
+
+[features]
+default = []
+desktop = ["dep:softbuffer", "dep:winit", "dep:egui-winit"]
+
+[dependencies]
+egui = { version = "=0.37.0", features = ["default_fonts"] }
+softbuffer = { version = "=0.4.8", optional = true }
+winit = { version = "=0.30.13", optional = true, default-features = false, features = ["rwh_06"] }
+egui-winit = { version = "=0.37.0", optional = true, default-features = false, features = ["clipboard", "links"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+winit = { version = "=0.30.13", optional = true, default-features = false, features = ["x11", "wayland", "wayland-dlopen"] }
+egui-winit = { version = "=0.37.0", optional = true, default-features = false, features = ["x11", "wayland"] }
+
+[dev-dependencies]
+tzaim-ui = { path = "../.." }
+
+[[example]]
+name = "cpu_gallery"
+required-features = ["desktop"]

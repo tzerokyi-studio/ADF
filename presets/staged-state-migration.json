@@ -1,0 +1,24 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.staged-state-migration",
+  "rules": [
+    {
+      "when": "authority_or_consumer_impact_unclear",
+      "select": [
+        "analyze.change-impact"
+      ]
+    },
+    {
+      "when": "synchronization_shape_unresolved",
+      "select": [
+        "preset.design-alternatives"
+      ]
+    },
+    {
+      "when": "continuity_checkpoint_needed",
+      "select": [
+        "preset.context-handoff"
+      ]
+    }
+  ]
+}

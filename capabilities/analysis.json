@@ -1,0 +1,27 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "analysis",
+  "entries": [
+    {
+      "id": "analyze.text-rank",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Rank caller-selected local text documents with BM25 and explicit abstention thresholds.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "tools/analyze/TEXT_RANK.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/text_rank.py",
+          "symbol": "rank",
+          "scope": "Lexical ranking and coverage only; no semantic suitability or calibrated probability."
+        }
+      ],
+      "domain": "analysis"
+    }
+  ]
+}

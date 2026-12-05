@@ -1,0 +1,24 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "lowpoly-island",
+  "effect": "Hex-grid faceted terrain",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/lowpoly-island/STYLE.md",
+    "reviewed": "bounded excerpt of materials/rendering section"
+  },
+  "methods": [
+    "Map axial coordinates to consistent world geometry; distinguish cap and side faces to prevent z-fighting",
+    "Use flat materials, separate shallow-water field and depth haze; preserve terrain data when factual"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "axialHex"
+    }
+  ],
+  "acceptance": "Check hex spacing, seam stability and data identity.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

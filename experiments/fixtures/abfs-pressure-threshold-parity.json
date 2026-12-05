@@ -1,0 +1,62 @@
+{
+  "schema": "adf/skill-parity@1",
+  "contract": {
+    "source_sha256": "83fafe3bbde8e8e279dbd18338e3b1908b183ef73827e736a87c2e81f31800bc",
+    "candidate_sha256": "c8a05420e7dec8c849cdf33efd83c814abeeadaaa0ce2b21c91d48cdd5734ea6",
+    "environment_sha256": "d14990bba5b500055affda6f112709439908da626a0f9f0d71d6cc6ebca92357",
+    "grader_sha256": "2c407d01f3c464c8858581bda3d88995a9f7b198c9bdba602fb0794bd7309160",
+    "required_effects": [
+      "ninja.resource-pressure-threshold"
+    ],
+    "cases": [
+      {
+        "id": "pressure-threshold",
+        "task_sha256": "34577d29f98a521a2b17817680aea6b4e3db3cb242f5f6d3f0cfdd8e2484ceda",
+        "trials": 1,
+        "criteria": [
+          {
+            "id": "known-answer",
+            "effect": "ninja.resource-pressure-threshold",
+            "requirement": "finite outputs equal independently established answers"
+          }
+        ]
+      }
+    ]
+  },
+  "observations": [
+    {
+      "case": "pressure-threshold",
+      "trial": 1,
+      "arm": "source",
+      "contract_sha256": "5066eb78d4387e4a5bba139c10e80797fd8dd181b3433630a4f3516c2df5ce60",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/pressure-threshold/source",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-pressure-threshold-source",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION pressure-threshold source"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pressure-threshold",
+      "trial": 1,
+      "arm": "candidate",
+      "contract_sha256": "5066eb78d4387e4a5bba139c10e80797fd8dd181b3433630a4f3516c2df5ce60",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/pressure-threshold/candidate",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-pressure-threshold-candidate",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION pressure-threshold candidate"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,453 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "ui-react",
+  "entries": [
+    {
+      "id": "react.hook-contract",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Extract reusable stateful hook or composable",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#hook-contract"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.ref-handle",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Expose retained non-reactive or mounted element handle",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#ref-handle"
+      },
+      "domain": "ui-react",
+      "quarks": [
+        "packages/tzaim/design/quarks/react-version-boundaries.json"
+      ]
+    },
+    {
+      "id": "react.memo-boundary",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Reduce measured rendering work using supported memoization",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#memo-boundary"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.event-handler",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Route actual UI event",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#event-handler"
+      },
+      "domain": "ui-react",
+      "quarks": [
+        "packages/tzaim/design/quarks/svelte-mode-api.json"
+      ]
+    },
+    {
+      "id": "react.deferred-render",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Defer expensive rendering without blocking input",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#deferred-render"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.lazy-module",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Load optional code chunk",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#lazy-module"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.render-error",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Recover from render-boundary failure",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#render-error"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.transition-action",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Run nonurgent React state transition",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#transition-action"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.action-state",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind submission Action result",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#action-state"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.form-pending",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Observe nearest form pending state",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#form-pending"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.optimistic-state",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Render provisional mutation",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#optimistic-state"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.resource-read",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Read supported React resource",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#resource-read"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.form-action",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Submit React form Action",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#form-action"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.rn-image",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve native image rendering",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#rn-image"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.rn-keyboard",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Keep native form usable with keyboard",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#rn-keyboard"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.rn-touch",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind native touch affordance",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#rn-touch"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.rn-motion",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Run native gesture-linked motion",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#rn-motion"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.rn-permission",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Request actual native permission",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#rn-permission"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.next-server-boundary",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Partition Next server/client component graph",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#next-server-boundary"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.next-stream",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Stream independent loading region",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#next-stream"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.next-render-mode",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Select supported server web rendering mode",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#next-render-mode"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.next-fetch",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Read framework server/route data with correct lifecycle",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#next-fetch"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.next-cache",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Cache scoped Next resource",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#next-cache"
+      },
+      "domain": "ui-react",
+      "quarks": [
+        "packages/tzaim/design/quarks/react-version-boundaries.json"
+      ]
+    },
+    {
+      "id": "react.next-invalidate",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Invalidate Next cached data",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#next-invalidate"
+      },
+      "domain": "ui-react",
+      "quarks": [
+        "packages/tzaim/design/quarks/next-cache-invalidation-api.json"
+      ]
+    },
+    {
+      "id": "react.next-server-action",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Execute authorized framework server mutation",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#next-server-action"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.next-image",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve framework optimized/responsive image",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#next-image"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.next-font",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Load scoped Next font",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#next-font"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.next-metadata",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Emit route metadata",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#next-metadata"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.next-route-handler",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Handle framework server HTTP method",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#next-route-handler"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.next-proxy",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Route lightweight Next request guard",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#next-proxy"
+      },
+      "domain": "ui-react",
+      "quarks": [
+        "packages/tzaim/design/quarks/react-version-boundaries.json"
+      ]
+    },
+    {
+      "id": "react.next-env",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve server/client environment scope",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#next-env"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.next-config",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Configure selected framework build/routing",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#next-config"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.next-deploy",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Package framework for selected host",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#next-deploy"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.web-input-safety",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Constrain untrusted web content",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#web-input-safety"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.web-behavior-test",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Verify web component behavior",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#web-behavior-test"
+      },
+      "domain": "ui-react"
+    },
+    {
+      "id": "react.next-bundle-profile",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Measure web bundle and layout",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/react.md#next-bundle-profile"
+      },
+      "domain": "ui-react"
+    }
+  ]
+}

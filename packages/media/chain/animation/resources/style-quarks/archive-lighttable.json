@@ -1,0 +1,28 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "archive-lighttable",
+  "effect": "Registered negative and loupe",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/archive-lighttable/STYLE.md",
+    "reviewed": "bounded excerpt of materials/rendering section"
+  },
+  "methods": [
+    "Use one table coordinate frame and independently registered source scans; simulate transmission explicitly",
+    "Map magnified region back to source with bounded optical distortion; distinguish illustrative photo depth from measured data"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "loupePoint"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "densityTransmission"
+    }
+  ],
+  "acceptance": "Check source registration and avoid fake archive evidence.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

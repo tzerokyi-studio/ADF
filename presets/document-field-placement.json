@@ -1,0 +1,18 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.document-field-placement",
+  "rules": [
+    {
+      "when": "actual_browser_target_observation_needed",
+      "select": [
+        "preset.browser-runtime-proof"
+      ]
+    },
+    {
+      "when": "supported_axis_calibration_needed",
+      "select": [
+        "analyze.axis-calibration"
+      ]
+    }
+  ]
+}

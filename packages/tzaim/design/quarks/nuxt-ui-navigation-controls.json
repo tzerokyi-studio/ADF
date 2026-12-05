@@ -1,0 +1,35 @@
+{
+  "navigation": {
+    "component": "UNavigationMenu",
+    "input": "items"
+  },
+  "breadcrumb": {
+    "component": "UBreadcrumb",
+    "input": "items",
+    "fields": [
+      "label",
+      "to"
+    ]
+  },
+  "tabs": {
+    "component": "UTabs",
+    "input": "items"
+  },
+  "link": {
+    "component": "UButton",
+    "property": "to",
+    "external_target": "_blank"
+  },
+  "context_menu": {
+    "component": "UContextMenu",
+    "input": "items"
+  },
+  "toc": {
+    "component": "UContentToc",
+    "input": "links"
+  },
+  "docs_search": {
+    "component": "UContentSearch",
+    "provider": "Nuxt Content"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "memphis-diorama",
+  "effect": "Patterned three-tone miniature",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/memphis-diorama/STYLE.md",
+    "reviewed": "bounded excerpt of materials/rendering section"
+  },
+  "methods": [
+    "Derive face shades from direction, use hard colored shadows and anchored patterns",
+    "Use depth-normal edges with explicit exclusions for tiny particles and transparent effects"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "faceTone"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "edgeClass"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "halftoneDot"
+    }
+  ],
+  "acceptance": "Check patterns stay attached and thin shapes remain readable.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

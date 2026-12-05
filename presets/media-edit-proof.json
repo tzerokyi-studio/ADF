@@ -1,0 +1,90 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.media-edit-proof",
+  "rules": [
+    {
+      "when": "source_path_observation_needed",
+      "select": [
+        "observe.execution-path"
+      ]
+    },
+    {
+      "when": "approved_aligned_keep_mapping_needed",
+      "select": [
+        "media.timebase.keep-plan"
+      ]
+    },
+    {
+      "when": "trusted_keep_plan_event_projection_needed",
+      "select": [
+        "media.timebase.project-interval"
+      ]
+    },
+    {
+      "when": "measured_animation_clock_needed",
+      "select": [
+        "media.timebase.animation-clock"
+      ]
+    },
+    {
+      "when": "selected_frame_observation_needed",
+      "select": [
+        "media.frame.observe-selected"
+      ]
+    },
+    {
+      "when": "color_measurement_needed",
+      "select": [
+        "media.color.measure"
+      ]
+    },
+    {
+      "when": "color_fit_needed",
+      "select": [
+        "media.color.fit"
+      ]
+    },
+    {
+      "when": "approved_lut_preparation_needed",
+      "select": [
+        "media.color.prepare-look"
+      ]
+    },
+    {
+      "when": "prepared_lut_export_needed",
+      "select": [
+        "media.color.export-look"
+      ]
+    },
+    {
+      "when": "prepared_lut_preview_needed",
+      "select": [
+        "media.color.render-look-preview"
+      ]
+    },
+    {
+      "when": "accepted_contact_offset_placement_needed",
+      "select": [
+        "media.sound.contact-start"
+      ]
+    },
+    {
+      "when": "accepted_cue_bed_automation_needed",
+      "select": [
+        "media.sound.automate-bed"
+      ]
+    },
+    {
+      "when": "parsed_caption_cue_check_needed",
+      "select": [
+        "media.caption.cue-check"
+      ]
+    },
+    {
+      "when": "observed_timed_clip_metadata_check_needed",
+      "select": [
+        "media.render.clip-metadata-check"
+      ]
+    }
+  ]
+}

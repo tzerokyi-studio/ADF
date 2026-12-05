@@ -1,0 +1,62 @@
+{
+  "schema": "adf/skill-parity@1",
+  "contract": {
+    "source_sha256": "50b391db27ea50a30ddc097df77478d5f493ebee344792e089b77d7c164a110f",
+    "candidate_sha256": "71508d4b7c2d24cc484bf4561c91e71c1d1e1e187c41cef6d0ffb40329e70cb0",
+    "environment_sha256": "d14990bba5b500055affda6f112709439908da626a0f9f0d71d6cc6ebca92357",
+    "grader_sha256": "140d6f6cfd07088a82e9ac5f52ead0097094122819fd756770baf593e9b004ec",
+    "required_effects": [
+      "abfs.replayed-stream-suffix-position"
+    ],
+    "cases": [
+      {
+        "id": "stream-resume-suffix",
+        "task_sha256": "88b5aa8c09dd505a9ae430325427f39702c12f19fa13a5f21999434c0d6d96ff",
+        "trials": 1,
+        "criteria": [
+          {
+            "id": "known-answer",
+            "effect": "abfs.replayed-stream-suffix-position",
+            "requirement": "finite outputs equal independently established answers"
+          }
+        ]
+      }
+    ]
+  },
+  "observations": [
+    {
+      "case": "stream-resume-suffix",
+      "trial": 1,
+      "arm": "source",
+      "contract_sha256": "65d2bbd6ebc504aa9de8a841e6b992477eca3f6cee6455f5d919ab120240112f",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/stream-resume-suffix/source",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-stream-resume-suffix-source",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION stream-resume-suffix source"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "stream-resume-suffix",
+      "trial": 1,
+      "arm": "candidate",
+      "contract_sha256": "65d2bbd6ebc504aa9de8a841e6b992477eca3f6cee6455f5d919ab120240112f",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/stream-resume-suffix/candidate",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-stream-resume-suffix-candidate",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION stream-resume-suffix candidate"
+          ]
+        }
+      ]
+    }
+  ]
+}

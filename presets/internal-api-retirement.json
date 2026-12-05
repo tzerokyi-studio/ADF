@@ -1,0 +1,18 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.internal-api-retirement",
+  "rules": [
+    {
+      "when": "consumer_boundary_unclear",
+      "select": [
+        "preset.project-entry"
+      ]
+    },
+    {
+      "when": "meaningful_old_literal_observation_needed",
+      "select": [
+        "verify.legacy-literal"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+{"id":"doctor","args":["--help"]}
+{"id":"version","args":["--version"]}
+{"id":"sample-source","args":["oracle","traps","js","--json"],"seed_files":{"example.js":"const data = 'Hello 😀';\n"},"capture_files":["example.js"]}

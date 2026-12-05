@@ -1,0 +1,62 @@
+{
+  "schema": "adf/skill-parity@1",
+  "contract": {
+    "source_sha256": "ce1e3afaafd16444eedfadd3b9e5041f855e89e777b23633d03d79f9a7098be2",
+    "candidate_sha256": "ed2ea01baece6e49c29a04e2fad7c6e1bd22245b9ca23503a49a44aeb9e06855",
+    "environment_sha256": "d14990bba5b500055affda6f112709439908da626a0f9f0d71d6cc6ebca92357",
+    "grader_sha256": "5f141966103b71820628d6767b10984fc41bee9df38e6440889aed0db97ca996",
+    "required_effects": [
+      "abfs.pending-count-age-batch-trigger"
+    ],
+    "cases": [
+      {
+        "id": "pending-pack-batch",
+        "task_sha256": "1e24a76a98e05a3064e29a2fa98ba4a1f6a586060ab5d66738cdaab1fb5cef80",
+        "trials": 1,
+        "criteria": [
+          {
+            "id": "known-answer",
+            "effect": "abfs.pending-count-age-batch-trigger",
+            "requirement": "finite outputs equal independently established answers"
+          }
+        ]
+      }
+    ]
+  },
+  "observations": [
+    {
+      "case": "pending-pack-batch",
+      "trial": 1,
+      "arm": "source",
+      "contract_sha256": "e0af714a9216c68c0ea090a922fdac27954c54e276551ab1747c31e6e7fbd924",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/pending-pack-batch/source",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-pending-pack-batch-source",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION pending-pack-batch source"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pending-pack-batch",
+      "trial": 1,
+      "arm": "candidate",
+      "contract_sha256": "e0af714a9216c68c0ea090a922fdac27954c54e276551ab1747c31e6e7fbd924",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/pending-pack-batch/candidate",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-pending-pack-batch-candidate",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION pending-pack-batch candidate"
+          ]
+        }
+      ]
+    }
+  ]
+}

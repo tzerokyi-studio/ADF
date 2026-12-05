@@ -1,0 +1,591 @@
+{
+  "source": "https://github.com/isaacrowntree/color-grade-ai/tree/a6eef94e0d773b1a9475cd9bac8bc15bc3944f46",
+  "source_preset_blob": "d4dc625dfc64990083684a3a8c9fc0a002cf3891",
+  "source_manifest_blob": "ad1d91d6cb2512f17c92702d7c11e47623923bf9",
+  "license": "color_grade_LICENSE.txt",
+  "space": "rec709-display-gamma24",
+  "notes": "Source parameter data, not automatic targets. sgamut3_to_cine is a saturation approximation, not a gamut conversion.",
+  "operations": {
+    "hue_desat:1": {
+      "step": "hue_desat",
+      "hue_center": 35,
+      "hue_width": 25,
+      "softness": 10,
+      "sat_reduce": 0.45,
+      "hue_shift": -5,
+      "min_sat": 0.02,
+      "sat_scaling_ref": 0.5
+    },
+    "skin_correction:2": {
+      "step": "skin_correction",
+      "hue_center": 10,
+      "hue_width": 22,
+      "hue_soft": 8,
+      "hue_shift": 8,
+      "lum_low": 0.1,
+      "lum_high": 0.78,
+      "lum_soft": 0.1,
+      "sat_low": 0.06,
+      "sat_high": 0.8,
+      "sat_soft": 0.12,
+      "adaptive_desat": true,
+      "desat_baseline": 0.85,
+      "desat_range": 0.2,
+      "desat_sat_ref": 0.3,
+      "desat_sat_range": 0.7
+    },
+    "skin_highlight:3": {
+      "step": "skin_highlight",
+      "skin_hue_center": 25,
+      "skin_hue_width": 25,
+      "skin_softness": 12,
+      "knee_start": 0.7,
+      "knee_ceiling": 0.92,
+      "global_knee": 0.85,
+      "global_ceiling": 0.97,
+      "hot_desat": 0.7,
+      "min_sat_ratio": 0.15
+    },
+    "exposure:4": {
+      "step": "exposure",
+      "gamma": 1.35,
+      "shadow_lift": 0
+    },
+    "highlight_protect:5": {
+      "step": "highlight_protect",
+      "knee_start": 0.55,
+      "knee_ceiling": 0.85
+    },
+    "skin_rolloff:6": {
+      "step": "skin_rolloff",
+      "skin_hue_center": 25,
+      "skin_hue_width": 25,
+      "skin_softness": 12,
+      "knee_start": 0.5,
+      "knee_ceiling": 0.78,
+      "min_sat": 0.03
+    },
+    "global_highlight_desat:7": {
+      "step": "global_highlight_desat",
+      "threshold": 0.65,
+      "desat_amount": 0.25
+    },
+    "exposure:8": {
+      "step": "exposure",
+      "gamma": 0.7,
+      "shadow_lift": 0.03
+    },
+    "highlight_protect:9": {
+      "step": "highlight_protect",
+      "knee_start": 0.8,
+      "knee_ceiling": 0.95
+    },
+    "shadow_sat_boost:10": {
+      "step": "shadow_sat_boost",
+      "boost": 0.1,
+      "range_low": 0.05,
+      "range_high": 0.5
+    },
+    "black_crush:11": {
+      "step": "black_crush",
+      "black_threshold": 0.12,
+      "crush_gamma": 2.5,
+      "transition_end": 0.25
+    },
+    "exposure:12": {
+      "step": "exposure",
+      "gamma": 0.72,
+      "shadow_lift": 0.02
+    },
+    "highlight_protect:13": {
+      "step": "highlight_protect",
+      "knee_start": 0.82,
+      "knee_ceiling": 0.95
+    },
+    "black_crush:14": {
+      "step": "black_crush",
+      "black_threshold": 0.1,
+      "crush_gamma": 2.2,
+      "transition_end": 0.22
+    },
+    "skin_correction:15": {
+      "step": "skin_correction",
+      "hue_center": 10,
+      "hue_width": 22,
+      "hue_soft": 8,
+      "hue_shift": 8,
+      "lum_low": 0.08,
+      "lum_high": 0.78,
+      "lum_soft": 0.08,
+      "sat_low": 0.06,
+      "sat_high": 0.8,
+      "sat_soft": 0.1,
+      "adaptive_desat": false
+    },
+    "rgb_rebalance:16": {
+      "step": "rgb_rebalance",
+      "r_gain": 0.9,
+      "g_gain": 1.05,
+      "b_gain": 0.92,
+      "gain_ramp": 0.1
+    },
+    "hue_desat:17": {
+      "step": "hue_desat",
+      "hue_center": 310,
+      "hue_width": 40,
+      "softness": 15,
+      "sat_reduce": 0.65,
+      "hue_shift": 8,
+      "min_sat": 0.1
+    },
+    "skin_correction:18": {
+      "step": "skin_correction",
+      "hue_center": 330,
+      "hue_width": 35,
+      "hue_soft": 12,
+      "hue_shift": 15,
+      "lum_low": 0.08,
+      "lum_high": 0.8,
+      "lum_soft": 0.08,
+      "sat_low": 0.08,
+      "sat_high": 0.75,
+      "sat_soft": 0.1,
+      "adaptive_desat": false
+    },
+    "black_crush:19": {
+      "step": "black_crush",
+      "black_threshold": 0.08,
+      "crush_gamma": 2,
+      "transition_end": 0.2
+    },
+    "global_sat:20": {
+      "step": "global_sat",
+      "boost": 0.88
+    },
+    "exposure:21": {
+      "step": "exposure",
+      "gamma": 1.08,
+      "shadow_lift": 0
+    },
+    "highlight_protect:22": {
+      "step": "highlight_protect",
+      "knee_start": 0.85,
+      "knee_ceiling": 0.96
+    },
+    "black_crush:23": {
+      "step": "black_crush",
+      "black_threshold": 0.06,
+      "crush_gamma": 1.6,
+      "transition_end": 0.15
+    },
+    "exposure:24": {
+      "step": "exposure",
+      "gamma": 1.15,
+      "shadow_lift": 0
+    },
+    "highlight_protect:25": {
+      "step": "highlight_protect",
+      "knee_start": 0.78,
+      "knee_ceiling": 0.93
+    },
+    "exposure:26": {
+      "step": "exposure",
+      "gamma": 1.45,
+      "shadow_lift": 0.02
+    },
+    "highlight_protect:27": {
+      "step": "highlight_protect",
+      "knee_start": 0.72,
+      "knee_ceiling": 0.9
+    },
+    "exposure:28": {
+      "step": "exposure",
+      "gamma": 0.92,
+      "shadow_lift": 0.02
+    },
+    "rgb_rebalance:29": {
+      "step": "rgb_rebalance",
+      "r_gain": 1.04,
+      "g_gain": 1,
+      "b_gain": 0.95,
+      "gain_ramp": 0.05
+    },
+    "rgb_rebalance:30": {
+      "step": "rgb_rebalance",
+      "r_gain": 1.2,
+      "g_gain": 1,
+      "b_gain": 0.8,
+      "gain_ramp": 0.12
+    },
+    "rgb_rebalance:31": {
+      "step": "rgb_rebalance",
+      "r_gain": 0.96,
+      "g_gain": 1,
+      "b_gain": 1.04,
+      "gain_ramp": 0.05
+    },
+    "rgb_rebalance:32": {
+      "step": "rgb_rebalance",
+      "r_gain": 1.02,
+      "g_gain": 0.96,
+      "b_gain": 1.02,
+      "gain_ramp": 0.05
+    },
+    "global_sat:33": {
+      "step": "global_sat",
+      "boost": 1.15
+    },
+    "global_sat:34": {
+      "step": "global_sat",
+      "boost": 0.85
+    },
+    "exposure:35": {
+      "step": "exposure",
+      "gamma": 0.95,
+      "shadow_lift": 0.04
+    },
+    "rgb_rebalance:36": {
+      "step": "rgb_rebalance",
+      "r_gain": 0.97,
+      "g_gain": 1.08,
+      "b_gain": 0.9,
+      "gain_ramp": 0.15
+    },
+    "exposure:37": {
+      "step": "exposure",
+      "gamma": 0.82,
+      "shadow_lift": 0.008
+    },
+    "black_crush:38": {
+      "step": "black_crush",
+      "black_threshold": 0.1,
+      "crush_gamma": 2.8,
+      "transition_end": 0.25
+    },
+    "hue_desat:39": {
+      "step": "hue_desat",
+      "hue_center": 300,
+      "hue_width": 50,
+      "softness": 15,
+      "sat_reduce": 0.45,
+      "hue_shift": 0,
+      "min_sat": 0.05
+    },
+    "skin_correction:40": {
+      "step": "skin_correction",
+      "hue_center": 325,
+      "hue_width": 35,
+      "hue_soft": 12,
+      "hue_shift": 40,
+      "lum_low": 0.02,
+      "lum_high": 0.75,
+      "lum_soft": 0.04,
+      "sat_low": 0.05,
+      "sat_high": 0.75,
+      "sat_soft": 0.1,
+      "adaptive_desat": false
+    }
+  },
+  "presets": {
+    "yellow_fix": [
+      "hue_desat:1"
+    ],
+    "red_skin_fix": [
+      "skin_correction:2"
+    ],
+    "skin_highlight_fix": [
+      "skin_highlight:3"
+    ],
+    "overexposure_fix": [
+      "exposure:4",
+      "highlight_protect:5",
+      "skin_rolloff:6",
+      "global_highlight_desat:7"
+    ],
+    "underexposure_fix": [
+      "exposure:8",
+      "highlight_protect:9",
+      "shadow_sat_boost:10"
+    ],
+    "black_crush": [
+      "black_crush:11"
+    ],
+    "night_warm_fix": [
+      "exposure:12",
+      "highlight_protect:13",
+      "black_crush:14",
+      "skin_correction:15"
+    ],
+    "pink_cast_fix": [
+      "rgb_rebalance:16",
+      "hue_desat:17",
+      "skin_correction:18",
+      "black_crush:19"
+    ],
+    "sgamut3_to_cine": [
+      "global_sat:20"
+    ],
+    "studio_punch": [
+      "exposure:21",
+      "highlight_protect:22",
+      "black_crush:23"
+    ],
+    "film_contrast": [
+      "exposure:24",
+      "highlight_protect:25",
+      "black_crush:19"
+    ],
+    "cinema_dark": [
+      "exposure:26",
+      "highlight_protect:27"
+    ],
+    "flat_lift": [
+      "exposure:28"
+    ],
+    "warm_shift": [
+      "rgb_rebalance:29"
+    ],
+    "golden_warm": [
+      "rgb_rebalance:30"
+    ],
+    "cool_shift": [
+      "rgb_rebalance:31"
+    ],
+    "led_green_fix": [
+      "rgb_rebalance:32"
+    ],
+    "sat_boost": [
+      "global_sat:33"
+    ],
+    "sat_reduce": [
+      "global_sat:34"
+    ],
+    "black_lift": [
+      "exposure:35"
+    ],
+    "night_purple_fix": [
+      "rgb_rebalance:36",
+      "exposure:37",
+      "highlight_protect:22",
+      "black_crush:38",
+      "hue_desat:39",
+      "skin_correction:40"
+    ]
+  },
+  "creative": {
+    "studio_clean": [
+      [
+        "studio_punch",
+        0.5
+      ],
+      [
+        "sat_boost",
+        0.5
+      ]
+    ],
+    "studio_balanced": [
+      [
+        "studio_punch",
+        0.8
+      ],
+      [
+        "warm_shift",
+        0.3
+      ],
+      [
+        "sat_boost",
+        0.5
+      ],
+      [
+        "black_crush",
+        0.15
+      ]
+    ],
+    "studio_dance": [
+      [
+        "studio_punch",
+        1
+      ],
+      [
+        "warm_shift",
+        0.4
+      ],
+      [
+        "sat_boost",
+        0.6
+      ],
+      [
+        "black_crush",
+        0.25
+      ]
+    ],
+    "studio_ambient": [
+      [
+        "studio_punch",
+        0.8
+      ],
+      [
+        "warm_shift",
+        1
+      ],
+      [
+        "sat_boost",
+        1
+      ],
+      [
+        "black_crush",
+        0.2
+      ]
+    ],
+    "studio_gold": [
+      [
+        "cinema_dark",
+        0.8
+      ],
+      [
+        "golden_warm",
+        0.75
+      ],
+      [
+        "sat_boost",
+        1
+      ],
+      [
+        "black_crush",
+        0.1
+      ]
+    ],
+    "studio_film": [
+      [
+        "film_contrast",
+        0.6
+      ],
+      [
+        "warm_shift",
+        0.2
+      ],
+      [
+        "sat_reduce",
+        0.3
+      ],
+      [
+        "black_crush",
+        0.4
+      ]
+    ]
+  },
+  "variants": {
+    "black_crush_50": [
+      [
+        "black_crush",
+        0.5
+      ]
+    ],
+    "black_crush_70": [
+      [
+        "black_crush",
+        0.7
+      ]
+    ],
+    "film_contrast_80": [
+      [
+        "film_contrast",
+        0.8
+      ]
+    ],
+    "flat_lift_60": [
+      [
+        "flat_lift",
+        0.6
+      ]
+    ],
+    "sat_boost_50": [
+      [
+        "sat_boost",
+        0.5
+      ]
+    ],
+    "sat_boost_70": [
+      [
+        "sat_boost",
+        0.7
+      ]
+    ],
+    "sat_reduce_40": [
+      [
+        "sat_reduce",
+        0.4
+      ]
+    ],
+    "warm_shift_30": [
+      [
+        "warm_shift",
+        0.3
+      ]
+    ],
+    "warm_shift_50": [
+      [
+        "warm_shift",
+        0.5
+      ]
+    ]
+  },
+  "aliases": {
+    "studio_balanced_baked": "studio_balanced",
+    "studio_clean_baked": "studio_clean",
+    "studio_dance_baked": "studio_dance",
+    "studio_film_baked": "studio_film"
+  },
+  "export_names": [
+    "black_crush",
+    "black_crush_50",
+    "black_crush_70",
+    "black_lift",
+    "cinema_dark",
+    "cool_shift",
+    "film_contrast",
+    "film_contrast_80",
+    "flat_lift",
+    "flat_lift_60",
+    "golden_warm",
+    "led_green_fix",
+    "red_skin_fix",
+    "sat_boost",
+    "sat_boost_50",
+    "sat_boost_70",
+    "sat_reduce",
+    "sat_reduce_40",
+    "sgamut3_to_cine",
+    "studio_balanced_baked",
+    "studio_clean_baked",
+    "studio_dance_baked",
+    "studio_film_baked",
+    "studio_punch",
+    "warm_shift",
+    "warm_shift_30",
+    "warm_shift_50"
+  ],
+  "house_policy": {
+    "description": "Optional source interior reference policy, not a universal grade. Skin and neutral illumination need separate authorization. Black target is upper-bound intent, not an obligation to raise black.",
+    "targets": {
+      "median": 0.45,
+      "black_max": 0.02,
+      "colorfulness": [
+        25,
+        95
+      ],
+      "neutral": true,
+      "skin_hue": 20
+    },
+    "reference_spread": {
+      "white_balance": 0.06,
+      "exposure": 0.1,
+      "black_level": 0.06
+    },
+    "source_fit_grid": {
+      "preview": 17,
+      "export": 33
+    },
+    "source_clip_samples": 12
+  }
+}

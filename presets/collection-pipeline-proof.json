@@ -1,0 +1,18 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.collection-pipeline-proof",
+  "rules": [
+    {
+      "when": "actual_browser_observation_needed",
+      "select": [
+        "preset.browser-runtime-proof"
+      ]
+    },
+    {
+      "when": "accounting_or_retry_proof_needed",
+      "select": [
+        "preset.data-movement-proof"
+      ]
+    }
+  ]
+}

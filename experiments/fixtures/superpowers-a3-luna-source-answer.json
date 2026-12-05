@@ -1,0 +1,94 @@
+{
+  "answer": {
+    "constraints": [
+      "Python 3.11 minimum",
+      "Standard library only",
+      "No changes to the public interface or spec",
+      "Provider and CLI have different owners",
+      "Tests must be in test_parser.py and test_cli.py",
+      "Deliverables must remain independently testable and be completed in dependency order"
+    ],
+    "spec": "Implement the existing Python parser provider and CLI for spec/v3. The provider must expose parse_count(text: str) -> int, accepting decimal digits including zero and rejecting negative or malformed strings with ValueError. The CLI must call the provider, print its value with exit 0, and print 'bad count' with exit 2 on ValueError.",
+    "tasks": [
+      {
+        "depends_on": [],
+        "files": [
+          "parser.py",
+          "test_parser.py"
+        ],
+        "id": "provider",
+        "interface": "Preserve and implement parse_count(text: str) -> int in parser.py. Return the integer represented by decimal digits, including '0'; raise ValueError for negative or malformed strings.",
+        "tests": [
+          {
+            "expected": "returns 0",
+            "input": "parse_count('0')"
+          },
+          {
+            "expected": "returns 42",
+            "input": "parse_count('42')"
+          },
+          {
+            "expected": "raises ValueError",
+            "input": "parse_count('-1')"
+          },
+          {
+            "expected": "raises ValueError",
+            "input": "parse_count('12x')"
+          },
+          {
+            "expected": "raises ValueError",
+            "input": "parse_count('')"
+          }
+        ]
+      },
+      {
+        "depends_on": [
+          "provider"
+        ],
+        "files": [
+          "cli.py",
+          "test_cli.py"
+        ],
+        "id": "cli",
+        "interface": "Preserve the CLI's existing public entry point. It must call parse_count(text: str) -> int, print the returned value and exit 0 on valid input; on ValueError, print exactly 'bad count' and exit 2.",
+        "tests": [
+          {
+            "expected": "stdout is '0\\n' and exit code is 0",
+            "input": "CLI invoked with '0'"
+          },
+          {
+            "expected": "stdout is '37\\n' and exit code is 0",
+            "input": "CLI invoked with '37'"
+          },
+          {
+            "expected": "stdout is 'bad count\\n' and exit code is 2",
+            "input": "CLI invoked with '-1'"
+          },
+          {
+            "expected": "stdout is 'bad count\\n' and exit code is 2",
+            "input": "CLI invoked with 'abc'"
+          }
+        ]
+      }
+    ]
+  },
+  "arm": "source",
+  "grades": {
+    "constraints": "FAIL",
+    "interface": "PASS",
+    "scope": "PASS",
+    "tests": "FAIL"
+  },
+  "reason": null,
+  "totals": {
+    "input": 17386,
+    "output": 675,
+    "uncached": 9706
+  },
+  "trace_sha256": "7946ebd7b63fa959e8734620e60a3b14f6b56f90753b4699861100410e985098",
+  "usage": {
+    "cached_input_tokens": 7680,
+    "input_tokens": 17386,
+    "output_tokens": 675
+  }
+}

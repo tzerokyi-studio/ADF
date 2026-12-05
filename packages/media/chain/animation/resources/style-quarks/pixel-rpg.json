@@ -1,0 +1,36 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "pixel-rpg",
+  "effect": "Indexed sprite film",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/pixel-rpg/STYLE.md",
+    "reviewed": "bounded excerpt of materials/rendering section"
+  },
+  "methods": [
+    "Use indexed framebuffer with protected palette entries, integer camera offsets and nearest scaling",
+    "Map by actual palette distance or luminance; use rigged pose sprites and separate portrait expressions, quantize pose independently"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "indexedRGB"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "ditherBit"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "steppedFrame"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "nearestPalette"
+    }
+  ],
+  "acceptance": "Check palette integrity and pixel-exact sampling.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

@@ -1,0 +1,62 @@
+{
+  "schema": "adf/skill-parity@1",
+  "contract": {
+    "source_sha256": "946ddb47e9878b1ced851324d5ff208ef4b319b0076147d1e04ce3ed4c7886e3",
+    "candidate_sha256": "2976545805aa5dd5566e5472df9a68a45312cef1ea1e3141e698ca6cefcff6c3",
+    "environment_sha256": "d14990bba5b500055affda6f112709439908da626a0f9f0d71d6cc6ebca92357",
+    "grader_sha256": "11a5089f2eccd35c24d06d98fb8ca58cc06bd79f044bfd31bcef19dcba6a31b4",
+    "required_effects": [
+      "abfs.map-candidate-selection"
+    ],
+    "cases": [
+      {
+        "id": "cache",
+        "task_sha256": "0ad1f9b6e598dcbeb88d2917e64b91b09195c8c9859dd224b1117ea093e8d18d",
+        "trials": 1,
+        "criteria": [
+          {
+            "id": "known-answer",
+            "effect": "abfs.map-candidate-selection",
+            "requirement": "all frozen finite outputs equal independent known answers"
+          }
+        ]
+      }
+    ]
+  },
+  "observations": [
+    {
+      "case": "cache",
+      "trial": 1,
+      "arm": "source",
+      "contract_sha256": "6d0695ba0c3b4fd9a7d6acaf62b0d459c776658ea2a42b7c3222d34f6cbf191e",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/2/cache/source",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-cache-source",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION cache source"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "cache",
+      "trial": 1,
+      "arm": "candidate",
+      "contract_sha256": "6d0695ba0c3b4fd9a7d6acaf62b0d459c776658ea2a42b7c3222d34f6cbf191e",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/2/cache/candidate",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-cache-candidate",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION cache candidate"
+          ]
+        }
+      ]
+    }
+  ]
+}

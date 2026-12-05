@@ -1,0 +1,52 @@
+{
+  "source": "https://github.com/kmilo93sd/agent-video-editor/tree/8e32c0aff64c445ef1e2b87bc04408a34d68c973/skills/editing-videos/graphics/",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+  "entries": [
+    {
+      "id": "film-grain",
+      "category": "overlays",
+      "description": "Animated monochrome grain from an SVG feTurbulence tile, stepped at a fixed rate (fps option, default 12). Strength with --gfx-grain.",
+      "when": "Give a stylized look to title cards, intros or illustrated scenes in an explainer.",
+      "avoid": "Not over screen recordings or small UI text: grain lowers legibility and inflates the encoded bitrate.",
+      "duration": 10,
+      "enter": 0,
+      "exit": 0,
+      "variables": [
+        "--gfx-grain",
+        "--gfx-tile"
+      ],
+      "call": "gfx.filmGrain(tl, el, opts)",
+      "options": "at, duration (default: the element's data-start and data-duration); fps (default 12)",
+      "source_path": "skills/editing-videos/graphics/overlays/film-grain.html",
+      "source_blob": "987e9795943e889ab6f82bf7acc9177ae56067c3",
+      "html": "<!-- gfx:film-grain | CC0-1.0 | agent-video-editor graphics kit -->\n<style>\n  .gfx-film-grain {\n    --gfx-grain: 0.22;\n    --gfx-tile: 256px;\n    position: absolute;\n    inset: 0;\n    overflow: hidden;\n    pointer-events: none;\n  }\n  .gfx-film-grain .gfx-body {\n    position: absolute;\n    inset: -256px;\n    opacity: var(--gfx-grain);\n    background-size: var(--gfx-tile) var(--gfx-tile);\n    background-image: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' seed='7' stitchTiles='stitch' result='t'/%3E%3CfeColorMatrix in='t' type='matrix' values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  3 0 0 0 -1.6' result='d'/%3E%3CfeColorMatrix in='t' type='matrix' values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -3 0 0 0 1.4' result='l'/%3E%3CfeMerge%3E%3CfeMergeNode in='d'/%3E%3CfeMergeNode in='l'/%3E%3C/feMerge%3E%3C/filter%3E%3Crect width='256' height='256' filter='url%28%23n%29'/%3E%3C/svg%3E\");\n  }\n</style>\n<div class=\"clip gfx-film-grain\" id=\"gfx-film-grain-1\" data-start=\"0\" data-duration=\"10\" data-track-index=\"7\">\n  <div class=\"gfx-body\" data-layout-allow-overflow></div>\n</div>\n<script>\n  window.gfx = window.gfx || {};\n  window.gfx.filmGrain = function (tl, el, o = {}) {\n    const at = o.at ?? +el.dataset.start;\n    const dur = o.duration ?? +el.dataset.duration;\n    const fps = o.fps ?? 12;\n    const frames = Math.max(1, Math.floor(dur * fps));\n    tl.fromTo(el.querySelector(\".gfx-body\"), { backgroundPosition: \"0px 0px\" }, { backgroundPosition: `${frames * 173}px ${frames * 97}px`, duration: dur, ease: `steps(${frames})` }, at);\n    return tl;\n  };\n</script>\n"
+    },
+    {
+      "id": "subscribe-prompt",
+      "category": "cta",
+      "description": "Generic, unbranded Like and Subscribe pill: the thumb taps, the button turns into \"Subscribed\". No platform logo or trade dress.",
+      "when": "Once, after the viewer got value (after the first result, around the middle). Anchor subscribeAt to the word.",
+      "avoid": "Not in the first 30 s, not in the last 20 s (end screen covers it), and never with a platform logo or the platform's red button style.",
+      "duration": 4,
+      "enter": 0.45,
+      "exit": 0.25,
+      "variables": [
+        "--gfx-paper",
+        "--gfx-ink",
+        "--gfx-accent",
+        "--gfx-accent-ink",
+        "--gfx-done",
+        "--gfx-font",
+        "--gfx-x",
+        "--gfx-bottom",
+        "--gfx-size"
+      ],
+      "call": "gfx.subscribePrompt(tl, el, opts)",
+      "options": "at, duration (default: the element's data-start and data-duration); likeAt, subscribeAt",
+      "source_path": "skills/editing-videos/graphics/cta/subscribe-prompt.html",
+      "source_blob": "5d19c3f9425d2e3b795e2c27ea94e9f71f728abc",
+      "html": "<!-- gfx:subscribe-prompt | CC0-1.0 | agent-video-editor graphics kit -->\n<style>\n  .gfx-subscribe-prompt {\n    --gfx-paper: #ffffff;\n    --gfx-ink: #111418;\n    --gfx-accent: #2563eb;\n    --gfx-accent-ink: #ffffff;\n    --gfx-done: #e5e7eb;\n    --gfx-font: system-ui, sans-serif;\n    --gfx-x: 192px;\n    --gfx-bottom: 150px;\n    --gfx-size: 40px;\n    position: absolute;\n    inset: 0;\n    pointer-events: none;\n    font-family: var(--gfx-font);\n  }\n  .gfx-subscribe-prompt .gfx-body {\n    position: absolute;\n    left: var(--gfx-x);\n    bottom: var(--gfx-bottom);\n    display: flex;\n    align-items: center;\n    gap: 22px;\n    padding: 16px 18px;\n    background: var(--gfx-paper);\n    border-radius: 999px;\n    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);\n  }\n  .gfx-subscribe-prompt .gfx-like {\n    display: flex;\n    align-items: center;\n    gap: 12px;\n    padding: 10px 22px 10px 16px;\n    color: var(--gfx-ink);\n    font-size: var(--gfx-size);\n    font-weight: 700;\n    line-height: 1;\n    border-radius: 999px;\n    background: var(--gfx-done);\n  }\n  .gfx-subscribe-prompt .gfx-like svg {\n    width: calc(var(--gfx-size) * 1.1);\n    height: auto;\n    transform-origin: 50% 70%;\n  }\n  .gfx-subscribe-prompt .gfx-thumb {\n    fill: var(--gfx-ink);\n  }\n  .gfx-subscribe-prompt .gfx-thumb-on {\n    fill: var(--gfx-accent);\n    opacity: 0;\n  }\n  .gfx-subscribe-prompt .gfx-button {\n    position: relative;\n    padding: 16px 34px;\n    font-size: var(--gfx-size);\n    font-weight: 800;\n    line-height: 1;\n    border-radius: 999px;\n  }\n  .gfx-subscribe-prompt .gfx-state {\n    margin: 0;\n    white-space: nowrap;\n  }\n  .gfx-subscribe-prompt .gfx-off {\n    color: var(--gfx-accent-ink);\n  }\n  .gfx-subscribe-prompt .gfx-on {\n    position: absolute;\n    inset: 0;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    color: var(--gfx-ink);\n    opacity: 0;\n  }\n  .gfx-subscribe-prompt .gfx-bg {\n    position: absolute;\n    inset: 0;\n    border-radius: 999px;\n    background: var(--gfx-accent);\n  }\n  .gfx-subscribe-prompt .gfx-bg-done {\n    position: absolute;\n    inset: 0;\n    border-radius: 999px;\n    background: var(--gfx-done);\n    opacity: 0;\n  }\n  .gfx-subscribe-prompt .gfx-label {\n    position: relative;\n  }\n</style>\n<div class=\"clip gfx-subscribe-prompt\" id=\"gfx-subscribe-prompt-1\" data-start=\"0\" data-duration=\"4\" data-track-index=\"6\">\n  <div class=\"gfx-body\">\n    <div class=\"gfx-like\">\n      <svg viewBox=\"0 0 48 48\" aria-hidden=\"true\">\n        <path class=\"gfx-thumb\" d=\"M6 20 H14 V42 H6 Z M18 20 L27 6 C30 4 34 6 33 10 L31 18 H41 C44 18 46 21 45 24 L41 39 C40 41 38 42 36 42 H18 Z\" />\n        <path class=\"gfx-thumb-on\" d=\"M6 20 H14 V42 H6 Z M18 20 L27 6 C30 4 34 6 33 10 L31 18 H41 C44 18 46 21 45 24 L41 39 C40 41 38 42 36 42 H18 Z\" />\n      </svg>\n      <span>Like</span>\n    </div>\n    <div class=\"gfx-button\">\n      <div class=\"gfx-bg\"></div>\n      <div class=\"gfx-bg-done\"></div>\n      <div class=\"gfx-label\">\n        <p class=\"gfx-state gfx-off\">Subscribe</p>\n        <p class=\"gfx-state gfx-on\">Subscribed</p>\n      </div>\n    </div>\n  </div>\n</div>\n<script>\n  window.gfx = window.gfx || {};\n  window.gfx.subscribePrompt = function (tl, el, o = {}) {\n    const at = o.at ?? +el.dataset.start;\n    const dur = o.duration ?? +el.dataset.duration;\n    const likeAt = o.likeAt ?? at + 0.6;\n    const subAt = o.subscribeAt ?? at + 1.4;\n    const body = el.querySelector(\".gfx-body\");\n    const thumb = el.querySelector(\".gfx-like svg\");\n    const button = el.querySelector(\".gfx-button\");\n    tl.fromTo(body, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45, ease: \"power3.out\" }, at);\n    tl.fromTo(thumb, { rotation: 0, scale: 1 }, { rotation: -14, scale: 1.25, duration: 0.15, ease: \"power2.out\" }, likeAt);\n    tl.fromTo(thumb, { rotation: -14, scale: 1.25 }, { rotation: 0, scale: 1, duration: 0.25, ease: \"power2.inOut\", immediateRender: false }, likeAt + 0.15);\n    tl.fromTo(el.querySelector(\".gfx-thumb-on\"), { opacity: 0 }, { opacity: 1, duration: 0.15 }, likeAt);\n    tl.fromTo(button, { scale: 1 }, { scale: 0.93, duration: 0.08, ease: \"power2.in\" }, subAt - 0.08);\n    tl.fromTo(button, { scale: 0.93 }, { scale: 1, duration: 0.18, ease: \"power2.out\", immediateRender: false }, subAt);\n    tl.fromTo(el.querySelector(\".gfx-bg-done\"), { opacity: 0 }, { opacity: 1, duration: 0.15 }, subAt);\n    tl.fromTo(el.querySelector(\".gfx-off\"), { opacity: 1 }, { opacity: 0, duration: 0.12 }, subAt);\n    tl.fromTo(el.querySelector(\".gfx-on\"), { opacity: 0 }, { opacity: 1, duration: 0.15 }, subAt + 0.05);\n    tl.fromTo(body, { opacity: 1 }, { opacity: 0, duration: 0.25, ease: \"power1.in\", immediateRender: false }, at + dur - 0.25);\n    return tl;\n  };\n</script>\n"
+    }
+  ]
+}

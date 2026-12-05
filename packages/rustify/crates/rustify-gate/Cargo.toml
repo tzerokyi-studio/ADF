@@ -1,0 +1,11 @@
+[package]
+name = "rustify-gate"
+description = "Explicit behavior-only completion evidence for migration units"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+rustify-oracle = { path = "../rustify-oracle" }
+serde.workspace = true

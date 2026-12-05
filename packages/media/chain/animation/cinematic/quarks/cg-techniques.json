@@ -1,0 +1,106 @@
+{
+  "recipes": {
+    "footage_projection": {
+      "group": "effect",
+      "source": "skills/still-to-film/references/footage-as-light.md",
+      "parameters": {
+        "roles": [
+          "silhouette geometry",
+          "matte neutral surface",
+          "timed reels",
+          "spot projectors",
+          "dark room and volume"
+        ],
+        "projectors": 2,
+        "scene_fps": "match reels"
+      },
+      "operation": "Project imagery via contrasting lights onto 3D form with visible haze.",
+      "failure_boundary": "Use two only if distinct; inspect silhouette, beams, color."
+    },
+    "headless_cg": {
+      "group": "route",
+      "source": "skills/still-to-film/references/blender-route.md",
+      "parameters": {
+        "provider": "Blender Cycles",
+        "stages": [
+          "target still",
+          "key stills",
+          "repair",
+          "motion preview",
+          "frames",
+          "encode"
+        ]
+      },
+      "operation": "Use for new viewpoints, light transport or physics; verify device and seed.",
+      "failure_boundary": "Reuse existing render owner; no install authority."
+    },
+    "blender_lathe": {
+      "group": "geometry",
+      "source": "skills/still-to-film/examples/blender/mothership.py",
+      "parameters": {
+        "profile": "axial position/radius",
+        "segments": "explicit",
+        "cap": "explicit"
+      },
+      "operation": "Revolve profile rings, join quads with UV seam.",
+      "failure_boundary": "Check poles, caps, normals."
+    },
+    "blender_lattice": {
+      "group": "geometry",
+      "source": "skills/still-to-film/examples/blender/mothership.py",
+      "parameters": {
+        "input": "polyline struts",
+        "bevel": "explicit"
+      },
+      "operation": "Build beveled curves for struts.",
+      "failure_boundary": "Check thickness/intersections."
+    },
+    "camera_roll_axis": {
+      "group": "geometry",
+      "source": "skills/still-to-film/examples/blender/mothership.py",
+      "parameters": {
+        "input": "camera target/object axis/desired angle"
+      },
+      "operation": "Solve look-at then roll to align projected axis.",
+      "failure_boundary": "Degenerate projection; inspect frame."
+    },
+    "atmosphere_rim": {
+      "group": "effect",
+      "source": "skills/still-to-film/references/pitfalls.md",
+      "parameters": {
+        "rim_power": 7,
+        "visibility": "camera ray only"
+      },
+      "operation": "Derive lit side; prevent emissive atmosphere shell lighting planet.",
+      "failure_boundary": "Check terminator and provider facing convention."
+    },
+    "blender_api_gotchas": {
+      "group": "provider_data",
+      "source": "skills/still-to-film/references/pitfalls.md",
+      "parameters": {
+        "scalar_fraction": "FRACT",
+        "vector_fraction": "FRACTION",
+        "compositor_5": "scene.compositing_node_group",
+        "glare_5": "input sockets",
+        "mix_color_inputs": [
+          6,
+          7
+        ],
+        "mix_color_output": 2
+      },
+      "operation": "Version-check API; batch mesh builds; invert Generated Y for reversed plume gradient.",
+      "failure_boundary": "Version-specific, not universal."
+    },
+    "plate_or_cg": {
+      "group": "route",
+      "source": "skills/still-to-film/SKILL.md",
+      "parameters": {
+        "still": "bounded within image",
+        "browser": "graphics/fast",
+        "cg": "new views, entering objects, physics or light"
+      },
+      "operation": "Choose least sufficient representation and mix when needed.",
+      "failure_boundary": "No unseen geometry from one plate."
+    }
+  }
+}

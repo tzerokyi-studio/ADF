@@ -1,0 +1,24 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.sealed-record-amendment",
+  "rules": [
+    {
+      "when": "comparable_record_projection_needed",
+      "select": [
+        "verify.keyed-rows"
+      ]
+    },
+    {
+      "when": "consumer_or_bypass_proof_needed",
+      "select": [
+        "preset.blast-radius-proof"
+      ]
+    },
+    {
+      "when": "provider_retry_proof_needed",
+      "select": [
+        "preset.queue-delivery-proof"
+      ]
+    }
+  ]
+}

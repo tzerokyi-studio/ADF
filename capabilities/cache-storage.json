@@ -1,0 +1,92 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "cache-storage",
+  "entries": [
+    {
+      "id": "analyze.cache-cost",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Compute exact normalized prompt-cache category cost and fixed-volume counterfactual; no invoice or budget grant.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "tools/analyze/CACHE_COST.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/cache_cost.py",
+          "symbol": "cache_cost"
+        }
+      ],
+      "domain": "cache-storage"
+    },
+    {
+      "id": "resource.content-reuse",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Private file-cache byte reuse; cache I/O failure can return computed bytes unstored; no freshness/authority proof.",
+      "entry": {
+        "label": "Candidate",
+        "target": "packages/resource-cache/README.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/resource-cache/content_cache.py",
+          "symbol": "reuse",
+          "scope": "Authorized private derived cache and deterministic byte computation; not freshness or access proof"
+        }
+      ],
+      "domain": "cache-storage"
+    },
+    {
+      "id": "transform.content-cache",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "SQLite deterministic byte reuse; storage errors propagate; not verification evidence.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "tools/transform/CONTENT_CACHE.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/transform/content_cache.py",
+          "symbol": "cached_bytes"
+        }
+      ],
+      "domain": "cache-storage"
+    },
+    {
+      "id": "preset.cache-invalidation-proof",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Verify mutable cache freshness across invalidation and in-flight refill; no cache engine.",
+      "entry": {
+        "label": "existing candidate",
+        "target": "presets/cache-invalidation-proof.md"
+      },
+      "route": "presets/cache-invalidation-proof.json",
+      "quarks": [
+        "presets/cache-invalidation-proof.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        }
+      ],
+      "domain": "cache-storage"
+    }
+  ]
+}

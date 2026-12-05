@@ -1,0 +1,311 @@
+{
+  "source": "github.com/calesthio/generative-media-skills",
+  "revision": "8c85352d5d75d4dcbe58480bd138e37b9742bab1",
+  "source_index_blob": "829ac1026872c973510af01364e7b0f0f0f673ac",
+  "scope": "Independent pinned index population for first-pass reference/disposition coverage only; not semantic or admission evidence.",
+  "groups": [
+    {
+      "family": "providers",
+      "category": "3d-generation",
+      "paths": [
+        "skills/providers/3d-generation/meshy-3d/SKILL.md",
+        "skills/providers/3d-generation/tencent-hunyuan3d/SKILL.md",
+        "skills/providers/3d-generation/tripo-3d/SKILL.md"
+      ]
+    },
+    {
+      "family": "providers",
+      "category": "audio-enhancement",
+      "paths": [
+        "skills/providers/audio-enhancement/nvidia-maxine-audio-effects/SKILL.md"
+      ]
+    },
+    {
+      "family": "providers",
+      "category": "avatar-video",
+      "paths": [
+        "skills/providers/avatar-video/d-id-avatar-video/SKILL.md",
+        "skills/providers/avatar-video/hedra-character-video/SKILL.md",
+        "skills/providers/avatar-video/heygen-avatar-video/SKILL.md",
+        "skills/providers/avatar-video/synthesia-avatar-video/SKILL.md",
+        "skills/providers/avatar-video/tavus-replica-video/SKILL.md"
+      ]
+    },
+    {
+      "family": "providers",
+      "category": "image-generation",
+      "paths": [
+        "skills/providers/image-generation/adobe-firefly-image/SKILL.md",
+        "skills/providers/image-generation/alibaba-image-models/SKILL.md",
+        "skills/providers/image-generation/amazon-nova-canvas/SKILL.md",
+        "skills/providers/image-generation/black-forest-labs-flux/SKILL.md",
+        "skills/providers/image-generation/bria-fibo-image/SKILL.md",
+        "skills/providers/image-generation/bytedance-seedream/SKILL.md",
+        "skills/providers/image-generation/google-gemini-image/SKILL.md",
+        "skills/providers/image-generation/ideogram-image/SKILL.md",
+        "skills/providers/image-generation/image-generation-gateways/SKILL.md",
+        "skills/providers/image-generation/kling-kolors-image/SKILL.md",
+        "skills/providers/image-generation/leonardo-image/SKILL.md",
+        "skills/providers/image-generation/luma-photon/SKILL.md",
+        "skills/providers/image-generation/midjourney-image/SKILL.md",
+        "skills/providers/image-generation/openai-gpt-image/SKILL.md",
+        "skills/providers/image-generation/recraft-image-design/SKILL.md",
+        "skills/providers/image-generation/runway-image/SKILL.md",
+        "skills/providers/image-generation/stability-ai-image/SKILL.md",
+        "skills/providers/image-generation/xai-grok-imagine-image/SKILL.md"
+      ]
+    },
+    {
+      "family": "providers",
+      "category": "image-understanding",
+      "paths": [
+        "skills/providers/image-understanding/amazon-rekognition/SKILL.md",
+        "skills/providers/image-understanding/google-cloud-vision/SKILL.md"
+      ]
+    },
+    {
+      "family": "providers",
+      "category": "lip-sync",
+      "paths": [
+        "skills/providers/lip-sync/kling-advanced-lip-sync/SKILL.md",
+        "skills/providers/lip-sync/sync-labs-lipsync/SKILL.md"
+      ]
+    },
+    {
+      "family": "providers",
+      "category": "motion-capture",
+      "paths": [
+        "skills/providers/motion-capture/deepmotion-animate-3d/SKILL.md",
+        "skills/providers/motion-capture/move-ai-motion-capture/SKILL.md"
+      ]
+    },
+    {
+      "family": "providers",
+      "category": "music-generation",
+      "paths": [
+        "skills/providers/music-generation/ace-step/SKILL.md",
+        "skills/providers/music-generation/elevenlabs-music/SKILL.md",
+        "skills/providers/music-generation/google-lyria/SKILL.md",
+        "skills/providers/music-generation/minimax-music/SKILL.md",
+        "skills/providers/music-generation/suno-music/SKILL.md"
+      ]
+    },
+    {
+      "family": "providers",
+      "category": "sound-generation",
+      "paths": [
+        "skills/providers/sound-generation/elevenlabs-sound-effects/SKILL.md",
+        "skills/providers/sound-generation/stable-audio/SKILL.md"
+      ]
+    },
+    {
+      "family": "providers",
+      "category": "source-separation",
+      "paths": [
+        "skills/providers/source-separation/audioshake-stem-separation/SKILL.md"
+      ]
+    },
+    {
+      "family": "providers",
+      "category": "speech-and-voice",
+      "paths": [
+        "skills/providers/speech-and-voice/azure-speech/SKILL.md",
+        "skills/providers/speech-and-voice/deepgram-speech/SKILL.md",
+        "skills/providers/speech-and-voice/elevenlabs-dubbing-voice-conversion/SKILL.md",
+        "skills/providers/speech-and-voice/google-cloud-speech/SKILL.md",
+        "skills/providers/speech-and-voice/nvidia-speech-nim/SKILL.md",
+        "skills/providers/speech-and-voice/openai-audio/SKILL.md"
+      ]
+    },
+    {
+      "family": "providers",
+      "category": "speech-to-text",
+      "paths": [
+        "skills/providers/speech-to-text/amazon-transcribe/SKILL.md",
+        "skills/providers/speech-to-text/assemblyai-transcription/SKILL.md",
+        "skills/providers/speech-to-text/elevenlabs-scribe/SKILL.md"
+      ]
+    },
+    {
+      "family": "providers",
+      "category": "text-to-speech",
+      "paths": [
+        "skills/providers/text-to-speech/amazon-polly/SKILL.md",
+        "skills/providers/text-to-speech/byteplus-seed-speech-tts/SKILL.md",
+        "skills/providers/text-to-speech/cartesia-sonic/SKILL.md",
+        "skills/providers/text-to-speech/elevenlabs-tts/SKILL.md",
+        "skills/providers/text-to-speech/fish-audio-tts/SKILL.md",
+        "skills/providers/text-to-speech/hume-octave/SKILL.md",
+        "skills/providers/text-to-speech/kokoro-tts/SKILL.md",
+        "skills/providers/text-to-speech/minimax-speech/SKILL.md",
+        "skills/providers/text-to-speech/qwen3-tts/SKILL.md",
+        "skills/providers/text-to-speech/resemble-chatterbox/SKILL.md",
+        "skills/providers/text-to-speech/volcengine-doubao-speech-tts/SKILL.md"
+      ]
+    },
+    {
+      "family": "providers",
+      "category": "video-enhancement",
+      "paths": [
+        "skills/providers/video-enhancement/topaz-video-enhancement/SKILL.md"
+      ]
+    },
+    {
+      "family": "providers",
+      "category": "video-generation",
+      "paths": [
+        "skills/providers/video-generation/alibaba-wan-video/SKILL.md",
+        "skills/providers/video-generation/amazon-nova-reel/SKILL.md",
+        "skills/providers/video-generation/google-gemini-omni-video/SKILL.md",
+        "skills/providers/video-generation/google-veo/SKILL.md",
+        "skills/providers/video-generation/higgsfield-video/SKILL.md",
+        "skills/providers/video-generation/kling-video/SKILL.md",
+        "skills/providers/video-generation/ltx-2-video/SKILL.md",
+        "skills/providers/video-generation/luma-ray-video/SKILL.md",
+        "skills/providers/video-generation/midjourney-video/SKILL.md",
+        "skills/providers/video-generation/minimax-hailuo-video/SKILL.md",
+        "skills/providers/video-generation/moonvalley-marey/SKILL.md",
+        "skills/providers/video-generation/nvidia-cosmos-video/SKILL.md",
+        "skills/providers/video-generation/pika-video/SKILL.md",
+        "skills/providers/video-generation/runway-video/SKILL.md",
+        "skills/providers/video-generation/seedance-2-0/SKILL.md",
+        "skills/providers/video-generation/tencent-hunyuanvideo/SKILL.md",
+        "skills/providers/video-generation/video-generation-gateways/SKILL.md",
+        "skills/providers/video-generation/vidu-video/SKILL.md",
+        "skills/providers/video-generation/xai-grok-imagine-video/SKILL.md"
+      ]
+    },
+    {
+      "family": "providers",
+      "category": "video-understanding",
+      "paths": [
+        "skills/providers/video-understanding/twelvelabs-video-understanding/SKILL.md"
+      ]
+    },
+    {
+      "family": "providers",
+      "category": "voice-agents",
+      "paths": [
+        "skills/providers/voice-agents/elevenlabs-agents/SKILL.md",
+        "skills/providers/voice-agents/gemini-live-audio/SKILL.md",
+        "skills/providers/voice-agents/hume-evi/SKILL.md",
+        "skills/providers/voice-agents/openai-realtime-voice/SKILL.md"
+      ]
+    },
+    {
+      "family": "providers",
+      "category": "world-models",
+      "paths": [
+        "skills/providers/world-models/odyssey-interactive-video/SKILL.md",
+        "skills/providers/world-models/world-labs-marble/SKILL.md"
+      ]
+    },
+    {
+      "family": "production",
+      "category": "3d-craft",
+      "paths": [
+        "skills/production/3d-craft/3d-asset-production/SKILL.md",
+        "skills/production/3d-craft/neural-reality-capture/SKILL.md"
+      ]
+    },
+    {
+      "family": "production",
+      "category": "audio-craft",
+      "paths": [
+        "skills/production/audio-craft/audio-mixing-mastering/SKILL.md",
+        "skills/production/audio-craft/captions-media-accessibility/SKILL.md",
+        "skills/production/audio-craft/dialogue-editing-adr/SKILL.md",
+        "skills/production/audio-craft/localization-dubbing-production/SKILL.md",
+        "skills/production/audio-craft/music-supervision-scoring/SKILL.md",
+        "skills/production/audio-craft/sound-design-foley/SKILL.md",
+        "skills/production/audio-craft/video-to-audio-foley/SKILL.md"
+      ]
+    },
+    {
+      "family": "production",
+      "category": "content-formats",
+      "paths": [
+        "skills/production/content-formats/anime-animation-production/SKILL.md",
+        "skills/production/content-formats/audiobook-production/SKILL.md",
+        "skills/production/content-formats/avatar-spokesperson-production/SKILL.md",
+        "skills/production/content-formats/brand-launch-film-production/SKILL.md",
+        "skills/production/content-formats/cinematic-trailer-production/SKILL.md",
+        "skills/production/content-formats/documentary-montage-production/SKILL.md",
+        "skills/production/content-formats/ecommerce-product-imagery/SKILL.md",
+        "skills/production/content-formats/educational-animation-production/SKILL.md",
+        "skills/production/content-formats/explainer-video-production/SKILL.md",
+        "skills/production/content-formats/fashion-campaign-production/SKILL.md",
+        "skills/production/content-formats/food-beverage-content-production/SKILL.md",
+        "skills/production/content-formats/game-trailer-production/SKILL.md",
+        "skills/production/content-formats/immersive-spatial-video-production/SKILL.md",
+        "skills/production/content-formats/livestream-event-production/SKILL.md",
+        "skills/production/content-formats/music-video-production/SKILL.md",
+        "skills/production/content-formats/podcast-production/SKILL.md",
+        "skills/production/content-formats/product-ad-production/SKILL.md",
+        "skills/production/content-formats/real-estate-content-production/SKILL.md",
+        "skills/production/content-formats/saas-product-demo-production/SKILL.md",
+        "skills/production/content-formats/screen-demo-production/SKILL.md",
+        "skills/production/content-formats/social-short-production/SKILL.md",
+        "skills/production/content-formats/talking-head-podcast-recut/SKILL.md",
+        "skills/production/content-formats/ugc-ad-production/SKILL.md"
+      ]
+    },
+    {
+      "family": "production",
+      "category": "creative-direction",
+      "paths": [
+        "skills/production/creative-direction/2d-character-rig-animation/SKILL.md",
+        "skills/production/creative-direction/character-design-continuity/SKILL.md",
+        "skills/production/creative-direction/cinematic-shot-direction/SKILL.md",
+        "skills/production/creative-direction/lighting-direction/SKILL.md",
+        "skills/production/creative-direction/performance-direction/SKILL.md",
+        "skills/production/creative-direction/precise-video-description/SKILL.md",
+        "skills/production/creative-direction/production-design-direction/SKILL.md",
+        "skills/production/creative-direction/storyboard-previsualization/SKILL.md",
+        "skills/production/creative-direction/visual-style-direction/SKILL.md"
+      ]
+    },
+    {
+      "family": "production",
+      "category": "governance-delivery",
+      "paths": [
+        "skills/production/governance-delivery/asset-continuity-management/SKILL.md",
+        "skills/production/governance-delivery/generated-media-qa/SKILL.md",
+        "skills/production/governance-delivery/media-provenance-rights/SKILL.md",
+        "skills/production/governance-delivery/media-qc-delivery/SKILL.md",
+        "skills/production/governance-delivery/reference-media-analysis/SKILL.md",
+        "skills/production/governance-delivery/video-description-oversight/SKILL.md"
+      ]
+    },
+    {
+      "family": "production",
+      "category": "post-production",
+      "paths": [
+        "skills/production/post-production/color-grading-finishing/SKILL.md",
+        "skills/production/post-production/editing-montage/SKILL.md",
+        "skills/production/post-production/motion-graphics-direction/SKILL.md",
+        "skills/production/post-production/still-image-retouching-finishing/SKILL.md",
+        "skills/production/post-production/title-kinetic-typography/SKILL.md",
+        "skills/production/post-production/vfx-compositing/SKILL.md"
+      ]
+    },
+    {
+      "family": "production",
+      "category": "runtime-assembly",
+      "paths": [
+        "skills/production/runtime-assembly/audio-reactive-video-composition/SKILL.md",
+        "skills/production/runtime-assembly/comfyui-media-workflows/SKILL.md",
+        "skills/production/runtime-assembly/d3-animated-data-visualization/SKILL.md",
+        "skills/production/runtime-assembly/ffmpeg-media-finishing/SKILL.md",
+        "skills/production/runtime-assembly/gsap-animation-composition/SKILL.md",
+        "skills/production/runtime-assembly/hyperframes-video-composition/SKILL.md",
+        "skills/production/runtime-assembly/lottie-animation-delivery/SKILL.md",
+        "skills/production/runtime-assembly/manim-explainer-animation/SKILL.md",
+        "skills/production/runtime-assembly/procedural-canvas-animation/SKILL.md",
+        "skills/production/runtime-assembly/remotion-video-composition/SKILL.md",
+        "skills/production/runtime-assembly/threejs-scene-composition/SKILL.md",
+        "skills/production/runtime-assembly/virtual-production-icvfx/SKILL.md"
+      ]
+    }
+  ]
+}

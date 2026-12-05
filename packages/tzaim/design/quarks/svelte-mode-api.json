@@ -1,0 +1,19 @@
+{
+  "runes": {
+    "state": "$state",
+    "derived": "$derived",
+    "props": "$props",
+    "effect": "$effect",
+    "events": "onclick / callback props",
+    "composition": "{#snippet} / {@render}",
+    "app_state": "$app/state (supported SvelteKit)"
+  },
+  "legacy": {
+    "state": "let + assignment",
+    "derived": "$:",
+    "props": "export let",
+    "events": "on:click / createEventDispatcher",
+    "composition": "slot / $$slots",
+    "app_state": "$app/stores"
+  }
+}

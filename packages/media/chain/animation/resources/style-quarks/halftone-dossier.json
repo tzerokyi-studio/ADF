@@ -1,0 +1,29 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "halftone-dossier",
+  "effect": "Printed document animation",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/halftone-dossier/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Use screen-angle dot lattices with spatial tone fields",
+    "Separate stable typography from temporally quantized roughened illustration masks",
+    "Add impression defects to stamps rather than moving the entire sheet"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "halftoneDot"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "steppedFrame"
+    }
+  ],
+  "acceptance": "Type remains stationary; verify dot density and intentional overlaps.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

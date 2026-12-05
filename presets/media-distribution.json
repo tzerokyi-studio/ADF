@@ -1,0 +1,18 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.media-distribution",
+  "rules": [
+    {
+      "when": "media_preparation_or_observation_needed",
+      "select": [
+        "preset.media-edit-proof"
+      ]
+    },
+    {
+      "when": "publication_privacy_audit_required",
+      "select": [
+        "preset.release-privacy-proof"
+      ]
+    }
+  ]
+}

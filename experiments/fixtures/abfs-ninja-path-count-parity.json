@@ -1,0 +1,62 @@
+{
+  "schema": "adf/skill-parity@1",
+  "contract": {
+    "source_sha256": "ea9e2e2ee54e7a74b44b3bc12f2562eea1b7e49e2d50bc74c179520ee2800b5d",
+    "candidate_sha256": "34ea5046284227e11f46c0ab3421f143f8e60b6bb7488b97b43ecf4676d76460",
+    "environment_sha256": "d14990bba5b500055affda6f112709439908da626a0f9f0d71d6cc6ebca92357",
+    "grader_sha256": "38869d59d44dc30eba7c5e39b0dc4e9607e79950efb2785b61102584fd7c3c90",
+    "required_effects": [
+      "ninja.dependency-path-multiplicity"
+    ],
+    "cases": [
+      {
+        "id": "ninja-path-count",
+        "task_sha256": "5a4abf48fb670a8ec6857308b335809d37b7f148c0f6cf077b25194b1db04ee5",
+        "trials": 1,
+        "criteria": [
+          {
+            "id": "known-answer",
+            "effect": "ninja.dependency-path-multiplicity",
+            "requirement": "finite outputs equal independently established answers"
+          }
+        ]
+      }
+    ]
+  },
+  "observations": [
+    {
+      "case": "ninja-path-count",
+      "trial": 1,
+      "arm": "source",
+      "contract_sha256": "c1d899c8ac4685af170a37fb52ca6fe66f41335518cbc3d2e6e4bc29b6a77891",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/ninja-path-count/source",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-ninja-path-count-source",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION ninja-path-count source"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "ninja-path-count",
+      "trial": 1,
+      "arm": "candidate",
+      "contract_sha256": "c1d899c8ac4685af170a37fb52ca6fe66f41335518cbc3d2e6e4bc29b6a77891",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/ninja-path-count/candidate",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-ninja-path-count-candidate",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION ninja-path-count candidate"
+          ]
+        }
+      ]
+    }
+  ]
+}

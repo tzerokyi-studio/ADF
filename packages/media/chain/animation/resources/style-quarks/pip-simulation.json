@@ -1,0 +1,25 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "pip-simulation",
+  "effect": "Data-bearing instanced agents",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/pip-simulation/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Separate simulation state from render interpolation; retain stable per-agent identifiers",
+    "Map traits to explicit scale/color variables and display accepted aggregate measures",
+    "Change expression with eased pose transitions, use contact shading for crowd legibility"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "scalarColor"
+    }
+  ],
+  "acceptance": "Check population/count conservation, repeat seek, and declared model assumptions.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

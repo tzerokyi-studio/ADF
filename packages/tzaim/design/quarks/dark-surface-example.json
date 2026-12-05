@@ -1,0 +1,21 @@
+{
+  "source": {
+    "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "revision": "968fb3156775cd86f2b2be8652fa25971b9ecacd",
+    "path": "src/ui-ux-pro-max/scripts/design_system.py",
+    "blob": "f9ab78836ec65a0aa11d26777f17d26ff8bdf759",
+    "symbol": "_derive_dark_palette",
+    "notice": "MIT; see ../style-references.json"
+  },
+  "authority": "Explicitly selected optional example only; not Tzaim defaults.",
+  "surfaces": {
+    "background": "#0F172A",
+    "foreground": "#F8FAFC",
+    "card": "#111827",
+    "card_foreground": "#F8FAFC",
+    "muted": "#1E293B",
+    "muted_foreground": "#CBD5E1",
+    "border": "#334155"
+  },
+  "fallback_ring": "#60A5FA"
+}

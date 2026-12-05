@@ -1,0 +1,7 @@
+# Distillation 047 — preserve all comparable slider observations
+
+Base ADF 81f1041fd26ba3a6cd387bc28207c764d5b55f23. Existing native-feedback validator collapsed midpoint samples by state, so a later good sample silently replaced an earlier contradictory one. Scoped test contract: one comparable slider series at the same nominal value, including settled idle, held and released samples; different widget/layout trials require separate captures or a future explicit identity/trace schema. Do not apply this check to arbitrary transient frames during the hold animation or mix unrelated sliders.
+
+Added three tests before correction: actual RED 2/3 new methods failed, one positive repeated-observation method passed. Replace the collapsing map with grouped observations for the existing three required states. Check every supplied comparable hit rectangle, and use height extrema to retain the existing strict pressed shrink and 0.6 logical-point released tolerance across all comparable samples. No additional verifier or schema.
+
+Actual GREEN: all 9 methods in the runtime evidence fixture passed using python3 -m unittest discover -s tools/tests -v on the reconstructed local scratch tree. Exact tested blobs 4cf94950702ca193d3f92b652c74759bc19024f1 and 5e5095634027d9d200262b4c3baa131a73ad2a13. Two consecutive verified commits, no intermediate owner decision. Synthetic measurement fixtures only; no true native desktop capture, input timing, actual slider identity, Rust build or consumer parity proven. Source admission and mandatory native checks remain open.

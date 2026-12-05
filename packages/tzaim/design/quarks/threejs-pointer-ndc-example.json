@@ -1,0 +1,29 @@
+{
+  "typescript": {
+    "snippet": "const r = canvas.getBoundingClientRect(); if (r.width > 0 && r.height > 0) pointer.set(2 * (event.clientX-r.left)/r.width-1, 1-2*(event.clientY-r.top)/r.height);"
+  },
+  "fixture": {
+    "rect": {
+      "left": 100,
+      "top": 50,
+      "width": 400,
+      "height": 200
+    },
+    "center": {
+      "clientX": 300,
+      "clientY": 150,
+      "ndc": [
+        0,
+        0
+      ]
+    },
+    "top_left": {
+      "clientX": 100,
+      "clientY": 50,
+      "ndc": [
+        -1,
+        1
+      ]
+    }
+  }
+}

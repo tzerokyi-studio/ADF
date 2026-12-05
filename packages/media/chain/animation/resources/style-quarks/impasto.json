@@ -1,0 +1,24 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "impasto",
+  "effect": "Paint height field and broad-to-fine strokes",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/impasto/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Start with readable tonal masses; select stroke scale by surface, distance and focal importance",
+    "Keep paint strokes inside intended shape groups; shade height field with directional light and add reflection dabs"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "brushRibbon"
+    }
+  ],
+  "acceptance": "Check form at thumbnail size, relief lighting and shape boundaries.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

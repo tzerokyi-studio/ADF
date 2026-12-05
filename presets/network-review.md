@@ -1,0 +1,12 @@
+# Network review (木) — preset.network-review (experimental candidate)
+
+**Trigger:** explicitly requested review of an existing professional/social network for retain, remove, add or follow proposals under current priorities and protection constraints. Not a general lead search, a routine social graph score or permission to mutate any account. **Input:** authorized account/network snapshot and coverage, objective, relationship types, protected set, and requested proposal scope. **Return:** evidence-grounded review proposals, protected/uncertain items and any separate apply boundary.
+
+| Role | Connection |
+| --- | --- |
+| 水 | Observe relevant accounts and actual relationship direction/type, coverage and recency. Distinguish outgoing follow, incoming follower and accepted connection; do not merge them into one interchangeable operation. Establish explicit do-not-touch constraints. |
+| 金 | Use the existing observation/analysis and optional [lead-intelligence](lead-intelligence.md) route for candidate/bridge evidence where needed. Score only with an applicable, explicit model. Evaluate retention/expansion relative to the user's objective; missing activity or an incomplete graph cannot establish dispensability. |
+| 金/土 | Separate keep/protect, proposed changes and uncertain/review items. Check each actual proposal against protected items, direction/type, evidence and possible loss of a useful path. Do not infer a relationship's personal value from a score. |
+| 木 | Return the reviewable plan and unresolved decisions. An actual follow/unfollow, connection removal, invitation or outreach is a separate mutation with its own target, authority, provider support and result reconciliation. Reobserve affected state before applying a separately authorized stale proposal. |
+
+A ranking-only request uses direct graph analysis; a prospect-only request uses lead intelligence where useful. No automatic pruning, mandatory aggressive mode, mutation implementation or fixed numerical threshold. Source [connections-optimizer](https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/connections-optimizer/SKILL.md) retained as a pinned domain reference. This is a structural preservation hypothesis; real review accuracy, safe apply behavior and independent routing remain unverified. See [receipt](../experiments/061-ecc-macro-entry-distillation.md#second-pass--2931-lead-intelligence-graph-and-network-review).

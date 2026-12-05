@@ -1,0 +1,29 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "flat-space-explainer",
+  "effect": "Scale-continuous flat illustration",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/flat-space-explainer/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Project subject and labels through shared camera transform",
+    "Interpolate positive zoom multiplicatively; independently scale background parallax",
+    "Use clipped hard shadow shapes; preserve physical ratios where claimed"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "logZoom"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "cameraPoint"
+    }
+  ],
+  "acceptance": "Verify scale labels and tracking at both ends.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

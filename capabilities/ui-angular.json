@@ -1,0 +1,54 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "ui-angular",
+  "entries": [
+    {
+      "id": "angular.style-scope",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Apply component-scoped CSS",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/angular.md#style-scope"
+      },
+      "domain": "ui-angular"
+    },
+    {
+      "id": "angular.route-resolve",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve data before Angular route activation",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/angular.md#route-resolve"
+      },
+      "domain": "ui-angular"
+    },
+    {
+      "id": "angular.form-array",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind dynamic Angular form fields",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/angular.md#form-array"
+      },
+      "domain": "ui-angular"
+    },
+    {
+      "id": "angular.http-interceptor",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Apply scoped Angular HTTP interception",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/angular.md#http-interceptor"
+      },
+      "domain": "ui-angular"
+    }
+  ]
+}

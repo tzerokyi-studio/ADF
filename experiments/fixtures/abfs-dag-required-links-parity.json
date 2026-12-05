@@ -1,0 +1,62 @@
+{
+  "schema": "adf/skill-parity@1",
+  "contract": {
+    "source_sha256": "e44ccc51c99c9b27cc453dafbff9012ff890e81c0022a9a43c6dd327f14dcaba",
+    "candidate_sha256": "5b7f5aad5122a59d05e069919b7c2d4deb2c5024241d0e85a51d6f2ef23f57e6",
+    "environment_sha256": "d14990bba5b500055affda6f112709439908da626a0f9f0d71d6cc6ebca92357",
+    "grader_sha256": "38869d59d44dc30eba7c5e39b0dc4e9607e79950efb2785b61102584fd7c3c90",
+    "required_effects": [
+      "abfs.required-object-missing-set"
+    ],
+    "cases": [
+      {
+        "id": "dag-required-links",
+        "task_sha256": "9d57125e78bf9b266b5f5af011c6fd10b465dc0b86ea9a44821eb4648fd0b530",
+        "trials": 1,
+        "criteria": [
+          {
+            "id": "known-answer",
+            "effect": "abfs.required-object-missing-set",
+            "requirement": "finite outputs equal independently established answers"
+          }
+        ]
+      }
+    ]
+  },
+  "observations": [
+    {
+      "case": "dag-required-links",
+      "trial": 1,
+      "arm": "source",
+      "contract_sha256": "ff0bf9cb0caddad706a311e53170f03d3268f8139fbe2aef56d0dacd735c0471",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/dag-required-links/source",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-dag-required-links-source",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION dag-required-links source"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "dag-required-links",
+      "trial": 1,
+      "arm": "candidate",
+      "contract_sha256": "ff0bf9cb0caddad706a311e53170f03d3268f8139fbe2aef56d0dacd735c0471",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/dag-required-links/candidate",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-dag-required-links-candidate",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION dag-required-links candidate"
+          ]
+        }
+      ]
+    }
+  ]
+}

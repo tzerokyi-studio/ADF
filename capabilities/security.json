@@ -1,0 +1,79 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "security",
+  "entries": [
+    {
+      "id": "observe.staged-secret-hint",
+      "roles": [
+        "Explore"
+      ],
+      "effect": "Find staged secret-keyword change hints; not a secret detector.",
+      "entry": {
+        "label": "contract",
+        "target": "tools/verify/STAGED_SECRET_HINT.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "cli",
+          "path": "tools/verify/staged_secret_hint.py",
+          "symbol": "main",
+          "argv": [
+            "python3",
+            "tools/verify/staged_secret_hint.py"
+          ]
+        }
+      ],
+      "domain": "security"
+    },
+    {
+      "id": "verify.scanner-report",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Interpret supported scanner reports for an independently established target scope.",
+      "entry": {
+        "label": "contract",
+        "target": "tools/verify/REPORT_GATE.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "cli",
+          "path": "tools/verify/report_gate.py",
+          "symbol": "main",
+          "argv": [
+            "python3",
+            "tools/verify/report_gate.py"
+          ]
+        }
+      ],
+      "domain": "security"
+    },
+    {
+      "id": "preset.release-privacy-proof",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Audit exact release artifacts and relevant publication surfaces for privacy without granting publication authority.",
+      "entry": {
+        "label": "recipe",
+        "target": "presets/release-privacy-proof.md"
+      },
+      "route": "presets/release-privacy-proof.json",
+      "quarks": [
+        "presets/release-privacy-proof.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only explicitly classified missing effects; remaining semantic, provider and authorization obligations stay at their owners"
+        }
+      ],
+      "domain": "security"
+    }
+  ]
+}

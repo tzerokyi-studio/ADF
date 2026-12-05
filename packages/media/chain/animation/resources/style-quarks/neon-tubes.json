@@ -1,0 +1,28 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "neon-tubes",
+  "effect": "Physical luminous tube illustration",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/neon-tubes/STYLE.md",
+    "reviewed": "bounded excerpt of materials/rendering section"
+  },
+  "methods": [
+    "Build tube from connected centerline with fillets and end electrodes; render circular cross-section and material mask",
+    "Separate emitted light from glass normals and background illumination; use same geometry for glow and signs"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "tubeProfile"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "pathPoint"
+    }
+  ],
+  "acceptance": "Check continuous tube and correct light placement.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

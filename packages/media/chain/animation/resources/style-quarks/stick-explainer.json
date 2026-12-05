@@ -1,0 +1,24 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "stick-explainer",
+  "effect": "Connected stick figure gestures",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/stick-explainer/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Use existing 2D IK and quadratic limb paths; preserve line weight and stable anchors",
+    "When hands meet, share the contact point and align tangents; reveal a separate color cue along the connected path"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "pathPoint"
+    }
+  ],
+  "acceptance": "Check clasp position, limb continuity and readable silhouette.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

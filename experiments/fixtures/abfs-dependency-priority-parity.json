@@ -1,0 +1,62 @@
+{
+  "schema": "adf/skill-parity@1",
+  "contract": {
+    "source_sha256": "5a2748ffdeb70623c079d182fe4ad738f81f0fed13203612c39794ce6b19548e",
+    "candidate_sha256": "cb4a2de0e5f6d0b6687311fb10ac45637c825307c115e44384bc9f54c61ecdb7",
+    "environment_sha256": "d14990bba5b500055affda6f112709439908da626a0f9f0d71d6cc6ebca92357",
+    "grader_sha256": "43bf246faacb66582056480d9f1019ccc0c65a6fb8062a17c4d51eb4c87273ee",
+    "required_effects": [
+      "abfs.inherited-dependency-priority"
+    ],
+    "cases": [
+      {
+        "id": "dependency-priority",
+        "task_sha256": "98bcedd082e6a738035420226e68506d2fa2adf65781cc8fdf3077a53c761756",
+        "trials": 1,
+        "criteria": [
+          {
+            "id": "known-answer",
+            "effect": "abfs.inherited-dependency-priority",
+            "requirement": "finite outputs equal independently established answers"
+          }
+        ]
+      }
+    ]
+  },
+  "observations": [
+    {
+      "case": "dependency-priority",
+      "trial": 1,
+      "arm": "source",
+      "contract_sha256": "37403330ca54a61d6dbd40479dc0f7fe0503c62373546f5f6b99e654bf075963",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/dependency-priority/source",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-dependency-priority-source",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION dependency-priority source"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "dependency-priority",
+      "trial": 1,
+      "arm": "candidate",
+      "contract_sha256": "37403330ca54a61d6dbd40479dc0f7fe0503c62373546f5f6b99e654bf075963",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/dependency-priority/candidate",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-dependency-priority-candidate",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION dependency-priority candidate"
+          ]
+        }
+      ]
+    }
+  ]
+}

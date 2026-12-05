@@ -1,0 +1,30 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.competitive-benchmark",
+  "rules": [
+    {
+      "when": "brand_positioning_missing",
+      "select": [
+        "preset.brand-discovery"
+      ]
+    },
+    {
+      "when": "external_mechanism_evidence_missing",
+      "select": [
+        "preset.discovery-research"
+      ]
+    },
+    {
+      "when": "independent_verification_slices_need_proof",
+      "select": [
+        "preset.parallel-coverage-proof"
+      ]
+    },
+    {
+      "when": "approved_campaign_handoff_needed",
+      "select": [
+        "preset.campaign-composition"
+      ]
+    }
+  ]
+}

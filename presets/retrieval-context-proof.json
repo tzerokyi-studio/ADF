@@ -1,0 +1,30 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.retrieval-context-proof",
+  "rules": [
+    {
+      "when": "actual_retrieval_path_unclear",
+      "select": [
+        "observe.execution-path"
+      ]
+    },
+    {
+      "when": "judged_final_context_coverage_needed",
+      "select": [
+        "verify.context-coverage"
+      ]
+    },
+    {
+      "when": "applicable_metric_comparison_needed",
+      "select": [
+        "preset.measured-improvement"
+      ]
+    },
+    {
+      "when": "applicable_paired_preservation_needed",
+      "select": [
+        "verify.skill-parity"
+      ]
+    }
+  ]
+}

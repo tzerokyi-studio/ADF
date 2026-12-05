@@ -1,0 +1,28 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "game-show",
+  "effect": "Rhythm-driven vector stage",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/game-show/STYLE.md",
+    "reviewed": "bounded excerpt of materials/rendering section"
+  },
+  "methods": [
+    "Use bold flat outlined shapes, hard offset shadows, and patterned stage; separate scoreboard and reaction layers",
+    "Drive reactions, score and transitions from accepted timed events; no persistent frame state"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "revealAmount"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "steppedFrame"
+    }
+  ],
+  "acceptance": "Verify score correctness and beat alignment.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

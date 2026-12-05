@@ -1,0 +1,283 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "verification",
+  "entries": [
+    {
+      "id": "verify.counted-regression",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Compare additional counted static findings in compatible baseline/report; no rescan.",
+      "entry": {
+        "label": "contract",
+        "target": "tools/verify/COUNTED_REGRESSION.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "cli",
+          "path": "tools/verify/counted_regression.py",
+          "symbol": "main",
+          "argv": [
+            "python3",
+            "tools/verify/counted_regression.py"
+          ]
+        }
+      ],
+      "domain": "verification"
+    },
+    {
+      "id": "verify.floor-guard",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Review potential weakened tests/rules using the composed Git worktree observation.",
+      "entry": {
+        "label": "contract",
+        "target": "tools/verify/FLOOR_GUARD.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "cli",
+          "path": "tools/verify/floor_guard.py",
+          "symbol": "main",
+          "argv": [
+            "python3",
+            "tools/verify/floor_guard.py"
+          ]
+        }
+      ],
+      "domain": "verification"
+    },
+    {
+      "id": "verify.keyed-rows",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Compare finite supplied typed keyed row projections; distinguish missing, extra and changed keys.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "tools/verify/KEYED_ROWS.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/verify/keyed_rows.py",
+          "symbol": "compare_keyed_rows"
+        }
+      ],
+      "domain": "verification"
+    },
+    {
+      "id": "verify.metric-trial",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Decide a measured optimization under a frozen behavior and workload contract.",
+      "entry": {
+        "label": "contract",
+        "target": "tools/verify/METRIC_TRIAL.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "cli",
+          "path": "tools/verify/metric_trial.py",
+          "symbol": "main",
+          "argv": [
+            "python3",
+            "tools/verify/metric_trial.py"
+          ]
+        }
+      ],
+      "domain": "verification"
+    },
+    {
+      "id": "verify.page-trace",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Compare finite ordered identity traversal, cursor continuity and terminal coverage against a supplied reference.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "tools/verify/PAGE_TRACE.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/verify/page_trace.py",
+          "symbol": "compare_pages"
+        }
+      ],
+      "domain": "verification"
+    },
+    {
+      "id": "verify.source-anchor",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Check cited file identity across a supported committed ancestor range.",
+      "entry": {
+        "label": "contract",
+        "target": "tools/verify/SOURCE_ANCHOR.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "cli",
+          "path": "tools/verify/source_anchor.py",
+          "symbol": "main",
+          "argv": [
+            "python3",
+            "tools/verify/source_anchor.py"
+          ]
+        }
+      ],
+      "domain": "verification"
+    },
+    {
+      "id": "preset.measured-improvement",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Diagnose and optimize measured latency, frame pacing, CPU/GPU, memory, I/O, idle work or delivered footprint, preserving required behavior.",
+      "entry": {
+        "label": "recipe",
+        "target": "presets/measured-improvement.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/verify/metric_trial.py",
+          "symbol": "decide",
+          "scope": "Evaluate a frozen repeated-workload metric trial; not a measurement runner or other footprint branch"
+        }
+      ],
+      "domain": "verification"
+    },
+    {
+      "id": "preset.paired-benchmark",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Compare heterogeneous matched tasks with preservation and resource cost separated; no automatic admission.",
+      "entry": {
+        "label": "existing candidate",
+        "target": "presets/paired-benchmark.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "paired_benchmark",
+          "scope": "Compare existing paired graded receipts and exact matched run costs; no runner or adoption decision"
+        }
+      ],
+      "domain": "verification"
+    },
+    {
+      "id": "preset.regression-origin",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Localize first failing revision and test causal repair with a fixed oracle.",
+      "entry": {
+        "label": "recipe",
+        "target": "presets/regression-origin.md"
+      },
+      "domain": "verification"
+    },
+    {
+      "id": "preset.resume-verification",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Reuse eligible read-only checks on a matching trusted snapshot.",
+      "entry": {
+        "label": "recipe",
+        "target": "presets/resume-verification.md"
+      },
+      "quarks": [
+        "presets/resume-verification.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "resume_verification",
+          "scope": "Resolve pending read-only plan at the observed snapshot and scope"
+        },
+        {
+          "language": "python",
+          "mode": "cli",
+          "path": "tools/analyze/batch_plan.py",
+          "symbol": "main",
+          "argv": [
+            "python3",
+            "tools/analyze/batch_plan.py"
+          ],
+          "scope": "Explicit --current-snapshot/--current-scope invoke the existing scoped resume connection; no execution"
+        }
+      ],
+      "domain": "verification"
+    },
+    {
+      "id": "preset.verification-provider-proof",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Prove a missing project-owned verification entry through actual drive and teardown.",
+      "entry": {
+        "label": "recipe",
+        "target": "presets/verification-provider-proof.md"
+      },
+      "route": {
+        "when": "checker_negative_control_needed",
+        "select": [
+          "preset.verifier-sensitivity"
+        ]
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only explicitly classified missing effects; remaining semantic, provider and authorization obligations stay at their owners"
+        }
+      ],
+      "domain": "verification"
+    },
+    {
+      "id": "preset.verifier-sensitivity",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Test a verifier against intended positive/negative controls and restoration.",
+      "entry": {
+        "label": "recipe",
+        "target": "presets/verifier-sensitivity.md"
+      },
+      "route": "presets/verifier-sensitivity.json",
+      "quarks": [
+        "presets/verifier-sensitivity.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only explicitly classified missing effects; remaining semantic, provider and authorization obligations stay at their owners"
+        }
+      ],
+      "domain": "verification"
+    }
+  ]
+}

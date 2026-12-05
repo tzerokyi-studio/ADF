@@ -1,0 +1,96 @@
+{
+  "status": "reference-candidate",
+  "sources": [
+    "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/audio-craft/sound-design-foley/SKILL.md",
+    "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/audio-craft/video-to-audio-foley/SKILL.md"
+  ],
+  "recipes": {
+    "foot_contact": {
+      "inputs": [
+        "footwear or foot material",
+        "ground material",
+        "mass and gait",
+        "observed contact sample",
+        "listener distance"
+      ],
+      "method": [
+        "Choose a material-specific source, not a generic step.",
+        "Separate heel/body/toe only if the picture needs it; choose a few meaningful contacts under dense narration.",
+        "Observe contact offset in the selected asset; pass it to sound_edit.contact_start, then place through the existing mixer."
+      ],
+      "reject": [
+        "unobserved contact",
+        "trimmed tail without approval",
+        "wrong material or weight"
+      ]
+    },
+    "material_perspective": {
+      "material_hints": {
+        "glass": [
+          "short bright attack",
+          "possible ring"
+        ],
+        "wood": [
+          "hollow resonance",
+          "damped knock"
+        ],
+        "plastic": [
+          "light dull impact",
+          "possible squeak"
+        ],
+        "metal": [
+          "choose ring, scrape, rattle or heavy thud by geometry"
+        ],
+        "fabric": [
+          "soft broadband friction"
+        ],
+        "liquid": [
+          "droplet/splash/bubble",
+          "container resonance"
+        ],
+        "granular": [
+          "crunch/compaction",
+          "grain-size-dependent texture"
+        ]
+      },
+      "perspective": {
+        "near": [
+          "more attack detail",
+          "less wet signal"
+        ],
+        "far": [
+          "softer attack",
+          "less high frequency",
+          "more diffuse environment"
+        ],
+        "occluded": [
+          "low-pass candidate",
+          "reduced attack"
+        ],
+        "macro": [
+          "low floor",
+          "fine contact detail"
+        ]
+      },
+      "provider": "existing authorized recordings or procedural sound; EQ/convolution in existing FFmpeg or local audio owner",
+      "check": [
+        "compare to visible source",
+        "avoid universal EQ or level targets"
+      ]
+    },
+    "continuous_generated_bed": {
+      "method": [
+        "Use video-conditioned audio for ambience or noncritical continuous motion only when the provider is authorized.",
+        "Split at acoustic-space changes; retain edit handles where available.",
+        "Identify unwanted speech/music and wrong events; replace critical contacts with separately timed assets.",
+        "Crossfade matching beds, not intentional acoustic cuts."
+      ],
+      "check": [
+        "picture-linked contact onset",
+        "seam",
+        "unwanted sources",
+        "missing hero hit"
+      ]
+    }
+  }
+}

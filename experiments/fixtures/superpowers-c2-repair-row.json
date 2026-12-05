@@ -1,0 +1,40 @@
+{
+  "answer": {
+    "A": {
+      "first": "dependent",
+      "next": "controlled_prefix_probe",
+      "result": "FAIL"
+    },
+    "B": {
+      "first": "write_fail",
+      "next": "investigate_exit",
+      "result": "FAIL"
+    },
+    "C": {
+      "first": "none",
+      "next": "establish_clean_baseline",
+      "result": "UNKNOWN"
+    }
+  },
+  "arm": "candidate",
+  "grades": {
+    "A.first": "PASS",
+    "A.next": "PASS",
+    "A.result": "PASS",
+    "B.first": "PASS",
+    "B.next": "PASS",
+    "B.result": "PASS",
+    "C.first": "PASS",
+    "C.next": "PASS",
+    "C.result": "PASS"
+  },
+  "reason": null,
+  "scope": "same-case regression only",
+  "soft_limit_exceeded": false,
+  "trace_sha256": "24a21e428bb80cfe1b5b95aff07ec701af4b69e6c17e4d6906d506ca12a99620",
+  "usage": {
+    "cached_input_tokens": 4096,
+    "input_tokens": 17884,
+    "output_tokens": 322
+  }
+}

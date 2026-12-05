@@ -1,0 +1,116 @@
+{
+  "recipes": {
+    "sprite_cutout": {
+      "group": "preparation",
+      "source": "skills/still-to-film/references/pipeline.md",
+      "parameters": {
+        "repair": [
+          "inpaint",
+          "aligned Lab-matched texture",
+          "retain original"
+        ]
+      },
+      "operation": "Cut alpha sprite only when background hole can be repaired.",
+      "failure_boundary": "Keep large objects in plate if fill fails."
+    },
+    "plate_superresolution": {
+      "group": "preparation",
+      "source": "skills/still-to-film/scripts/prep_plate.py",
+      "parameters": {
+        "model": "caidas/swin2SR-realworld-sr-x4-64-bsrgan-psnr",
+        "scale": 4,
+        "tile": 192,
+        "pad": 16,
+        "alignment": 8,
+        "stored_multiple": 2,
+        "long_push_multiple": 3
+      },
+      "operation": "Aspect crop, tiled reflect padding, upscale, crop overlap and resize.",
+      "failure_boundary": "Model licenses separate; inspect seams."
+    },
+    "relative_depth_plate": {
+      "group": "preparation",
+      "source": "skills/still-to-film/scripts/prep_plate.py",
+      "parameters": {
+        "model": "depth-anything/Depth-Anything-V2-Large-hf",
+        "percentiles": [
+          0.5,
+          99.5
+        ],
+        "dilate": 5,
+        "blur": 1.2,
+        "bits": 8
+      },
+      "operation": "Infer relative disparity, bicubic resize, normalize near bright, dilate and blur.",
+      "failure_boundary": "Large weights noncommercial; no metric depth; aligned crop."
+    },
+    "water_mask": {
+      "group": "preparation",
+      "source": "skills/still-to-film/scripts/water_mask.py",
+      "parameters": {
+        "lab_tol": 14,
+        "blur": 1.5,
+        "glitter_percentile": 97,
+        "glitter_delta": 25,
+        "closing": 2,
+        "rock_dark_percentile": 15,
+        "rock_texture_percentile": 80,
+        "erode": 9,
+        "feather": 2
+      },
+      "operation": "Seed-connected Lab region and glitter, exclude rocks/polygon, fill holes, erode and feather.",
+      "failure_boundary": "Validate seeds and overlay."
+    },
+    "energy_mask": {
+      "group": "preparation",
+      "source": "skills/still-to-film/scripts/energy_mask.py",
+      "parameters": {
+        "width": 9,
+        "threshold": 10,
+        "vertical_open": 9,
+        "vertical_close": 220,
+        "min_height": 0.06,
+        "min_aspect": 4,
+        "max_depth": 0.5,
+        "x_range": [
+          0,
+          1
+        ]
+      },
+      "operation": "Horizontal top-hat then vertical open/close; filter tall narrow lines by depth/x; dilate.",
+      "failure_boundary": "Scale morphology to resolution; inspect unwanted glow."
+    },
+    "sway_mask": {
+      "group": "preparation",
+      "source": "skills/still-to-film/references/pipeline.md",
+      "parameters": {
+        "format": "plate-aligned grayscale"
+      },
+      "operation": "Paint movable cloth/foliage/cables; feather boundary.",
+      "failure_boundary": "Automatic general mask not implemented."
+    },
+    "starfield_layers": {
+      "group": "effect",
+      "source": "skills/still-to-film/scripts/make_starfield.py",
+      "parameters": {
+        "supersample": 2,
+        "margin": 1.2,
+        "seed": 20261111,
+        "far_counts": [
+          14000,
+          22000
+        ],
+        "near_count": 55,
+        "reference_size": [
+          2592,
+          3888
+        ],
+        "band_width": 0.11,
+        "tone": "1-exp(-1.8*x)",
+        "gamma": "1/2.2"
+      },
+      "operation": "Seed uniform and band-weighted splats, Gaussian halos, separate near alpha layer, tone-map and downsample.",
+      "failure_boundary": "Scale counts by area; memory budget."
+    }
+  }
+}

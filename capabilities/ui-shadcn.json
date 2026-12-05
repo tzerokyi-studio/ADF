@@ -1,0 +1,84 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "ui-shadcn",
+  "entries": [
+    {
+      "id": "shadcn.registry-intake",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Inspect and apply selected shadcn registry source",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/shadcn.md#registry-intake"
+      },
+      "domain": "ui-shadcn",
+      "quarks": [
+        "packages/tzaim/design/quarks/shadcn-registry-base.json"
+      ]
+    },
+    {
+      "id": "shadcn.semantic-composition",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Compose installed shadcn primitive without changing semantic role",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/shadcn.md#semantic-composition"
+      },
+      "domain": "ui-shadcn",
+      "quarks": [
+        "packages/tzaim/design/quarks/shadcn-registry-base.json"
+      ]
+    },
+    {
+      "id": "shadcn.select-control",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind shadcn select value",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/shadcn.md#select-control"
+      },
+      "domain": "ui-shadcn"
+    },
+    {
+      "id": "shadcn.command-search",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind shadcn command search",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/shadcn.md#command-search"
+      },
+      "domain": "ui-shadcn"
+    },
+    {
+      "id": "shadcn.section-disclosure",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind tabs or accordion state",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/shadcn.md#section-disclosure"
+      },
+      "domain": "ui-shadcn"
+    },
+    {
+      "id": "shadcn.sidebar-layout",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind shadcn responsive navigation owner",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/shadcn.md#sidebar-layout"
+      },
+      "domain": "ui-shadcn"
+    }
+  ]
+}

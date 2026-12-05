@@ -1,0 +1,28 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "chalkboard",
+  "effect": "Coverage-based chalk deposition",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/chalkboard/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Bind each mark to local stroke progress and board grain; vary pressure with stroke profile",
+    "Erase selected marks with a soft swept mask, preserving faint chalk residue separately"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "toothDeposit"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "revealAmount"
+    }
+  ],
+  "acceptance": "Check erasure affects intended layer only.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

@@ -1,0 +1,16 @@
+# Distillation 011 — source-grounded investigation (Skill Taster)
+
+Four source files inspected at pinned revisions:
+
+| Source | Effect / disposition |
+| --- | --- |
+| [Addy source-driven development](https://github.com/addyosmani/agent-skills/blob/e997ac5b9a74eab332d5e9793bb38a38c8cfdd74/skills/source-driven-development/SKILL.md) (fb94d0f36e2d4c53e6b507dd763d105b2e958623) | Separate dependency-version detection, official source selection, implementation grounding, citation, and evidence freshness. Extract a narrow local Git source-identity check. HTTP freshness, authoritative documentation lookup, version resolution and semantic applicability remain pending; reuse existing retrieval capabilities when needed. |
+| [Pstack how](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/how/SKILL.md) (dbddbecf2a911a5216c3a611f20bf95db809a938) | Runtime behavior/ownership explanation requires actual source and flow exploration. Reuse ADF read-only exploration; do not force a host-specific subagent. A file anchor supports provenance, not a whole architectural explanation. |
+| [Pstack why](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/why/SKILL.md) (99397830ddc11c8d7118272a4a3b2e59c8803891) | Separate documented rationale from observed behavior; cite actual commit/PR records and label inference. Motivation extraction remains a reasoning effect, not a digest check. |
+| [Pstack prove it works](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/principle-prove-it-works/SKILL.md) (1c293b3c3ad0f7cb021858b17e7588d30a0a1acb) | Run actual fixture API before/after source change; new anchor alone never proves correctness. |
+
+One new callable atom, verify.source-anchor. Reuse existing Git byte-reading, range validation and text bounds; no second Git reader. No general source-driven-development preset promoted: a single source identity check has a direct entry, broader investigation composition remains unproven. Link the atom conditionally from existing Skill Taster; make the repair/recheck and post-verification preservation steps explicit in its existing reusable branch, not a mandatory pipeline or separate runtime. Prior presets and kernel unchanged.
+
+## Local evidence
+
+Python 3.13.5 / Git 2.47.3. Seven test methods passed in 11.687 s. Real temporary Git repositories and CLI: unchanged source despite unrelated commit and dirty worktree, change outside cited line range, deleted/renamed path, missing and invalid anchor, invalid ref, unsupported symlink, binary baseline, deterministic read-only replay, and actual fixture API return 1 -> 2 with invalidated source identity and newly established anchor. Exact tested blobs: source_anchor.py fda784785d969b2f9d2b4a77595d2cbe896b578b; test_source_anchor.py 0df0693df2b7cbcaf3088a416554c6bd7e9d4e0c; reused git_delta.py 648ab02c6748c320ca0ae118aa2e3f392f158869. Only the new tests ran; no full regression suite, HTTP cache testing, consumer routing test, full source-skill parity or token-cost claim. An initial local fixture directory lacked the shared Git helper; obtained its exact tested bytes from a different earlier local fixture and checked the blob hash before running. Candidate.

@@ -1,0 +1,78 @@
+{
+  "status": "reference-candidate",
+  "boundary": "On-demand source-linked domain facts and selected contract parameters; use existing decision, provider and proof owners. No separate genre preset or runtime. Partial entrypoint review, no parity claim.",
+  "records": {
+    "audio-reactive-video-composition": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/runtime-assembly/audio-reactive-video-composition/SKILL.md",
+      "subject": "PCM feature clock",
+      "data": "selected stream/start offset, sample rate/downmix, FFT/RMS window/hop/centering/padding, feature→visual mapping, exact output frame clock",
+      "consumer_boundary": "RMS measures energy not emotion; interpolate explicit precomputed features; test isolated/reordered frames."
+    },
+    "comfyui-media-workflows": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/runtime-assembly/comfyui-media-workflows/SKILL.md",
+      "subject": "API prompt graph versus editor graph",
+      "data": "API graph is node ID keyed class_type + inputs; bind installed object_info per class and input, typed link [source ID, output port] vs literal arrays",
+      "consumer_boundary": "Use media.render.comfy-graph-check candidate; model/custom-node revision and actual execution remain separate."
+    },
+    "d3-animated-data-visualization": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/runtime-assembly/d3-animated-data-visualization/SKILL.md",
+      "subject": "data joins and fixed semantics",
+      "data": "stable datum key, scale domain/range, units/denominator, deterministic precomputed layout; stable axes unless change explained",
+      "consumer_boundary": "Frame-driven state rather than wall clock transitions; data source and uncertainty preserved."
+    },
+    "ffmpeg-media-finishing": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/runtime-assembly/ffmpeg-media-finishing/SKILL.md",
+      "subject": "source/output observation",
+      "data": "ffprobe streams/rate/time_base/start/color/geometry; choose stream copy only if exact boundaries and output acceptance permit",
+      "consumer_boundary": "Existing Media decode/timebase/mix/delivery owners; metadata is not full decode."
+    },
+    "gsap-animation-composition": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/runtime-assembly/gsap-animation-composition/SKILL.md",
+      "subject": "seekable timeline",
+      "data": "paused controlled timeline, explicit from/to states, frame→time, known font/asset readiness; cleanup on teardown",
+      "consumer_boundary": "Use existing HyperFrames/browser owner; verify same frame after out-of-order seeks."
+    },
+    "hyperframes-video-composition": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/runtime-assembly/hyperframes-video-composition/SKILL.md",
+      "subject": "authored metadata",
+      "data": "data-start, data-duration, data-track-index, clip class, unique IDs, one declared clock",
+      "consumer_boundary": "Use media.render.clip-metadata-check candidate on accepted parsed elements; DOM/nested-clock/render proof separate."
+    },
+    "lottie-animation-delivery": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/runtime-assembly/lottie-animation-delivery/SKILL.md",
+      "subject": "interchange/player contract",
+      "data": "JSON vs dotLottie; player/version and supported masks/mattes/effects/expressions; embedded glyphs vs runtime localized text; markers/segments",
+      "consumer_boundary": "Compare exact target-player frames; unsupported features need baked alternate."
+    },
+    "manim-explainer-animation": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/runtime-assembly/manim-explainer-animation/SKILL.md",
+      "subject": "mathematical semantics",
+      "data": "symbol/coordinate/frame meaning, actual graph/geometry and transforms, narration anchor; no unrelated illustrative template",
+      "consumer_boundary": "Existing Manim provider and media proof; verify mathematical meaning and rendered legibility."
+    },
+    "procedural-canvas-animation": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/runtime-assembly/procedural-canvas-animation/SKILL.md",
+      "subject": "absolute-frame state",
+      "data": "canvas backing dimensions vs CSS dimensions, seed/algorithm/update order, direct evaluation or deterministic replay/checkpoint",
+      "consumer_boundary": "No wall clock/unseeded randomness; verify alpha/origin cleanliness and output."
+    },
+    "remotion-video-composition": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/runtime-assembly/remotion-video-composition/SKILL.md",
+      "subject": "registered composition",
+      "data": "effective props, fps, dimensions/duration, staticFile assets, exact frame render and deterministic randomness",
+      "consumer_boundary": "Reuse existing Remotion owner; no new runtime/renderer."
+    },
+    "threejs-scene-composition": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/runtime-assembly/threejs-scene-composition/SKILL.md",
+      "subject": "browser 3D scene contract",
+      "data": "renderer/camera/scene, glTF input material semantics, animation mixer absolute time, color/output transform, pixel budget",
+      "consumer_boundary": "Use existing Media + Tzaim threejs owners; verify target GPU actual output."
+    },
+    "virtual-production-icvfx": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/runtime-assembly/virtual-production-icvfx/SKILL.md",
+      "subject": "LED stage calibration",
+      "data": "camera tracking and lens calibration, inner/outer frustum, nDisplay, timecode/genlock, OCIO and panel scan/shutter",
+      "consumer_boundary": "Physical stage qualified safety and actual test: rolling bands, moire, latency, reflection, color; no simulation proves stage readiness."
+    }
+  }
+}

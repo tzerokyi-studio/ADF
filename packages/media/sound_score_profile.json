@@ -1,0 +1,69 @@
+{
+  "source": "https://github.com/langchain-ai/design-agent/tree/20c44326aa18e4d65e03c5e195432fca5a087e7e/skills/sound",
+  "status": "candidate; explicit opt-in; not universal defaults",
+  "voice_integrated_lufs": -16,
+  "bed_relative_db": -3,
+  "cue_max_momentary_relative_db": -2,
+  "cue_meter_window_seconds": "2/5",
+  "cue_meter_padding_seconds": "1/2",
+  "master": {
+    "integrated_lufs": -14,
+    "tolerance_lu": 1,
+    "delivery_true_peak_dbtp": -1,
+    "preencode_true_peak_dbtp": -1.5,
+    "lra": 11,
+    "recovery_trigger_lu": 0.5
+  },
+  "speech_sidechain": {
+    "threshold": 0.05,
+    "ratio": 1.4,
+    "attack_ms": 20,
+    "release_ms": 450,
+    "knee": 6
+  },
+  "cue_duck_groups": [
+    {
+      "intents": [
+        "riser",
+        "swell"
+      ],
+      "mode": "under",
+      "lead_seconds": "0",
+      "gain": 0.65
+    },
+    {
+      "intents": [
+        "swoosh",
+        "hero",
+        "transition",
+        "turn",
+        "flash"
+      ],
+      "mode": "before",
+      "lead_seconds": "0.3",
+      "gain": 0.08
+    },
+    {
+      "intents": [
+        "shimmer",
+        "chime",
+        "reveal",
+        "bloom"
+      ],
+      "mode": "under",
+      "lead_seconds": "0.2",
+      "gain": 0.65
+    },
+    {
+      "intents": [
+        "sting",
+        "signature",
+        "logo"
+      ],
+      "mode": "under",
+      "lead_seconds": "0.2",
+      "gain": 0.55
+    }
+  ],
+  "composition": "Resolve explicit exact intent to policy; convert gain to positive attenuation dB = -20*log10(gain). Use existing sample-clock duck owner after integration; explicit attack/release policy required. Unknown intent is unresolved. Concurrent attenuation uses strongest window, never additive subtraction."
+}

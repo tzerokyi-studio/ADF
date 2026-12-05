@@ -1,0 +1,259 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "software-engineering",
+  "entries": [
+    {
+      "id": "observe.execution-path",
+      "roles": [
+        "Explore"
+      ],
+      "effect": "Trace a bounded trigger to supported behavior/boundaries using existing provider methods.",
+      "entry": {
+        "label": "reasoning contract",
+        "target": "atoms/subject-observation.md#observeexecution-path-水"
+      },
+      "domain": "software-engineering"
+    },
+    {
+      "id": "observe.subject-inventory",
+      "roles": [
+        "Explore"
+      ],
+      "effect": "Establish scoped entry identities and inventory boundary without inferring semantics.",
+      "entry": {
+        "label": "reasoning contract",
+        "target": "atoms/subject-observation.md#observesubject-inventory-水"
+      },
+      "domain": "software-engineering"
+    },
+    {
+      "id": "analyze.actionable-feedback",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Translate a grounded failure and applicable constraints into a concise, actionable correction or next diagnostic step.",
+      "entry": {
+        "label": "reasoning contract",
+        "target": "atoms/actionable-feedback.md"
+      },
+      "domain": "software-engineering"
+    },
+    {
+      "id": "analyze.batch-plan",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Pack declared units, check declared independence or filter eligible same-snapshot evidence.",
+      "entry": {
+        "label": "contract",
+        "target": "tools/analyze/BATCH_PLAN.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/batch_plan.py",
+          "symbol": "plan"
+        },
+        {
+          "language": "python",
+          "mode": "cli",
+          "path": "tools/analyze/batch_plan.py",
+          "symbol": "main",
+          "argv": [
+            "python3",
+            "tools/analyze/batch_plan.py"
+          ]
+        }
+      ],
+      "domain": "software-engineering"
+    },
+    {
+      "id": "analyze.change-impact",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Project a consequential change onto affected boundaries and reconcile forecast with actual delta; no runtime proof.",
+      "entry": {
+        "label": "reasoning contract",
+        "target": "atoms/subject-observation.md#analyzechange-impact-金"
+      },
+      "domain": "software-engineering"
+    },
+    {
+      "id": "analyze.input-equivalence",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Resolve domain-approved equivalent input representations and canonicalization before validation; preserve meaningful distinctions and unresolved cases.",
+      "entry": {
+        "label": "reasoning contract",
+        "target": "atoms/input-equivalence.md"
+      },
+      "domain": "software-engineering"
+    },
+    {
+      "id": "analyze.rollout-decision",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Interpret comparable canary observations under adopted thresholds; no deployment.",
+      "entry": {
+        "label": "contract",
+        "target": "tools/verify/ROLLOUT_DECISION.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "cli",
+          "path": "tools/verify/rollout_decision.py",
+          "symbol": "main",
+          "argv": [
+            "python3",
+            "tools/verify/rollout_decision.py"
+          ]
+        }
+      ],
+      "domain": "software-engineering"
+    },
+    {
+      "id": "analyze.subject-map",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Derive scoped structural or coverage relationships from actual observations and status owners.",
+      "entry": {
+        "label": "reasoning contract",
+        "target": "atoms/subject-observation.md#analyzesubject-map-金"
+      },
+      "domain": "software-engineering"
+    },
+    {
+      "id": "preset.blast-radius-proof",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Prove consequential effects outside the immediate changed area.",
+      "entry": {
+        "label": "recipe",
+        "target": "presets/blast-radius-proof.md"
+      },
+      "route": {
+        "when": "change_impact_unresolved",
+        "select": [
+          "analyze.change-impact"
+        ]
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only explicitly classified missing effects; remaining semantic, provider and authorization obligations stay at their owners"
+        }
+      ],
+      "domain": "software-engineering"
+    },
+    {
+      "id": "preset.design-alternatives",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Compare materially distinct designs against the same consequential constraints.",
+      "entry": {
+        "label": "recipe",
+        "target": "presets/design-alternatives.md"
+      },
+      "route": "presets/design-alternatives.json",
+      "quarks": [
+        "presets/design-alternatives.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only explicitly classified missing effects; remaining semantic, provider and authorization obligations stay at their owners"
+        }
+      ],
+      "domain": "software-engineering"
+    },
+    {
+      "id": "preset.internal-api-retirement",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Migrate actual internal callers, prove replacement, then remove old API.",
+      "entry": {
+        "label": "recipe",
+        "target": "presets/internal-api-retirement.md"
+      },
+      "route": "presets/internal-api-retirement.json",
+      "quarks": [
+        "presets/internal-api-retirement.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only classified missing registered effects; actual scope, behavior, authority and other owner obligations remain separate"
+        }
+      ],
+      "domain": "software-engineering"
+    },
+    {
+      "id": "preset.staged-state-migration",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Preserve live mutable-state authority, reconciliation and recovery across a staged cutover.",
+      "entry": {
+        "label": "recipe",
+        "target": "presets/staged-state-migration.md"
+      },
+      "route": "presets/staged-state-migration.json",
+      "quarks": [
+        "presets/staged-state-migration.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        }
+      ],
+      "domain": "software-engineering"
+    },
+    {
+      "id": "preset.startup",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Startup: turn an authorized greenfield application slice into a minimal native executable candidate with reusable components, independently testable core and actual delivery evidence.",
+      "entry": {
+        "label": "Startup candidate",
+        "target": "presets/startup.md"
+      },
+      "route": "presets/startup.json",
+      "quarks": [
+        "presets/startup.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; no scaffold generator, runner provisioning or execution authority"
+        }
+      ],
+      "domain": "software-engineering"
+    }
+  ]
+}

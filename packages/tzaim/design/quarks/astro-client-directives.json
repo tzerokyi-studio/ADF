@@ -1,0 +1,24 @@
+{
+  "static": {
+    "directive": null,
+    "result": "server/static HTML, no framework hydration"
+  },
+  "urgent": {
+    "directive": "client:load"
+  },
+  "idle": {
+    "directive": "client:idle"
+  },
+  "visible": {
+    "directive": "client:visible"
+  },
+  "media": {
+    "directive": "client:media",
+    "argument": "media query"
+  },
+  "client_only": {
+    "directive": "client:only",
+    "argument": "selected framework",
+    "result": "skip SSR for component"
+  }
+}

@@ -1,0 +1,527 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "ui-declarative",
+  "entries": [
+    {
+      "id": "declarative.view-compose",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Compose small input-driven declarative views",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#view-compose"
+      },
+      "domain": "ui-declarative",
+      "quarks": [
+        "packages/tzaim/design/quarks/svelte-mode-api.json"
+      ]
+    },
+    {
+      "id": "declarative.local-state",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Own transient UI state",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#local-state"
+      },
+      "domain": "ui-declarative",
+      "quarks": [
+        "packages/tzaim/design/quarks/svelte-mode-api.json"
+      ]
+    },
+    {
+      "id": "declarative.owner-binding",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind child view to actual state owner",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#owner-binding"
+      },
+      "domain": "ui-declarative",
+      "quarks": [
+        "packages/tzaim/design/quarks/swiftui-api-versions.json",
+        "packages/tzaim/design/quarks/svelte-mode-api.json"
+      ]
+    },
+    {
+      "id": "declarative.owned-model",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Retain view-owned observable reference",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#owned-model"
+      },
+      "domain": "ui-declarative",
+      "quarks": [
+        "packages/tzaim/design/quarks/swiftui-api-versions.json"
+      ]
+    },
+    {
+      "id": "declarative.saved-state",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Restore lightweight transient state",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#saved-state"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.derived-state",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Derive state without redundant invalidation",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#derived-state"
+      },
+      "domain": "ui-declarative",
+      "quarks": [
+        "packages/tzaim/design/quarks/svelte-mode-api.json"
+      ]
+    },
+    {
+      "id": "declarative.stable-identity",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind collection element to stable domain identity",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#stable-identity"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.scoped-task",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Run work within active view lifecycle",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#scoped-task"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.latest-callback",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Refresh long-lived effect callback without restart",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#latest-callback"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.dispose-resource",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Release view-owned resource",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#dispose-resource"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.linear-layout",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Allocate linear or overlapping content",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#linear-layout"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.adaptive-layout",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve size from actual available constraints",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#adaptive-layout"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.modifier-order",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve modifier composition and geometry",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#modifier-order"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.lazy-collection",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Realize visible list content on demand",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#lazy-collection"
+      },
+      "domain": "ui-declarative",
+      "quarks": [
+        "packages/tzaim/design/quarks/declarative-lazy-list-examples.json",
+        "packages/tzaim/design/quarks/react-native-fixed-list-layout.json"
+      ]
+    },
+    {
+      "id": "declarative.route-state",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Navigate with typed owner route state",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#route-state"
+      },
+      "domain": "ui-declarative",
+      "quarks": [
+        "packages/tzaim/design/quarks/swiftui-api-versions.json",
+        "packages/tzaim/design/quarks/nuxt-ui-navigation-controls.json",
+        "packages/tzaim/design/quarks/svelte-mode-api.json"
+      ]
+    },
+    {
+      "id": "declarative.back-dismiss",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Return through native back or dismissal",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#back-dismiss"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.future-view",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Render one async result state",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#future-view"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.stream-view",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Render subscribed stream state",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#stream-view"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.ui-dispatch",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Constrain UI mutations to actual owner context",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#ui-dispatch"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.theme-role",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve theme roles from actual toolkit theme",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#theme-role"
+      },
+      "domain": "ui-declarative",
+      "quarks": [
+        "packages/tzaim/design/quarks/tailwind-compiler-versions.json"
+      ]
+    },
+    {
+      "id": "declarative.state-animation",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Animate state change with native primitive",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#state-animation"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.explicit-animation",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Control scoped animation timeline",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#explicit-animation"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.shared-transition",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Connect matching element transition",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#shared-transition"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.motion-preference",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve reduced-motion preference",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#motion-preference"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.form-validation",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Validate form before commitment",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#form-validation"
+      },
+      "domain": "ui-declarative",
+      "quarks": [
+        "packages/tzaim/design/quarks/angular-validator-example.json"
+      ]
+    },
+    {
+      "id": "declarative.text-controller",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind owned text editing state",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#text-controller"
+      },
+      "domain": "ui-declarative",
+      "quarks": [
+        "packages/tzaim/design/quarks/nuxt-ui-input-controls.json"
+      ]
+    },
+    {
+      "id": "declarative.field-focus",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind owned field focus state",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#field-focus"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.collection-command",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Apply native collection mutation",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#collection-command"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.render-isolation",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Isolate measured expensive paint",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#render-isolation"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.native-semantics",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Expose semantic role and accessible name",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#native-semantics"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.text-scale",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve text with platform accessibility scaling",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#text-scale"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.preview-fixture",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Render representative design-time state",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#preview-fixture"
+      },
+      "domain": "ui-declarative",
+      "quarks": [
+        "packages/tzaim/design/quarks/swiftui-api-versions.json"
+      ]
+    },
+    {
+      "id": "declarative.native-test",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Verify declarative view interaction",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#native-test"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.profile-view",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Measure declarative rendering cost",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#profile-view"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.screenreader-proof",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Verify native accessibility behavior",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#screenreader-proof"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.dependency-boundary",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind injected owner service",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#dependency-boundary"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.platform-branch",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve supported platform implementation",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#platform-branch"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.package-choice",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Evaluate optional toolkit package",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#package-choice"
+      },
+      "domain": "ui-declarative",
+      "quarks": [
+        "packages/tzaim/design/quarks/react-version-boundaries.json",
+        "packages/tzaim/design/quarks/nuxt-version-reference.json"
+      ]
+    },
+    {
+      "id": "declarative.module-boundary",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Expose stable UI feature contract",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#module-boundary"
+      },
+      "domain": "ui-declarative"
+    },
+    {
+      "id": "declarative.native-interop",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Embed native view with scoped lifetime",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/declarative.md#native-interop"
+      },
+      "domain": "ui-declarative"
+    }
+  ]
+}

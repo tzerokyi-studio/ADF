@@ -1,0 +1,62 @@
+{
+  "schema": "adf/skill-parity@1",
+  "contract": {
+    "source_sha256": "482ef16488b4faaf23c648ea4b93413dc4543f9a6c5d8e76ea5531d12155fbb1",
+    "candidate_sha256": "49bf33bc89f874ef74f1963e2d5e31e227bd4e44a25e25ced23bb849c08c5351",
+    "environment_sha256": "d14990bba5b500055affda6f112709439908da626a0f9f0d71d6cc6ebca92357",
+    "grader_sha256": "3efd405f8c4da35fcdef01bba1a903a93c8b37119df8c5ee7d89f89a917f11b4",
+    "required_effects": [
+      "abfs.direct-upstream-change-association"
+    ],
+    "cases": [
+      {
+        "id": "upstream-association",
+        "task_sha256": "6f83f1da827addef2b791072f6453c0c115b47841754117cbc9f982c1393a2b3",
+        "trials": 1,
+        "criteria": [
+          {
+            "id": "known-answer",
+            "effect": "abfs.direct-upstream-change-association",
+            "requirement": "finite outputs equal independently established answers"
+          }
+        ]
+      }
+    ]
+  },
+  "observations": [
+    {
+      "case": "upstream-association",
+      "trial": 1,
+      "arm": "source",
+      "contract_sha256": "47e9dedfa33ffcea60b623d35daf38b9a4ad6ed60bd51782111f53f4242b9a15",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/upstream-association/source",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-upstream-association-source",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION upstream-association source"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "upstream-association",
+      "trial": 1,
+      "arm": "candidate",
+      "contract_sha256": "47e9dedfa33ffcea60b623d35daf38b9a4ad6ed60bd51782111f53f4242b9a15",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/upstream-association/candidate",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-upstream-association-candidate",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION upstream-association candidate"
+          ]
+        }
+      ]
+    }
+  ]
+}

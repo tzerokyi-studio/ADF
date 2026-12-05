@@ -1,0 +1,33 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "oscilloscope-math",
+  "effect": "Vector phosphor traces",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/oscilloscope-math/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Render curve from actual analytic/data values; separate grid and beam intensity",
+    "Draw deterministic temporal ghosts from previous requested times instead of accumulated frame state",
+    "Use glow and softened highlights without raster TV scanlines"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "afterglow"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "exposureShoulder"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "fourierSquare"
+    }
+  ],
+  "acceptance": "Check waveform values, moving trail and bright core.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

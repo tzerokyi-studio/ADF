@@ -1,0 +1,6 @@
+{
+  "react_native": {
+    "snippet": "getItemLayout={(_, index) => ({ length: ROW_HEIGHT, offset: ROW_HEIGHT * index, index })}",
+    "condition": "actual fixed extent including separator"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.presentation-production",
+  "rules": [
+    {
+      "when": "authorized_bounded_pptx_extraction_needed",
+      "select": [
+        "presentation.extract-content"
+      ]
+    },
+    {
+      "when": "authorized_html_composition_needed",
+      "select": [
+        "presentation.compose-html"
+      ]
+    },
+    {
+      "when": "actual_browser_observation_needed",
+      "select": [
+        "preset.browser-runtime-proof"
+      ]
+    }
+  ]
+}

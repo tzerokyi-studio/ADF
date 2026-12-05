@@ -1,0 +1,28 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "dataviz",
+  "effect": "Data-anchored animated marks",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/dataviz/STYLE.md",
+    "reviewed": "bounded excerpt of materials/rendering section"
+  },
+  "methods": [
+    "Keep accepted values and axes in shared data coordinates; attach notes to values, not hardcoded screen positions",
+    "Use brief arrival cues without hiding marks; existing graph renderer remains canonical"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "dataPoint"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "revealAmount"
+    }
+  ],
+  "acceptance": "Check scales, labels, values and rescale invariance.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

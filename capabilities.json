@@ -1,0 +1,296 @@
+{
+  "schema": "adf/capabilities@2",
+  "domains": {
+    "agent-workflow": {
+      "path": "capabilities/agent-workflow.json",
+      "roles": {
+        "Analyze": 2,
+        "Verify": 6,
+        "Preset": 17
+      },
+      "count": 25
+    },
+    "analysis": {
+      "path": "capabilities/analysis.json",
+      "roles": {
+        "Analyze": 1
+      },
+      "count": 1
+    },
+    "business": {
+      "path": "capabilities/business.json",
+      "roles": {
+        "Preset": 7
+      },
+      "count": 7
+    },
+    "cache-storage": {
+      "path": "capabilities/cache-storage.json",
+      "roles": {
+        "Analyze": 1,
+        "Transform": 2,
+        "Preset": 1
+      },
+      "count": 4
+    },
+    "data-pipelines": {
+      "path": "capabilities/data-pipelines.json",
+      "roles": {
+        "Preset": 7
+      },
+      "count": 7
+    },
+    "documents": {
+      "path": "capabilities/documents.json",
+      "roles": {
+        "Explore": 1,
+        "Transform": 1,
+        "Verify": 1,
+        "Preset": 7
+      },
+      "count": 10
+    },
+    "git-github": {
+      "path": "capabilities/git-github.json",
+      "roles": {
+        "Explore": 13,
+        "Analyze": 2,
+        "Transform": 14,
+        "Verify": 1,
+        "Preset": 1
+      },
+      "count": 31
+    },
+    "media": {
+      "path": "capabilities/media.json",
+      "roles": {
+        "Explore": 2,
+        "Analyze": 7,
+        "Transform": 9,
+        "Verify": 3,
+        "Preset": 4
+      },
+      "count": 25
+    },
+    "network-services": {
+      "path": "capabilities/network-services.json",
+      "roles": {
+        "Explore": 1,
+        "Preset": 5
+      },
+      "count": 6
+    },
+    "research-search": {
+      "path": "capabilities/research-search.json",
+      "roles": {
+        "Explore": 1,
+        "Analyze": 3,
+        "Verify": 1,
+        "Preset": 4
+      },
+      "count": 9
+    },
+    "rust-binary": {
+      "path": "capabilities/rust-binary.json",
+      "roles": {
+        "Explore": 1,
+        "Analyze": 2,
+        "Transform": 1,
+        "Verify": 5,
+        "Preset": 2
+      },
+      "count": 9
+    },
+    "security": {
+      "path": "capabilities/security.json",
+      "roles": {
+        "Explore": 1,
+        "Verify": 1,
+        "Preset": 1
+      },
+      "count": 3
+    },
+    "software-engineering": {
+      "path": "capabilities/software-engineering.json",
+      "roles": {
+        "Explore": 2,
+        "Analyze": 6,
+        "Preset": 5
+      },
+      "count": 13
+    },
+    "ui-angular": {
+      "path": "capabilities/ui-angular.json",
+      "roles": {
+        "Transform": 4
+      },
+      "count": 4
+    },
+    "ui-astro": {
+      "path": "capabilities/ui-astro.json",
+      "roles": {
+        "Transform": 6
+      },
+      "count": 6
+    },
+    "ui-avalonia": {
+      "path": "capabilities/ui-avalonia.json",
+      "roles": {
+        "Transform": 37,
+        "Verify": 4
+      },
+      "count": 41
+    },
+    "ui-declarative": {
+      "path": "capabilities/ui-declarative.json",
+      "roles": {
+        "Analyze": 1,
+        "Transform": 36,
+        "Verify": 3
+      },
+      "count": 40
+    },
+    "ui-design": {
+      "path": "capabilities/ui-design.json",
+      "roles": {
+        "Analyze": 4,
+        "Transform": 5,
+        "Verify": 3,
+        "Preset": 1
+      },
+      "count": 12
+    },
+    "ui-html-tailwind": {
+      "path": "capabilities/ui-html-tailwind.json",
+      "roles": {
+        "Transform": 8
+      },
+      "count": 8
+    },
+    "ui-javafx": {
+      "path": "capabilities/ui-javafx.json",
+      "roles": {
+        "Transform": 48,
+        "Verify": 2
+      },
+      "count": 50
+    },
+    "ui-laravel": {
+      "path": "capabilities/ui-laravel.json",
+      "roles": {
+        "Transform": 10
+      },
+      "count": 10
+    },
+    "ui-pyside6-qss": {
+      "path": "capabilities/ui-pyside6-qss.json",
+      "roles": {
+        "Transform": 47,
+        "Preset": 1
+      },
+      "count": 48
+    },
+    "ui-react": {
+      "path": "capabilities/ui-react.json",
+      "roles": {
+        "Analyze": 1,
+        "Transform": 33,
+        "Verify": 2
+      },
+      "count": 36
+    },
+    "ui-shadcn": {
+      "path": "capabilities/ui-shadcn.json",
+      "roles": {
+        "Transform": 6
+      },
+      "count": 6
+    },
+    "ui-svelte": {
+      "path": "capabilities/ui-svelte.json",
+      "roles": {
+        "Transform": 2
+      },
+      "count": 2
+    },
+    "ui-threejs": {
+      "path": "capabilities/ui-threejs.json",
+      "roles": {
+        "Analyze": 1,
+        "Transform": 27
+      },
+      "count": 28
+    },
+    "ui-vue": {
+      "path": "capabilities/ui-vue.json",
+      "roles": {
+        "Analyze": 1,
+        "Transform": 26
+      },
+      "count": 27
+    },
+    "ui-web-performance": {
+      "path": "capabilities/ui-web-performance.json",
+      "roles": {
+        "Transform": 14
+      },
+      "count": 14
+    },
+    "ui-winxaml": {
+      "path": "capabilities/ui-winxaml.json",
+      "roles": {
+        "Analyze": 4,
+        "Transform": 39,
+        "Verify": 2
+      },
+      "count": 45
+    },
+    "ui-wpf": {
+      "path": "capabilities/ui-wpf.json",
+      "roles": {
+        "Transform": 38,
+        "Verify": 3
+      },
+      "count": 41
+    },
+    "verification": {
+      "path": "capabilities/verification.json",
+      "roles": {
+        "Verify": 6,
+        "Preset": 6
+      },
+      "count": 12
+    }
+  },
+  "locator": "capabilities/locator.json",
+  "kernel_entries": [
+    "INTEGRATION.md#entry-and-resolution",
+    "MISSION.md#3-mission-fields",
+    "MISSION.md#state-progress-and-closure-p6",
+    "COMPOSITION.md#state-centered-composition-v06",
+    "capabilities.json",
+    "presets/project-entry.md",
+    "CAPABILITIES.md",
+    "MISSION.md#permission-lifecycle-p6",
+    "tools/verify/mission_gate.py",
+    "tools/verify/inherited_obligations.json",
+    "tools/analyze/structural_path.py",
+    "VERIFICATION.md#4-evidence-identity-and-reuse",
+    "VERIFICATION.md#verification-provider-selection-and-recovery",
+    "FEEDBACK.md#4-recovery-loop",
+    "presets/eureka.md",
+    "INTEGRATION.md#capability-admission-and-lifecycle-experimental",
+    "MISSION.md#specification-lifetime-and-return",
+    "FEEDBACK.md#5-resume-and-incremental-verification",
+    "presets/context-handoff.md",
+    "tools/verify/GITHUB_QUERY.md#mergeshot-molecule",
+    "ATOM.md#1-units",
+    "INTEGRATION.md#call-and-return",
+    "presets/cooker.md",
+    "presets/disher.md",
+    "presets/skill-compliance.md",
+    "presets/skill-taster.md",
+    "presets/critic.md",
+    "presets/intent-clarification.md"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "status": "reference-candidate",
+  "sources": [
+    "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/3d-craft/3d-asset-production/SKILL.md",
+    "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/3d-craft/neural-reality-capture/SKILL.md"
+  ],
+  "recipes": {
+    "gltf_material": {
+      "fields": {
+        "baseColorTexture": "sRGB color",
+        "emissiveTexture": "sRGB color",
+        "metallicRoughnessTexture": "linear G roughness, B metallic",
+        "normalTexture": "linear tangent-space normal",
+        "occlusionTexture": "linear occlusion, R",
+        "alphaMode": "OPAQUE/MASK/BLEND chosen by target"
+      },
+      "method": [
+        "Lock low topology, normals, UV and cage before bake.",
+        "Re-bake affected maps after topology/UV/normal change.",
+        "Verify actual export with neutral and directional lighting; check tangent seams, texture links and alpha sorting."
+      ],
+      "format_choice": {
+        "GLB/glTF": "runtime/web; keep native editable source separately",
+        "USD": "layer/variant composition where receiver supports it",
+        "FBX": "target-specific exchange; verify exporter/importer version and animation bake"
+      },
+      "check": [
+        "independent target load",
+        "required extensions supported",
+        "no unsupported native-edit claim"
+      ]
+    },
+    "capture_representation": {
+      "selection": {
+        "mesh": "editing, collision, conventional export, documented measurement",
+        "nerf": "novel-view radiance over editable geometry",
+        "gaussian_splat": "novel-view rendering when target supports splat delivery"
+      },
+      "method": [
+        "Keep original capture and EXIF; group camera calibration by lens/focal setting and preprocessing.",
+        "Capture overlapping viewpoints with consistent exposure/focus where practical.",
+        "Add measured controls if scale matters and distinct checkpoints if accuracy is claimed.",
+        "For mesh: SfM pose/sparse cloud -> dense reconstruction -> clean/unwrap/texture -> target export."
+      ],
+      "handoff": [
+        "units",
+        "up/forward axes",
+        "origin/CRS",
+        "scale source",
+        "transforms",
+        "blind zones"
+      ],
+      "check": [
+        "novel held-out views",
+        "independent geometric checkpoints if measuring",
+        "no metrology from attractive render alone"
+      ]
+    }
+  }
+}

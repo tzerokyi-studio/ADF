@@ -1,0 +1,318 @@
+{
+  "shot_spec": {
+    "fields": [
+      "purpose",
+      "subject_action",
+      "shot_size",
+      "angle_height",
+      "lens_focus",
+      "move",
+      "direction",
+      "speed",
+      "target",
+      "start_frame",
+      "end_frame",
+      "holds",
+      "sound_cut_cue",
+      "duration"
+    ],
+    "secondary_move": "trigger required",
+    "clock": [
+      "story",
+      "screen",
+      "rhythm"
+    ]
+  },
+  "selection": {
+    "calm": [
+      "static"
+    ],
+    "intimacy": [
+      "push_in"
+    ],
+    "loneliness": [
+      "pull_out"
+    ],
+    "curiosity": [
+      "pan",
+      "tilt",
+      "rack_focus"
+    ],
+    "surprise": [
+      "whip_pan",
+      "zoom"
+    ],
+    "awe": [
+      "tilt",
+      "pedestal",
+      "crane"
+    ],
+    "journey": [
+      "tracking",
+      "truck"
+    ],
+    "immersion": [
+      "pov",
+      "fpv"
+    ],
+    "vertigo": [
+      "dolly_zoom",
+      "barrel_roll"
+    ],
+    "pressure": [
+      "push_in",
+      "zoom",
+      "orbit"
+    ],
+    "documentary": [
+      "handheld"
+    ],
+    "smooth": [
+      "gimbal_follow"
+    ],
+    "release": [
+      "crane",
+      "drone"
+    ],
+    "real_time": [
+      "long_take"
+    ]
+  },
+  "scene_selection": {
+    "dialogue": [
+      "static",
+      "pan",
+      "rack_focus"
+    ],
+    "lateral_walk": [
+      "truck",
+      "tracking"
+    ],
+    "depth_walk": [
+      "tracking"
+    ],
+    "clue": [
+      "rack_focus",
+      "pan",
+      "tilt",
+      "push_in"
+    ],
+    "establish": [
+      "static",
+      "pan",
+      "tilt",
+      "pull_out",
+      "pedestal"
+    ],
+    "product": [
+      "static",
+      "rack_focus",
+      "orbit",
+      "zoom"
+    ],
+    "chase": [
+      "tracking",
+      "truck",
+      "whip_pan"
+    ],
+    "hero_entrance": [
+      "tilt",
+      "pedestal",
+      "orbit"
+    ],
+    "ending": [
+      "static",
+      "pull_out"
+    ],
+    "backstage": [
+      "handheld"
+    ],
+    "walk_and_talk": [
+      "gimbal_follow"
+    ],
+    "stage": [
+      "crane"
+    ],
+    "landscape": [
+      "drone"
+    ],
+    "operation": [
+      "pov"
+    ],
+    "fly_through": [
+      "fpv"
+    ],
+    "shock": [
+      "dolly_zoom"
+    ],
+    "continuous": [
+      "long_take",
+      "combined_move"
+    ]
+  },
+  "recipes": {
+    "cross_cut_convergence": {
+      "group": "direction",
+      "source": "skills/shot-director/references/time-and-space.md",
+      "parameters": {
+        "fields": [
+          "story_clock_per_thread",
+          "screen_clock",
+          "rhythm",
+          "shared_event"
+        ]
+      },
+      "operation": "Alternate different time scales toward shared event.",
+      "failure_boundary": "Establish geography; not arbitrary cuts."
+    },
+    "screen_axis": {
+      "group": "direction",
+      "source": "skills/shot-director/references/time-and-space.md",
+      "parameters": {
+        "fields": [
+          "axis",
+          "camera_side",
+          "screen_direction",
+          "intentional_crossing"
+        ]
+      },
+      "operation": "Preserve direction until motivated change.",
+      "failure_boundary": "Review adjacent shots."
+    },
+    "scale_depth_staging": {
+      "group": "direction",
+      "source": "skills/shot-director/references/time-and-space.md",
+      "parameters": {
+        "fields": [
+          "known_size",
+          "foreground",
+          "midground",
+          "background",
+          "geography"
+        ]
+      },
+      "operation": "Stage depth and known scale before action.",
+      "failure_boundary": "Apply where scale/geography matters."
+    },
+    "rhythm_hold": {
+      "group": "direction",
+      "source": "skills/shot-director/references/time-and-space.md",
+      "parameters": {
+        "beat_s": "60/BPM",
+        "bar_s": "240/BPM"
+      },
+      "operation": "Contrast stillness and movement; shorten cuts toward intended climax; music-led cuts on accepted beats.",
+      "failure_boundary": "Not a universal music or pacing rule."
+    },
+    "match_cut": {
+      "group": "direction",
+      "source": "skills/shot-director/references/time-and-space.md",
+      "parameters": {
+        "types": [
+          "shape",
+          "motion",
+          "sound"
+        ]
+      },
+      "operation": "Carry shared cue across time/space jump.",
+      "failure_boundary": "Compare both sides."
+    },
+    "sound_bridge": {
+      "group": "direction",
+      "source": "skills/shot-director/references/time-and-space.md",
+      "parameters": {
+        "types": [
+          "prelap",
+          "carryover",
+          "silence"
+        ]
+      },
+      "operation": "Carry sound across cut or pause before reveal.",
+      "failure_boundary": "Use existing mix owner."
+    },
+    "motivated_light_color": {
+      "group": "direction",
+      "source": "skills/shot-director/references/time-and-space.md",
+      "parameters": {
+        "fields": [
+          "light_source",
+          "palette_by_viewpoint",
+          "silhouette",
+          "negative_space",
+          "symmetry"
+        ]
+      },
+      "operation": "Choose identifiable light and meaningful palette.",
+      "failure_boundary": "No universal house look."
+    },
+    "review_animatic": {
+      "group": "direction",
+      "source": "skills/still-to-film/references/pipeline.md",
+      "parameters": {
+        "stages": [
+          "rough film",
+          "representative look test",
+          "production",
+          "finish",
+          "proof"
+        ],
+        "review_overlay": [
+          "shot id",
+          "clock"
+        ]
+      },
+      "operation": "Cut weak shots before polish; remove review overlays.",
+      "failure_boundary": "Reuse animation-production, no mandatory second workflow."
+    },
+    "vehicle_mount": {
+      "group": "direction",
+      "source": "skills/shot-director/references/time-and-space.md",
+      "parameters": {
+        "mount": "vehicle transform",
+        "relative_pose": "fixed"
+      },
+      "operation": "Lock camera to vehicle; world motion changes while mount stays fixed.",
+      "failure_boundary": "Verify rigid relative transform."
+    },
+    "body_mount": {
+      "group": "direction",
+      "source": "skills/shot-director/references/time-and-space.md",
+      "parameters": {
+        "mount": "actor transform",
+        "target": "face"
+      },
+      "operation": "Lock actor framing while background lurches.",
+      "failure_boundary": "Preserve readable face and intended motion."
+    },
+    "set_rotation": {
+      "group": "direction",
+      "source": "skills/shot-director/references/time-and-space.md",
+      "parameters": {
+        "mount": "rotating room",
+        "relative_pose": "fixed"
+      },
+      "operation": "Rotate set relative to gravity while frame stays aligned to set.",
+      "failure_boundary": "Actual 3D geometry/physics needed for contact."
+    },
+    "insert": {
+      "group": "direction",
+      "source": "skills/shot-director/references/time-and-space.md",
+      "parameters": {
+        "shot_size": "close detail",
+        "target": "information"
+      },
+      "operation": "Isolate detail that communicates stakes or timing.",
+      "failure_boundary": "Must add information."
+    },
+    "shot_reverse_shot": {
+      "group": "direction",
+      "source": "skills/shot-director/references/time-and-space.md",
+      "parameters": {
+        "axis": "conversation line",
+        "eyelines": "matched"
+      },
+      "operation": "Alternate angles from same side of line.",
+      "failure_boundary": "Avoid unintended axis crossing."
+    }
+  }
+}

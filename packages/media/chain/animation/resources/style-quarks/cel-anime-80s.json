@@ -1,0 +1,29 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "cel-anime-80s",
+  "effect": "Hard cel shading and tape finish",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/cel-anime-80s/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Clip displaced shape to form hard-edged light/shadow masks",
+    "Separate visible emissive sources from picture; occluding characters mask emissive plate",
+    "Apply controlled chroma/scanline/halation effects after drawing, independently of pose"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "scanlineGain"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "afterglow"
+    }
+  ],
+  "acceptance": "Check occluded glow and legible subtitles after post.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

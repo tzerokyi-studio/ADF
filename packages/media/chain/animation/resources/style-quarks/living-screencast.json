@@ -1,0 +1,24 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "living-screencast",
+  "effect": "Measured interface-attached animation",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/living-screencast/STYLE.md",
+    "reviewed": "bounded excerpt of materials/rendering section"
+  },
+  "methods": [
+    "Use actual product labels and states; measure live UI rectangles for attachment points rather than guessed coordinates",
+    "Snap pixel character to its own grid; protect required text from camera blur, distinguish redrawn demo from actual execution"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "steppedFrame"
+    }
+  ],
+  "acceptance": "Verify live DOM anchors and represented product state.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

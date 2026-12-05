@@ -1,0 +1,28 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "printed-long-take",
+  "effect": "Spatially anchored carved marks",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/printed-long-take/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Choose ink or paper fields according to light-facing geometry; carve contrasting marks with form-dependent direction",
+    "Anchor terrain cuts in world space, sky marks in viewing direction; use supersampled binary shading"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "ditherBit"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "lodWeights"
+    }
+  ],
+  "acceptance": "Check stable marks during continuous movement and deliberate binary palette.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

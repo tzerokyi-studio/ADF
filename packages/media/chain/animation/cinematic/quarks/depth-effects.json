@@ -1,0 +1,161 @@
+{
+  "recipes": {
+    "depth_camera": {
+      "group": "effect",
+      "source": "skills/still-to-film/assets/depthshot.js",
+      "parameters": {
+        "center": [
+          0.5,
+          0.5
+        ],
+        "view_shift": 0.1,
+        "lz": [
+          0,
+          1.6
+        ],
+        "pz": [
+          0,
+          0.5
+        ],
+        "parallax_max_typical": 0.05,
+        "dref": [
+          0.3,
+          0.6
+        ],
+        "iterations": 14,
+        "scale": "exp(lz)*(1+pz*(d-dref))",
+        "depth_near": 1,
+        "roll_unit": "degrees",
+        "inverse": "V+fromAspect((rotate(toAspect(p-0.5),-roll)-par*(d-dref))/scale)",
+        "texture_ready": "all required images decoded before constructing timeline"
+      },
+      "operation": "Aspect-correct inverse rotation and translation, divide by depth-weighted scale; resample depth iteratively. Same forward projection for sprites.",
+      "failure_boundary": "Inspect tears, edges, invalid scale, planar warping; no novel views.; upstream renderer is an unverified reference, not an approved runtime; validate inputs, asset load, GL and seek history.",
+      "reference_resource": "depthshot.js"
+    },
+    "camera_ease": {
+      "group": "effect",
+      "source": "skills/still-to-film/references/depth-renderer.md",
+      "parameters": {
+        "smoothstep": "u*u*(3-2*u)",
+        "dive": "k*u^2.3",
+        "log_zoom": "lerp(lz0,lz1,u)"
+      },
+      "operation": "Evaluate on normalized shot clock; match rates across continuous cuts.",
+      "failure_boundary": "No wall clock."
+    },
+    "masked_water": {
+      "group": "effect",
+      "source": "skills/still-to-film/assets/depthshot.js",
+      "parameters": {
+        "noise_grid": [
+          95,
+          260
+        ],
+        "flow_rate": 13,
+        "flow_amount": [
+          0.0025,
+          0.004
+        ],
+        "glint_grid": [
+          260,
+          520
+        ],
+        "glint_rate": 30,
+        "glint_power": 10,
+        "rgb": [
+          1,
+          0.86,
+          0.6
+        ],
+        "gain": 0.9
+      },
+      "operation": "Mask-weighted centered noise displaces plate sample; add moving brightness-weighted glints.",
+      "failure_boundary": "Exclude roads, banks, rocks."
+    },
+    "masked_sway": {
+      "group": "effect",
+      "source": "skills/still-to-film/assets/depthshot.js",
+      "parameters": {
+        "input": "mask + swayFn(t) returning uv offset"
+      },
+      "operation": "Subtract displacement times mask from source UV.",
+      "failure_boundary": "Exclude rigid objects."
+    },
+    "masked_energy": {
+      "group": "effect",
+      "source": "skills/still-to-film/assets/depthshot.js",
+      "parameters": {
+        "phase_rates": [
+          0.45,
+          1.05
+        ],
+        "spatial_rates": [
+          7,
+          19
+        ],
+        "pulse_exponents": [
+          9,
+          14
+        ],
+        "secondary_gain": 0.45,
+        "column_grid": 900,
+        "hash_seeds": [
+          3.1,
+          7.7
+        ],
+        "glow_lod": 3.5,
+        "glow_cap": 0.75,
+        "rgb": [
+          1,
+          0.82,
+          0.52
+        ],
+        "base_gain": 0.15,
+        "pulse_gain": 1.6,
+        "halo_gain": 0.8,
+        "hash_formula": "p=fract(p*[123.34,456.21]); p+=dot(p,p+45.32); return fract(p.x*p.y)"
+      },
+      "operation": "phase=fract(y*spatial_rate+t*phase_rate+hash(column,seed)); pulse=(1-phase1)^9+0.45*(1-phase2)^14; add capped rgb*(mask*(0.15+1.6*pulse)+mip_mask*0.8*pulse).",
+      "failure_boundary": "Cap glow; not physical lighting."
+    },
+    "depth_sprite": {
+      "group": "effect",
+      "source": "skills/still-to-film/assets/depthshot.js",
+      "parameters": {
+        "fields": [
+          "x",
+          "y",
+          "d",
+          "size",
+          "rot",
+          "alpha"
+        ],
+        "alpha": "premultiplied"
+      },
+      "operation": "Project position, size and rotation using same camera; composite in draw order.",
+      "failure_boundary": "No automatic depth occlusion; inspect holes."
+    },
+    "engine_plume_flicker": {
+      "group": "effect",
+      "source": "skills/still-to-film/references/depth-renderer.md",
+      "parameters": {
+        "alpha": "two sine terms with incommensurate frequencies"
+      },
+      "operation": "Modulate sprite opacity by shot time.",
+      "failure_boundary": "Clamp opacity; no uncontrolled randomness."
+    },
+    "shutter_blur": {
+      "group": "effect",
+      "source": "skills/still-to-film/assets/depthshot.js",
+      "parameters": {
+        "subframes": 6,
+        "shutter_s": "1/60",
+        "sample_time": "t+(k/(subframes-1)-0.5)*shutter for subframes>1, else t",
+        "accumulation": "running mean with weight 1/(k+1); color-only blend, preserve destination alpha"
+      },
+      "operation": "Average deterministic exposure subframes with canvas alpha preserved.",
+      "failure_boundary": "Verify fast motion and repeated seek."
+    }
+  }
+}

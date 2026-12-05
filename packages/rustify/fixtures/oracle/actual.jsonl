@@ -1,0 +1,2 @@
+{"id":"empty","observation":{"exit_code":0,"stdout":"hello \n","stderr":""}}
+{"id":"greet","observation":{"exit_code":0,"stdout":"hello world\n","stderr":""}}

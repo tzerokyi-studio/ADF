@@ -1,0 +1,9 @@
+# analyze.token-unit-rescale — unsigned decimal unit conversion (experimental candidate)
+
+Use when a known unsigned token amount must be rescaled to another integer precision while explicitly accounting for discarded source units. Reuse an existing exact unit conversion if it returns the required loss information and enforces equivalent bounds. Distinct from monetary settlement reconciliation, which compares independently established charge allocations, and cache-cost, which prices known quantities.
+
+[token_units.py](token_units.py): `rescale_units(raw, source_decimals, target_decimals)` accepts a Python int in the uint256 range and two independently established uint8 decimal counts. No bool, float, negative, or unknown count. Returns (target_units, remainder_in_source_units). Increasing precision multiplies exactly and rejects uint256 overflow. Decreasing precision uses integer quotient and remainder; no implicit rounding up or disposal of residuals. For both directions, raw / 10^source_decimals equals target_units / 10^target_decimals + remainder / 10^source_decimals. A nonzero remainder is an explicit quantization loss if only target_units is kept.
+
+Caller must establish actual asset identity and observed decimals at the applicable chain, contract and state/version; equal symbols or addresses across chains do not establish identical precision. Do not default missing metadata to 18. Re-query where contract or wrapper semantics change. A matching precision is not evidence of asset equivalence, price, ownership or transfer authority. Python big integer arithmetic is not Solidity execution or proof of EVM intermediate overflow behavior. No RPC, caching, wallet, transaction, pricing, signing or transfer.
+
+Reproduce: `python3 -m unittest discover -s tools/analyze -p test_token_units.py -v`. See [receipt](../../experiments/061-ecc-macro-entry-distillation.md#second-pass--6162-token-precision-and-hash-semantics).

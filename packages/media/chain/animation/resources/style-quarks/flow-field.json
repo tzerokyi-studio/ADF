@@ -1,0 +1,29 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "flow-field",
+  "effect": "Data-driven vector field",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/flow-field/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Integrate streamlines from stable world-space seeds using midpoint method",
+    "Blend adjacent seed-grid scales during camera zoom",
+    "Drive head/tail by explicit flow clock and speed-derived traversal, not random movement"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "streamline"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "lodWeights"
+    }
+  ],
+  "acceptance": "Compare with analytic field, check density continuity and data provenance.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

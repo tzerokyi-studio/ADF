@@ -1,0 +1,28 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "manga-panels",
+  "effect": "Sequential screentone panels",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/manga-panels/STYLE.md",
+    "reviewed": "bounded excerpt of materials/rendering section"
+  },
+  "methods": [
+    "Separate fine ink detail from flat areas before screening at intended display resolution",
+    "Use bounded panel borders, gutters and deliberate silhouette breakout; maintain spot color separately"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "halftoneDot"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "lodWeights"
+    }
+  ],
+  "acceptance": "Check panel order, dot aliasing and licensed art.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

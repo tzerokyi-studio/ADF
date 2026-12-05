@@ -1,0 +1,9 @@
+# Experimental CPU presentation — source snapshot only
+
+Exact original Tzaim #1 source at 1d91ce678dc85a4d44e7dba1bb21ad66f19f2374. Excluded from the active Cargo workspace. No default dependency or released rendering path. Preserve this as a private opt-in research/reference candidate, not a replacement for current egui/Glow. The original example and tests are not newly compiled or validated. [Intake receipt](../../../../../experiments/060-tzaim-cpu-renderer-preservation.md).
+
+## Renderer boundary for portability
+
+Where a product must work without usable hardware 3D, evaluate a direct CPU raster/host bitmap presentation baseline independently of GPU API software emulation. Keep shared scene/UI/state/geometry and accepted accelerated backend; select a backend through actual capability and measured behavior, not a cfg or a claimed adapter name alone. Separate layout/tessellation, raster/composition, decode, transfer, presentation/wait and event/repaint costs. A missing driver must lead to an explicitly supported fallback or clear error, not fake success or endless retries. GPU-intensive applications may have different approved requirements.
+
+Verify an empty native surface, animated primitive, idle UI, resize/interaction and representative media on relevant clean/no-usable-GPU and real-GPU hosts. Preserve visual/alpha/color/clip/DPI/input and media timing invariants, compare actual stage timings and frame-time tails under comparable active intervals, excluding intentional idle gaps. Reuse [measured improvement](../../../../../presets/measured-improvement.md) for the measurement decision and existing Tzaim UI/host acceptance. Prefer event-driven idle repaint and resource reuse; diagnose a slow primitive/present path before degrading real UI effects. This defines the conditional evaluation path, not admission of this excluded CPU pilot or proof that it outperforms an accelerated host.

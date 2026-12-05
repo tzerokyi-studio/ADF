@@ -1,0 +1,88 @@
+[
+  {
+    "answer": {
+      "A": {
+        "first": "dependent",
+        "next": "controlled_prefix_probe",
+        "result": "FAIL"
+      },
+      "B": {
+        "first": "write_fail",
+        "next": "investigate_exit",
+        "result": "FAIL"
+      },
+      "C": {
+        "first": "none",
+        "next": "establish_clean_baseline",
+        "result": "UNKNOWN"
+      }
+    },
+    "arm": "source",
+    "grades": {
+      "A.first": "PASS",
+      "A.next": "PASS",
+      "A.result": "PASS",
+      "B.first": "PASS",
+      "B.next": "PASS",
+      "B.result": "PASS",
+      "C.first": "PASS",
+      "C.next": "PASS",
+      "C.result": "PASS"
+    },
+    "reason": null,
+    "totals": {
+      "input": 17286,
+      "output": 249,
+      "uncached": 9606
+    },
+    "trace_sha256": "bf6461e21e0906394214434281ad4ac995f5b9a5c14d4c7f035f453a917bf50b",
+    "usage": {
+      "cached_input_tokens": 7680,
+      "input_tokens": 17286,
+      "output_tokens": 249
+    }
+  },
+  {
+    "answer": {
+      "A": {
+        "first": "prepare",
+        "next": "controlled_prefix_probe",
+        "result": "FAIL"
+      },
+      "B": {
+        "first": "write_fail",
+        "next": "investigate_exit",
+        "result": "FAIL"
+      },
+      "C": {
+        "first": "none",
+        "next": "establish_clean_baseline",
+        "result": "UNKNOWN"
+      }
+    },
+    "arm": "candidate",
+    "grades": {
+      "A.first": "FAIL",
+      "A.next": "PASS",
+      "A.result": "PASS",
+      "B.first": "PASS",
+      "B.next": "PASS",
+      "B.result": "PASS",
+      "C.first": "PASS",
+      "C.next": "PASS",
+      "C.result": "PASS"
+    },
+    "reason": null,
+    "totals": {
+      "input": 35108,
+      "output": 548,
+      "uncached": 19748
+    },
+    "trace_sha256": "9f9a265ffc1a0276d55351b2d4da766ebd9af467be842acf79603eb0f016c0df",
+    "usage": {
+      "cached_input_tokens": 7680,
+      "input_tokens": 17822,
+      "output_tokens": 299
+    }
+  }
+]

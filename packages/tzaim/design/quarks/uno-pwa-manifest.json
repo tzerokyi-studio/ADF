@@ -1,0 +1,6 @@
+{
+  "uno": {
+    "property": "WasmPWAManifestFile",
+    "example": "manifest.webmanifest"
+  }
+}

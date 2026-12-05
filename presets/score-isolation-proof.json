@@ -1,0 +1,24 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.score-isolation-proof",
+  "rules": [
+    {
+      "when": "actual_score_path_unclear",
+      "select": [
+        "observe.execution-path"
+      ]
+    },
+    {
+      "when": "exact_anchor_projection_comparison_needed",
+      "select": [
+        "verify.keyed-rows"
+      ]
+    },
+    {
+      "when": "applicable_metric_trial_needed",
+      "select": [
+        "verify.metric-trial"
+      ]
+    }
+  ]
+}

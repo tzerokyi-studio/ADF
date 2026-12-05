@@ -1,0 +1,69 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.disher",
+  "rules": [
+    {
+      "when": "closed_internal_api_retirement",
+      "select": [
+        "preset.internal-api-retirement"
+      ]
+    },
+    {
+      "when": "ordinary_prose_reconciliation",
+      "select": [
+        "preset.documentation-reconcile"
+      ]
+    },
+    {
+      "when": "consumer_inventory_missing",
+      "select": [
+        "observe.subject-inventory"
+      ]
+    },
+    {
+      "when": "consumer_relationship_unclear",
+      "select": [
+        "analyze.subject-map",
+        "analyze.change-impact"
+      ]
+    },
+    {
+      "when": "external_consumer_impact_unresolved",
+      "select": [
+        "preset.blast-radius-proof"
+      ]
+    },
+    {
+      "when": "reasoning_preservation_unresolved",
+      "select": [
+        "verify.skill-parity"
+      ]
+    },
+    {
+      "when": "legacy_literal_observation_needed",
+      "select": [
+        "verify.legacy-literal"
+      ]
+    },
+    {
+      "when": "continuity_checkpoint_needed",
+      "select": [
+        "preset.context-handoff"
+      ]
+    }
+  ],
+  "retirement_conditions": {
+    "before": [
+      "retirement.consumer_scope",
+      "retirement.replacement_or_approved_non_goal",
+      "retirement.retained_behavior",
+      "retirement.consumer_migration",
+      "retirement.history_retained"
+    ],
+    "after": [
+      "retirement.actual_retired_or_compatibility_only",
+      "retirement.resulting_consumer_behavior",
+      "retirement.canonical_references"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "backrooms",
+  "effect": "Liminal lit interior",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/backrooms/STYLE.md",
+    "reviewed": "bounded excerpt of materials/rendering section"
+  },
+  "methods": [
+    "Build connected room geometry and stable light variation; tie local fog brightness to actual light distribution",
+    "Use low-resolution image and controlled tape degradation; do not impose CRT grille on camera footage"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "scanlineGain"
+    }
+  ],
+  "acceptance": "Check navigable set, lit haze and believable low-res recording; scanline helper only for explicitly chosen display.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

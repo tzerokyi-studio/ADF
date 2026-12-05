@@ -1,0 +1,27 @@
+{
+  "schema": "rustify/q7-static-rulepack@1",
+  "revision": 1,
+  "description": "Source-derived, stdlib-compatible Q7 post-emission checks. Append regression-tested rules; never claim compiler or behavioral parity.",
+  "rules": [
+    {
+      "id": "debug_macro",
+      "pattern": "\\bdbg!\\s*\\(",
+      "description": "Production port leaks a debug macro"
+    },
+    {
+      "id": "unchecked_unreachable",
+      "pattern": "\\bunreachable_unchecked\\s*\\(",
+      "description": "Unchecked unreachable can trigger undefined behavior"
+    },
+    {
+      "id": "process_exit",
+      "pattern": "\\b(?:std::process::exit|process::exit)\\s*\\(",
+      "description": "Native port must not terminate the host application"
+    },
+    {
+      "id": "uninit_memory",
+      "pattern": "\\b(?:std::mem::zeroed|mem::zeroed)\\s*\\(",
+      "description": "Zero-initializing arbitrary types bypasses type validity"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "instruction-manual",
+  "effect": "Assembly instructions in projection",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/instruction-manual/STYLE.md",
+    "reviewed": "bounded excerpt of materials/rendering section"
+  },
+  "methods": [
+    "Use consistent dimensions and projected camera; group interlocking parts rather than blindly depth-sort",
+    "Reveal full part silhouettes before fill; avoid floating incomplete geometry; distinguish hands/tools"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "scaledStroke"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "isoPoint"
+    }
+  ],
+  "acceptance": "Check part identity, order, placement and projected overlap.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

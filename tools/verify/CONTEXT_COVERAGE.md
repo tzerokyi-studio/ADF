@@ -1,0 +1,11 @@
+# verify.context-coverage — judged final-context counts (experimental candidate)
+
+Use when an actual final assembled retrieval context must be checked against a finite, independently supplied evidence inventory and relevance labels. Unlike skill-parity (paired behavior verdicts) and metric-trial (a comparison decision over externally measured work), this atom calculates retrieval-specific observations; it does not decide promotion or judge answers.
+
+Python library [context_coverage.py](context_coverage.py): `context_coverage(required_by_topic, relevant, irrelevant, context)`. The caller supplies a nonempty mapping of topic names to nonempty lists of required chunk IDs; explicit disjoint relevant/irrelevant ID lists, with all required IDs relevant; and an ordered final context list of (chunk ID, source type) pairs. IDs are nonempty strings, unique within judgment lists. Duplicate delivered chunks are allowed, but their source types must agree. Bind stable chunk identity to the same exact contents, fixture revision and actual final model input; a partial/truncated chunk must not masquerade as its full gold chunk.
+
+Returns integer numerator/denominator pairs for unique delivered chunk precision (None if unjudged chunks occur or no chunks were delivered), required-evidence recall (union of required IDs), and per-topic recall; lists unjudged IDs and missing required IDs by topic, source-type counts of delivered slots and of unique chunks. Source-slot counts are not token counts, and duplicate chunks do not increase recall. Reject malformed or contradictory labels. Missing required IDs are relative to the declared fixture, not all possible evidence in the world.
+
+This is a bounded chunk-ID metric, not RAGAS faithfulness, semantic relevance grading, a retriever/reranker, full pipeline evaluation, provenance verification, tenant authorization or acceptance threshold. It does not establish that retrieved evidence supports the generated answer. No new dependency or universal scoring threshold.
+
+Reproduce: `python3 -m unittest discover -s tools/verify -p test_context_coverage.py -v`. See [receipt](../../experiments/061-ecc-macro-entry-distillation.md#second-pass--3740-knowledge-retrieval-and-learning).

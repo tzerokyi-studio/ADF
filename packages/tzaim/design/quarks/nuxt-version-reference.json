@@ -1,0 +1,16 @@
+{
+  "vue": {
+    "defineModel": "3.4+",
+    "onWatcherCleanup": "3.5+"
+  },
+  "nuxt": {
+    "compatibilityVersion": 4,
+    "source_async_enabled": "verify installed async-data API; source enabled option is not unconditional"
+  },
+  "nuxt_ui": {
+    "source_command_label_floor": "4.11.1",
+    "source_security_floor": "4.11.3",
+    "source_install_example": "4.12.0",
+    "meaning": "Historical source recommendations; check actual applicable advisories and installed supported version"
+  }
+}

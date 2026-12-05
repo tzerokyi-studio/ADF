@@ -1,0 +1,32 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "urban-sketch",
+  "effect": "Progressive ink and watercolor sketch",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/urban-sketch/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Store reveal time for strokes and wash regions in page coordinates",
+    "Separate irregular ink contours, layered pigment, reserves and traveling wet front; lower distant contrast"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "brushRibbon"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "inkOverprint"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "revealAmount"
+    }
+  ],
+  "acceptance": "Check ordered drawing and stable registration at zoom.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

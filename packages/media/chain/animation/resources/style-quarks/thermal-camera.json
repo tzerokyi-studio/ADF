@@ -1,0 +1,25 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "thermal-camera",
+  "effect": "Registered simulated temperature image",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/thermal-camera/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Separate visible-color render from scalar temperature field with same camera",
+    "Account for emissivity and reflected radiance; do not use an uncalibrated temperature blend as real measurement",
+    "Apply sensor blur/sampling/noise before false color and distinguish measured from simulated values"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "scalarColor"
+    }
+  ],
+  "acceptance": "Validate calibration/source or clearly label illustrative simulation.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

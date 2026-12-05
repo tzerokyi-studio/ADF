@@ -1,0 +1,66 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.animation-production",
+  "rules": [
+    {
+      "when": "authored_blender_previs_project_entry_needed",
+      "select": [
+        "media.animation.blender-project-entry"
+      ]
+    },
+    {
+      "when": "local_english_voice_needed",
+      "select": [
+        "media.speech.synthesize"
+      ]
+    },
+    {
+      "when": "local_english_word_observation_needed",
+      "select": [
+        "media.speech.recognize"
+      ]
+    },
+    {
+      "when": "accepted_graph_render_needed",
+      "select": [
+        "media.animation.graph-render"
+      ]
+    },
+    {
+      "when": "accepted_browser_scene_render_needed",
+      "select": [
+        "media.animation.scene-render"
+      ]
+    },
+    {
+      "when": "separate_approved_audio_mux_needed",
+      "select": [
+        "media.animation.audio-mux"
+      ]
+    },
+    {
+      "when": "actual_output_proof_needed",
+      "select": [
+        "preset.media-edit-proof"
+      ]
+    },
+    {
+      "when": "observed_comfy_api_graph_preflight_needed",
+      "select": [
+        "media.render.comfy-graph-check"
+      ]
+    },
+    {
+      "when": "observed_timed_clip_metadata_check_needed",
+      "select": [
+        "media.render.clip-metadata-check"
+      ]
+    },
+    {
+      "when": "accepted_cue_bed_automation_needed",
+      "select": [
+        "media.sound.automate-bed"
+      ]
+    }
+  ]
+}

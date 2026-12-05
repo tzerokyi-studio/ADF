@@ -1,0 +1,344 @@
+{
+  "schema": "rustify/ui-role-policy@1",
+  "authority": {
+    "repo": "tzerokyi-studio/SKILLS",
+    "revision": "83e238051534e77fd1fcbae9b3e1d9a0fcde94c7",
+    "paths": [
+      "skills/interface-design/SKILL.md",
+      "skills/ui-role-audit/SKILL.md",
+      "skills/rust-window-chrome/SKILL.md",
+      "skills/interface-design/references/egui.md",
+      "skills/interface-design/references/window-silhouette.md"
+    ]
+  },
+  "rules": [
+    {
+      "id": "UI001",
+      "role": "action",
+      "owner": "shared text/icon action",
+      "pattern": "\\b(?:egui::)?Button\\s*::\\s*new\\s*\\(|\\.\\s*(?:small_button|button)\\s*\\(",
+      "description": "Raw action constructor; route via the semantic component owner.",
+      "severity": "migration"
+    },
+    {
+      "id": "UI002",
+      "role": "field",
+      "owner": "shared native input",
+      "pattern": "\\b(?:egui::)?TextEdit\\s*::\\s*(?:singleline|multiline)\\s*\\(|\\.\\s*text_edit_(?:singleline|multiline)\\s*\\(",
+      "description": "Raw input bypasses shared field geometry and interaction.",
+      "severity": "migration"
+    },
+    {
+      "id": "UI003",
+      "role": "exclusive-choice",
+      "owner": "shared segmented selector",
+      "pattern": "\\.\\s*selectable_(?:label|value)\\s*\\(",
+      "description": "Classify selection as route navigation or exclusive mode; use appropriate shared owner.",
+      "severity": "migration"
+    },
+    {
+      "id": "UI004",
+      "role": "boolean",
+      "owner": "shared completion checkbox or preference switch",
+      "pattern": "\\.\\s*checkbox\\s*\\(|\\bCheckbox\\s*::\\s*new\\s*\\(",
+      "description": "Raw checkbox bypasses shared completion or multi-select geometry; preferences use the shared switch.",
+      "severity": "migration"
+    },
+    {
+      "id": "UI005",
+      "role": "shape",
+      "owner": "semantic shape tokens",
+      "pattern": "\\b(?:CornerRadius\\s*::\\s*same|corner_radius)\\s*\\(\\s*\\d",
+      "description": "Local radius literal; use the appropriate semantic shape token.",
+      "severity": "migration"
+    },
+    {
+      "id": "UI006",
+      "role": "palette",
+      "owner": "semantic palette",
+      "pattern": "\\bColor32\\s*::\\s*from_(?:rgb|rgba_unmultiplied|gray)\\s*\\(",
+      "description": "Local color constructor needs a semantic token or declared data-visualization exception.",
+      "severity": "migration"
+    },
+    {
+      "id": "UI007",
+      "role": "icon",
+      "owner": "Lucide SVG adapter",
+      "pattern": "(?:small_button|button|Button\\s*::\\s*new)\\s*\\(\\s*\"[×✕✖✓✔✎↻↑↓←→‹›◉○●☐☑≡＋−]\"",
+      "description": "Action represented by a font glyph rather than pinned Lucide artwork.",
+      "severity": "migration"
+    },
+    {
+      "id": "UI008",
+      "role": "icon",
+      "owner": "Lucide SVG adapter",
+      "pattern": "\\bfn\\s+(?:draw_tab_icon|draw_icon|paint_icon)\\s*\\(",
+      "description": "Review custom icon painter; known Lucide symbols must use actual SVG source.",
+      "severity": "review"
+    },
+    {
+      "id": "UI009",
+      "role": "scroll",
+      "owner": "reserved scroll lane",
+      "pattern": "\\bScrollArea\\s*::\\s*(?:vertical|horizontal|both)\\s*\\(",
+      "description": "Inventory scroll viewport; shared reserved lane and clipping must be proven.",
+      "severity": "review"
+    },
+    {
+      "id": "UI010",
+      "role": "region",
+      "owner": "flush workspace regions",
+      "pattern": "\\b(?:ui\\s*\\.\\s*columns|scope_builder|UiBuilder\\s*::\\s*new)\\s*\\(",
+      "description": "Inventory structural region vs content layout; geometry and painted pixels need runtime evidence.",
+      "severity": "review"
+    },
+    {
+      "id": "UI011",
+      "role": "tooltip",
+      "owner": "icon discoverability",
+      "pattern": "\\.\\s*on_hover_text\\s*\\(",
+      "description": "Review hover hint: familiar actions omit tooltip; data details may keep it.",
+      "severity": "review"
+    },
+    {
+      "id": "UI012",
+      "role": "typography",
+      "owner": "semantic text scale",
+      "pattern": "\\.\\s*size\\s*\\(\\s*\\d+(?:\\.\\d+)?\\s*\\)|\\bFontId\\s*::\\s*proportional\\s*\\(\\s*\\d",
+      "description": "Local type size; use hierarchy token or justify data-driven paint.",
+      "severity": "migration"
+    },
+    {
+      "id": "UI013",
+      "role": "shell",
+      "owner": "Tzaim window chrome",
+      "pattern": "ViewportCommand\\s*::\\s*(?:StartDrag|BeginResize|Minimized|Maximized)",
+      "description": "Inventory native chrome action; centralize OS gesture ownership.",
+      "severity": "review"
+    },
+    {
+      "id": "UI014",
+      "role": "spacing",
+      "owner": "semantic spacing scale",
+      "pattern": "\\.\\s*add_space\\s*\\(\\s*(?:[1-9]\\d*(?:\\.\\d+)?|0\\.\\d*[1-9]\\d*)\\s*\\)",
+      "description": "Nonzero literal content gap; use Tzaim semantic spacing or documented intrinsic geometry.",
+      "severity": "migration"
+    },
+    {
+      "id": "UI015",
+      "role": "inset",
+      "owner": "semantic content inset",
+      "pattern": "\\b(?:egui::)?Margin\\s*::\\s*(?:same|symmetric)\\s*\\(\\s*-?\\d",
+      "description": "Local margin literal; use semantic content inset. Zero/negative special geometry requires review.",
+      "severity": "migration"
+    },
+    {
+      "id": "UI016",
+      "role": "spacing-override",
+      "owner": "shared component geometry",
+      "pattern": "\\.\\s*spacing_mut\\s*\\(\\s*\\)\\s*\\.\\s*(?:item_spacing(?:\\.[xy])?|button_padding|interact_size(?:\\.[xy])?)\\s*=",
+      "description": "Inventory local spacing overrides; verify component intrinsic geometry and prevent screen-specific drift.",
+      "severity": "review"
+    },
+    {
+      "id": "UI017",
+      "role": "stroke",
+      "owner": "semantic stroke and outline",
+      "pattern": "\\bStroke\\s*::\\s*new\\s*\\(\\s*\\d",
+      "description": "Local stroke width: distinguish focus, data visualization, and optical component ownership.",
+      "severity": "review"
+    },
+    {
+      "id": "UI018",
+      "role": "style-override",
+      "owner": "shared theme and component states",
+      "pattern": "\\.\\s*(?:visuals_mut|style_mut)\\s*\\(",
+      "description": "Inventory local theme or widget-style mutation; avoid screen-specific state overrides.",
+      "severity": "review"
+    },
+    {
+      "id": "UI019",
+      "role": "surface",
+      "owner": "semantic surface and material",
+      "pattern": "\\bColor32\\s*::\\s*from_(?:black_alpha|white_alpha)\\s*\\(",
+      "description": "Review local alpha color as named material token or data-driven paint.",
+      "severity": "review"
+    },
+    {
+      "id": "UI020",
+      "role": "section-divider",
+      "owner": "semantic section spacing",
+      "pattern": "\\.\\s*separator\\s*\\(",
+      "description": "Review painted divider: content groups should normally use shared spacing, not a line between every row.",
+      "severity": "review"
+    },
+    {
+      "id": "UI021",
+      "role": "heading",
+      "owner": "semantic typography hierarchy",
+      "pattern": "\\.\\s*heading\\s*\\(",
+      "description": "Native default heading bypasses the host heading scale; use named page or section title roles.",
+      "severity": "migration"
+    },
+    {
+      "id": "UI022",
+      "role": "frame-inset",
+      "owner": "semantic content inset",
+      "pattern": "\\.\\s*inner_margin\\s*\\(\\s*-?\\d",
+      "description": "Raw frame inset bypasses the shared spacing role.",
+      "severity": "migration"
+    },
+    {
+      "id": "UI023",
+      "role": "numeric-control",
+      "owner": "shared numeric field or slider",
+      "pattern": "\\b(?:DragValue|Slider)\\s*::\\s*new\\s*\\(",
+      "description": "Raw numeric constructor bypasses shared typed numeric field or slider geometry; use shared owner and retain domain range.",
+      "severity": "migration"
+    },
+    {
+      "id": "UI024",
+      "role": "motion",
+      "owner": "shared motion policy",
+      "pattern": "\\.\\s*animate_(?:bool|value)_with_time\\s*\\(",
+      "description": "Review direct animation calls: motion belongs to shared components and must respect reduced-motion settings.",
+      "severity": "review"
+    },
+    {
+      "id": "UI025",
+      "role": "type-style-override",
+      "owner": "shared typography installation",
+      "pattern": "\\btext_styles\\s*\\.\\s*(?:insert|extend|clear)\\s*\\(",
+      "description": "Inventory native typography overrides; default and explicit text roles should use one shared scale.",
+      "severity": "review"
+    },
+    {
+      "id": "UI026",
+      "role": "redundant-display-title",
+      "owner": "content-first compact layout",
+      "pattern": "\\b(?:widgets|ui|patterns|templates)\\s*::\\s*(?:page_title|hero_title|tab_title)\\s*\\(|\\.\\s*size\\s*\\(\\s*(?:[\\w:]*text::DISPLAY|(?:2[0-9]|[3-9][0-9]|[1-9][0-9]{2,})(?:\\.\\d+)?)\\s*\\)",
+      "description": "Display-sized page/tab/chrome labels are not content. Remove repeated route titles; use compact contextual labels. Actual data values or artwork may be classified at exact owner sites.",
+      "severity": "migration"
+    },
+    {
+      "id": "UI027",
+      "role": "redundant-file-instruction",
+      "owner": "native file target",
+      "pattern": "(?i)(?:=>\\s*|\\.\\s*(?:label|heading)\\s*\\(\\s*)\"(?:[^\"\\n]*?(?:enter (?:a |the )?(?:local )?(?:file )?path|drop (?:a |the |one |exactly one )?(?:local )?file(?:s)? (?:here|to begin)|select (?:a |the )?(?:local )?file to begin|파일 경로를 입력|파일[^\"\\n]{0,30}(?:끌어\\s*(?:놓|다)|선택하세요|놓으세요))[^\"\\n]*)\"",
+      "description": "Do not narrate file selection/drop in a static label. Expose a real clickable native file target with direct drop and automatic inspection; keep actual errors and necessary safety information.",
+      "severity": "migration"
+    },
+    {
+      "id": "UI028",
+      "role": "instructional-copy",
+      "owner": "direct manipulation and concise state",
+      "pattern": "(?i)(?:=>\\s*|\\.\\s*label\\s*\\(\\s*)\"(?:please\\s+[^\"\\n]+|[^\"\\n]*(?:하세요|하십시오|해 주세요|해주세요)[.!]?|(?:click|press|choose|select|enter|drag)\\s+[^\"\\n]+[.!])\"",
+      "description": "Review sentence-like UI instructions; prefer discoverable controls, short noun/action labels, and concise state. Necessary warnings, validation failures and help content are not prohibited.",
+      "severity": "review"
+    },
+    {
+      "id": "UI029",
+      "role": "floating-elevation",
+      "owner": "shared elevation::shadow",
+      "pattern": "\\b(?:window_shadow|popup_shadow)\\s*=\\s*(?:egui::(?:epaint::)?)?Shadow::NONE\\b",
+      "description": "Do not disable global native floating window or popup elevation. Structural adjacency is flat, independent overlays use the elevation role.",
+      "severity": "migration"
+    },
+    {
+      "id": "UI030",
+      "role": "primary-navigation-placement",
+      "owner": "Tzaim right-edge primary navigation",
+      "pattern": "\\b(?:SidePanel|Panel)\\s*::\\s*left\\s*\\(\\s*\"(?:navigation|nav|primary[_-]?(?:nav|navigation|tabs)|(?:app|main)[_-]?(?:nav|navigation|tabs)|(?:test[_-])?navigation)\"\\s*\\)",
+      "description": "Primary vertical app routes must occupy the right edge. Left domain trees/inspectors are not forbidden. Use a semantic navigation ID and verify actual panel geometry.",
+      "severity": "migration"
+    },
+    {
+      "id": "UI031",
+      "role": "system-status",
+      "owner": "shared transient bottom status bar",
+      "pattern": "\\b(?:egui::)?Window\\s*::\\s*new\\s*\\(",
+      "description": "Review floating windows: passive system messages and completion notices must use the shared fading bottom status bar; only decisions, editing and urgent actionable alerts may remain modal. Verify no reserved footer or hit target.",
+      "severity": "review"
+    },
+    {
+      "id": "UI032",
+      "role": "redundant-route-title",
+      "owner": "icon navigation and content-first composition",
+      "pattern": "\\b(?:(?:Self|TaimuApp)\\s*::\\s*heading\\s*\\(|(?:page|tab|route)_heading\\s*\\(|(?:section_title|label)\\s*\\([^;\\n]{0,100}\\.t\\s*\\(\\s*tab\\.key\\s*\\(\\s*\\)\\s*\\))",
+      "description": "Do not repeat active tab names as page headings. Use icon navigation and recognizable content; genuine section labels require semantic ownership and a concrete necessity.",
+      "severity": "migration"
+    },
+    {
+      "id": "UI033",
+      "role": "label-necessity",
+      "owner": "content-first visual grammar",
+      "pattern": "\\b(?:section_title|empty_state)\\s*\\(|\\btext::(?:HEADING|SUBHEADING|DISPLAY)\\b",
+      "description": "Review visible labels: retain data, ambiguous controls, genuine section differentiation and accessibility; remove redundant tab labels, explanatory filler and oversize text that substitutes for recognizable UI. Numeric displays are not titles.",
+      "severity": "review"
+    },
+    {
+      "id": "UI034",
+      "role": "disclosure-motion-review",
+      "owner": "shared entrance/exit motion preset",
+      "pattern": "\\bif\\s+!?\\s*(?:self\\s*\\.\\s*)?(?:sidebar_(?:open|visible|collapsed)|panel_(?:open|visible|collapsed)|menu_open|collapsed|expanded)\\b",
+      "description": "Review conditional disclosure for both entrance and exit: use shared bounded motion with clipping, continuous reversal, stable hit targets, and explicit reduced-motion/performance snap. A source finding is a review obligation, not proof of missing animation.",
+      "severity": "review"
+    },
+    {
+      "id": "UI035",
+      "role": "scrollbar-safe-track",
+      "owner": "shared scroll area",
+      "pattern": "\\b(?:egui::)?ScrollArea\\s*::\\s*(?:vertical|horizontal|both|new)\\s*\\(",
+      "description": "Direct scroll construction must be owned by the shared scroll component or explicitly reviewed for independent native track bounds, rounded-corner clearance and full content viewport. Style alone is insufficient.",
+      "severity": "review"
+    },
+    {
+      "id": "UI036",
+      "role": "interactive-motion",
+      "owner": "shared action motion",
+      "pattern": "\\b(?:egui::)?Sense\\s*::\\s*(?:click|click_and_drag|drag)\\s*\\(",
+      "description": "Every interactive target needs a shared motion owner and evidence of reversible hover/press feedback; stable hit geometry and reduced-motion support. Audit raw targets including drag handles; static matches require review, not proof of behavior.",
+      "severity": "review"
+    },
+    {
+      "id": "UI037",
+      "role": "interaction-feedback",
+      "owner": "shared gesture surfaces",
+      "pattern": "\\b(?:Sense\\s*::\\s*drag\\s*\\(|(?:egui::epaint::)?Shadow\\s*\\{)",
+      "description": "Review drag hit exclusion, lifted ghost, shared elevation and finite rejection feedback; raw geometry alone cannot prove runtime behavior.",
+      "severity": "review"
+    },
+    {
+      "id": "UI038",
+      "role": "viewport",
+      "owner": "Tzaim rounded viewport",
+      "pattern": "\\b(?:yaw|azimuth)\\s*(?:\\+=|=\\s*\\(?\\s*(?:self\\.)?(?:yaw|azimuth)\\s*\\+)",
+      "description": "Review orbit sign and incremental deltas against grab-orbit fixture; actual projected movement requires native evidence.",
+      "severity": "review"
+    },
+    {
+      "id": "UI039",
+      "role": "capsule-rail",
+      "owner": "Tzaim progress::capsule / progress::paint and shared slider",
+      "pattern": "\\b(?:ProgressBar|Slider)\\s*::\\s*new\\s*\\(|\\bslider_rail_height\\s*=|\\b(?:rect_filled|rect_stroke|RectShape\\s*::\\s*filled)\\s*\\(\\s*(?:track|progress(?:_rect|_bar|_track|_fill)?|slider_(?:rail|track|fill)|bar_rect|fill_rect|filled_bar)\\b",
+      "description": "HARD: raw progress/slider constructors and named rail paints are forbidden in consumer code. Use Tzaim capsule progress/slider owner; no baseline or owner exemptions.",
+      "severity": "hard"
+    },
+    {
+      "id": "UI040",
+      "role": "settings-entry",
+      "owner": "chrome_controls::settings_button",
+      "pattern": "(?i)(?:\\.\\s*(?:menu_button|small_button|button|selectable_label|selectable_value|checkbox|radio|radio_value|toggle_value)\\s*\\(|\\b(?:[\\w:]+::)?(?:Button\\s*::\\s*new|action|glass_button|setting_switch|switch|setting_binary_toggle|setting_choice)\\s*\\()(?:\\s*(?:&\\s*(?:mut\\s+)?)?[\\w.:]+(?:\\s*\\.\\s*\\w+\\s*\\(\\s*\\))?\\s*,){0,5}\\s*(?:(?:[\\w:]+::)?(?:tr|t)\\s*\\(\\s*[^,;()]{1,80},\\s*)?(?:(?:egui::)?RichText\\s*::\\s*new\\s*\\(\\s*)?(?:r#*|)\"(?:settings|preferences|설정|환경\\s*설정)(?:\\s*[▾▼⌄])?\"#*",
+      "description": "T05a hard role: use the sole shared icon-only component; no text control or owner exception. Recognized literal callsites only; actual role/dispatch/render proof is separate.",
+      "severity": "hard"
+    },
+    {
+      "id": "UI041",
+      "role": "theme-switch",
+      "owner": "chrome_controls::theme_toggle",
+      "pattern": "(?i)(?:\\.\\s*(?:menu_button|small_button|button|selectable_label|selectable_value|checkbox|radio|radio_value|toggle_value)\\s*\\(|\\b(?:[\\w:]+::)?(?:Button\\s*::\\s*new|action|glass_button|setting_switch|switch|setting_binary_toggle|setting_choice)\\s*\\()(?:\\s*(?:&\\s*(?:mut\\s+)?)?[\\w.:]+(?:\\s*\\.\\s*\\w+\\s*\\(\\s*\\))?\\s*,){0,5}\\s*(?:(?:[\\w:]+::)?(?:tr|t)\\s*\\(\\s*[^,;()]{1,80},\\s*)?(?:(?:egui::)?RichText\\s*::\\s*new\\s*\\(\\s*)?(?:r#*|)\"(?:dark(?:\\s*(?:mode|theme))?|light(?:\\s*(?:mode|theme))?|theme|appearance|light\\s*[/↔]\\s*dark|dark\\s*[/↔]\\s*light|다크\\s*(?:모드|테마)?|라이트\\s*(?:모드|테마)?|어두운\\s*테마|밝은\\s*테마|테마\\s*(?:전환|변경)?|화면\\s*모드)(?:\\s*[▾▼⌄])?\"#*",
+      "description": "T05a hard role: use the sole shared icon-only component; no text control or owner exception. Recognized literal callsites only; actual role/dispatch/render proof is separate.",
+      "severity": "hard"
+    }
+  ]
+}

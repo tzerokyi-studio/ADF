@@ -1,0 +1,30 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.eureka",
+  "rules": [
+    {
+      "when": "repeated_failed_premise",
+      "select": [
+        "preset.premise-recovery"
+      ]
+    },
+    {
+      "when": "quantitative_gain_claim",
+      "select": [
+        "preset.measured-improvement"
+      ]
+    },
+    {
+      "when": "source_preservation_claim",
+      "select": [
+        "verify.skill-parity"
+      ]
+    },
+    {
+      "when": "authorized_reusable_capability_intake_needed",
+      "select": [
+        "preset.skill-taster"
+      ]
+    }
+  ]
+}

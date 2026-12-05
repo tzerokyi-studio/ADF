@@ -1,0 +1,22 @@
+# Distillation 013 — strict evidence input boundary (Skill Taster)
+
+Three source skills and one targeted reference slice read at immutable revisions:
+
+| Source | Effect / disposition |
+| --- | --- |
+| [Addy security and hardening](https://github.com/addyosmani/agent-skills/blob/e997ac5b9a74eab332d5e9793bb38a38c8cfdd74/skills/security-and-hardening/SKILL.md) (03e427de05f2780d7b4618542be9ed1c03ea84a9) | External evidence is untrusted input; abuse cases precede repair, cap input and avoid echoing untrusted data. Extract the demonstrated ambiguity in JSON decoding, not a new generic security platform. Authentication, authorization, dependency auditing, SSRF, privacy and other controls remain distinct and not implemented here. |
+| [Addy hardening patterns](https://github.com/addyosmani/agent-skills/blob/e997ac5b9a74eab332d5e9793bb38a38c8cfdd74/skills/security-and-hardening/references/hardening-patterns.md) (9449688ca4887e76ac7d2e0bd076b0a01bc1dd26), schema validation / destructive path / LLM output sections | Defensive parse before domain validation, distinguish well-formed input from authority. File authorization and destructive-path reconciliation remain pending. |
+| [Pstack type system discipline](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/principle-type-system-discipline/SKILL.md) (852aab0340246c0d0dfd59ea6be962ce40a31272) | Parse at boundary, retain existing authoritative domain contracts. No parallel schema or Python type framework. |
+| [Pstack boundary discipline](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/principle-boundary-discipline/SKILL.md) (95b2209ce7d15ddbca7c2bf6ef3626ffdc8d595e) | One shared JSON reader for three existing CLI owners, leave their decision functions unchanged. |
+
+No new atomic capability or preset: this is an internal common boundary fused into existing verify.rust-obligations, verify.scanner-report and verify.metric-trial. Six JSON file read sites changed (including approved CI contract and observation bundle, and scanner targets); no new CLI syntax, kernel instructions, registry or dependency. The 32 MiB per-file cap and 128-level post-decode nesting limit are explicit scoped design choices, not upstream mandates. See [contract](../tools/verify/EVIDENCE_JSON.md).
+
+## Actual RED, repair and GREEN
+
+Python 3.13.5, Git 2.47.3. Original sources matched base Git blobs: rust_gate.py d3b7c6ea2678aa07012dfae383bd1dc3bf240bac, report_gate.py 2d902767308ec27c3c942738afb64dadcc13f3e9, metric_trial.py 53d8c81d36912b86221e8e2ed4ce3b880ccf2c78. Actual CLI invocations in the four initial abuse-case tests all failed their expected rejection assertions (4/4 RED, 7.047 s): duplicate member overwriting FAIL with PASS, duplicate findings overwriting a critical finding with an empty list, duplicate measurement errors overwriting 1 with 0, and an ambiguous CI contract. These original fixtures could return successful decisions on ambiguous records.
+
+First repair rejected duplicate members and nonfinite values but still accepted a 2,000-level nested value in an ignored field (first GREEN attempt 5/6). Added an explicit post-parse depth check and reran. Final new suite 6/6 (13.293 s). Actual CLI tests include normal positive controls, ambiguous nested verdicts, scanner findings and metric errors, ambiguous CI contract and run bundle, invalid/nonfinite/overflow input, excessive nesting and malformed UTF-8. Direct parser tests include escaped duplicate keys, valid JSON with ordinary numbers/Unicode, trailing extra JSON and a byte limit exercised with an overridden test limit. All final ambiguous gate inputs return UNKNOWN (metric HOLD); parser errors don't echo the test key.
+
+Existing affected suites unchanged and rerun: test_rust_gate + test_github_job 19/19 (9.055 s), test_report_gate + test_metric_trial 14/14 (5.818 s). Total 39 test methods passed (6 new + 33 existing). Full unrelated regression suite, authentic external collection, arbitrary hostile resource-exhaustion resistance and token savings not tested.
+
+Exact tested blobs: evidence_json.py 2f1fbc3dcc03317f25d33c79f73ecb786bb73609, test_evidence_json.py 9b52d715efe2007ff63fa4b814bbc6f887fea055, rust_gate.py b1cdd7d6e452727a22b1b93d5ddbb46c9c6bcdc5, metric_trial.py a3ce60ae1f1ea7779dc7ab1cbfb649becfbfbc12, report_gate.py 3265f86048b28d20ded531d88fec2fc23729c91d. Candidate, bounded to these CLI readers. Other JSON consumers and in-process callers are unchanged.

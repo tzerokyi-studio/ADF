@@ -1,0 +1,498 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "ui-avalonia",
+  "entries": [
+    {
+      "id": "avalonia.typed-binding",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Compile typed XAML binding",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#typed-binding"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.namescope-binding",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve named binding target",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#namescope-binding"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.value-converter",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Convert bound display value",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#value-converter"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.aot-roots",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Preserve runtime-resolved types for AOT",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#aot-roots"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.state-selector",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Style native control state",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#state-selector"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.style-resource",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Load shared styles",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#style-resource"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.theme-variant",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Switch live theme resources",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#theme-variant"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.data-grid",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Construct tabular data control",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#data-grid"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.tree-view",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind hierarchical data",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#tree-view"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.native-menu",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Construct native application menu",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#native-menu"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.autocomplete",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Construct suggestion input",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#autocomplete"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.tab-view",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Construct tabbed content",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#tab-view"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.split-view",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Construct collapsible pane",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#split-view"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.flyout",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Construct contextual popup",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#flyout"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.accessible-name",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Expose accessible control identity",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#accessible-name"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.keyboard-focus",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Set keyboard navigation",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#keyboard-focus"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.key-binding",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind shortcut to canonical command",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#key-binding"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.property-notify",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Notify bound property change",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#property-notify"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.collection-notify",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Notify bound membership change",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#collection-notify"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.restore-selection",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Retain item selection by identity",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#restore-selection"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.platform-service",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve platform-specific implementation",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#platform-service"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.storage-path",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve portable writable path",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#storage-path"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.asset-uri",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve embedded Avalonia asset",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#asset-uri"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.file-picker",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Open owner file picker",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#file-picker"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.tray-icon",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Expose supported tray action",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#tray-icon"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.platform-variant",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Select platform-specific value",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#platform-variant"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.virtualized-list",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Realize only visible collection items",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#virtualized-list"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.bitmap-scaling",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Choose bitmap interpolation by content",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#bitmap-scaling"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.view-resolution",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve bound view",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#view-resolution"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.app-lifetime",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Initialize desktop host window",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#app-lifetime"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.service-lifetime",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind DI to host lifetime",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#service-lifetime"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.navigation-route",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Connect navigation to owner route",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#navigation-route"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.page-transition",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Animate page replacement",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#page-transition"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.property-animation",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Animate property",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#property-animation"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.ui-dispatch",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Marshal changes to UI thread",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#ui-dispatch"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.async-command",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Execute asynchronous command",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#async-command"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.window-chrome",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind custom native chrome",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#window-chrome"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.inspect-bindings",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Inspect actual visual tree/binding errors",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#inspect-bindings"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.headless-interaction",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Verify headless control interaction",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#headless-interaction"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.viewmodel-test",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Verify model/converter results",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#viewmodel-test"
+      },
+      "domain": "ui-avalonia"
+    },
+    {
+      "id": "avalonia.target-platform-test",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Verify target OS behavior",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/avalonia.md#target-platform-test"
+      },
+      "domain": "ui-avalonia"
+    }
+  ]
+}

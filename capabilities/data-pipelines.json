@@ -1,0 +1,190 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "data-pipelines",
+  "entries": [
+    {
+      "id": "preset.adaptive-data-monitor",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Reuse collection with incremental store-before-enrichment ordering and optional trusted review; no schedule/access grant.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/adaptive-data-monitor.md"
+      },
+      "route": {
+        "when": "declared_bounded_enrichment_batches_need_planning",
+        "select": [
+          "analyze.batch-plan"
+        ]
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        }
+      ],
+      "domain": "data-pipelines"
+    },
+    {
+      "id": "preset.collection-pipeline-proof",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Compose scoped repeated collection, optional enrichment and durable readback; scheduling separately authorized.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/collection-pipeline-proof.md"
+      },
+      "route": "presets/collection-pipeline-proof.json",
+      "quarks": [
+        "presets/collection-pipeline-proof.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        }
+      ],
+      "domain": "data-pipelines"
+    },
+    {
+      "id": "preset.data-movement-proof",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Reconcile bounded data work, manifest and destination; separate live tail and measured throughput.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/data-movement-proof.md"
+      },
+      "route": "presets/data-movement-proof.json",
+      "quarks": [
+        "presets/data-movement-proof.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only explicitly classified missing effects; remaining semantic, provider and authorization obligations stay at their owners"
+        }
+      ],
+      "domain": "data-pipelines"
+    },
+    {
+      "id": "preset.queue-delivery-proof",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Prove claim, resource-side acceptance, replay and acknowledgement boundaries; no dispatch grant.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/queue-delivery-proof.md"
+      },
+      "route": "presets/queue-delivery-proof.json",
+      "quarks": [
+        "presets/queue-delivery-proof.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        },
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/verify/effect_receipts.py",
+          "symbol": "assess",
+          "scope": "Compare independently fixed operation/payload identities with observed immutable receiver commit IDs; exact-one scoped proof, not dispatch, deduplication or retry authority"
+        }
+      ],
+      "domain": "data-pipelines"
+    },
+    {
+      "id": "preset.recommendation-pipeline",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Eligibility-aware top-K selection, context-bound scoring and independent serving evidence; no tracking grant.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/recommendation-pipeline.md"
+      },
+      "route": "presets/recommendation-pipeline.json",
+      "quarks": [
+        "presets/recommendation-pipeline.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        }
+      ],
+      "domain": "data-pipelines"
+    },
+    {
+      "id": "preset.score-isolation-proof",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Check candidate scoring invariance under companion and order changes; not joint scoring or a cache mandate.",
+      "entry": {
+        "label": "existing candidate",
+        "target": "presets/score-isolation-proof.md"
+      },
+      "route": "presets/score-isolation-proof.json",
+      "quarks": [
+        "presets/score-isolation-proof.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        }
+      ],
+      "domain": "data-pipelines"
+    },
+    {
+      "id": "preset.structured-extraction-proof",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Establish record coverage before selective extraction repair and source-linked verification.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/structured-extraction-proof.md"
+      },
+      "route": "presets/structured-extraction-proof.json",
+      "quarks": [
+        "presets/structured-extraction-proof.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only explicitly classified missing effects; remaining semantic, provider and authorization obligations stay at their owners"
+        }
+      ],
+      "domain": "data-pipelines"
+    }
+  ]
+}

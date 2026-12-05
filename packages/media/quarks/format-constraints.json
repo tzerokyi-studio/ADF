@@ -1,0 +1,144 @@
+{
+  "status": "reference-candidate",
+  "boundary": "On-demand source-linked domain facts and selected contract parameters; use existing decision, provider and proof owners. No separate genre preset or runtime. Partial entrypoint review, no parity claim.",
+  "records": {
+    "anime-animation-production": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/anime-animation-production/SKILL.md",
+      "subject": "pose exposure cadence per layer",
+      "data": "one/two/three-frame pose holds, foreground effects may run at different cadence from background/character; short impact frames are intentional, not frame interpolation defaults",
+      "consumer_boundary": "Check actual exposure grid and final motion readability; existing OPUSCAR cel-shading/optical finish and frame clock remain separate."
+    },
+    "audiobook-production": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/audiobook-production/SKILL.md",
+      "subject": "chapter and narration continuity",
+      "data": "chapter boundary, recurring voice settings, pronunciation glossary, retake identity; split long narration at semantic boundaries rather than arbitrary text length",
+      "consumer_boundary": "Compare final chapter order, missing/repeated lines and local retakes; verify actual distributor specs."
+    },
+    "avatar-spokesperson-production": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/avatar-spokesperson-production/SKILL.md",
+      "subject": "presentation and consent",
+      "data": "approved persona, eye-line, wardrobe, voice and disclosure; close-up mouth requires sync review",
+      "consumer_boundary": "Do not imply endorsement or copy a real person's identity without applicable permission."
+    },
+    "brand-launch-film-production": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/brand-launch-film-production/SKILL.md",
+      "subject": "launch proof inventory",
+      "data": "launch type, approved proposition, supporting product footage/screenshots/benchmark/quote, CTA and deliverable variant",
+      "consumer_boundary": "Check product truth before aesthetic or social cutdowns."
+    },
+    "cinematic-trailer-production": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/cinematic-trailer-production/SKILL.md",
+      "subject": "escalation shape",
+      "data": "identity/world → conflict or promise → acceleration → payoff/button; preserve source story and intended reveal",
+      "consumer_boundary": "Music, typography and pacing may vary; no fixed act timing."
+    },
+    "documentary-montage-production": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/documentary-montage-production/SKILL.md",
+      "subject": "source and claim binding",
+      "data": "claim→source→observed shot/time or explicitly labelled illustration; chronology versus causal claim",
+      "consumer_boundary": "No synthetic b-roll presented as archival evidence, no montage that changes testimony."
+    },
+    "ecommerce-product-imagery": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/ecommerce-product-imagery/SKILL.md",
+      "subject": "SKU truth",
+      "data": "variant, package revision, dimensions/material/color, included accessories, label art, product reference",
+      "consumer_boundary": "Separate truthful packshot from lifestyle illustration; compare actual product and exact text."
+    },
+    "educational-animation-production": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/educational-animation-production/SKILL.md",
+      "subject": "learning and misconception",
+      "data": "one observable learner outcome, prerequisites, mechanism, worked case, misconception/feedback; stable input/output positions and symbol meanings",
+      "consumer_boundary": "Verify factual labels and assessment answer, not merely a pretty render."
+    },
+    "explainer-video-production": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/explainer-video-production/SKILL.md",
+      "subject": "concept decomposition",
+      "data": "recognizable situation, model/mechanism, example/evidence, answer; analogy must preserve relevant correspondence and state where it breaks",
+      "consumer_boundary": "Use existing graph/diagram and narrative owners."
+    },
+    "fashion-campaign-production": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/fashion-campaign-production/SKILL.md",
+      "subject": "garment truth",
+      "data": "SKU, silhouette, seams, fit, fiber/finish, colorway, drape, body/retouch boundaries",
+      "consumer_boundary": "Compare garment construction and approved depiction; don't invent sustainability or performance claims."
+    },
+    "food-beverage-content-production": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/food-beverage-content-production/SKILL.md",
+      "subject": "food styling truth",
+      "data": "ingredients, actual portion/product/packaging, preparation and claim evidence; temperature/moisture/texture from approved art direction",
+      "consumer_boundary": "Visual styling must not imply unsupported health effects or product size."
+    },
+    "game-trailer-production": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/game-trailer-production/SKILL.md",
+      "subject": "gameplay provenance",
+      "data": "build/version/platform, actual playable verbs and camera/HUD mode, capture and known bugs; cinematic versus gameplay labels",
+      "consumer_boundary": "Do not present synthetic/cinematic shots as gameplay proof."
+    },
+    "immersive-spatial-video-production": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/immersive-spatial-video-production/SKILL.md",
+      "subject": "spatial deliverable",
+      "data": "mono360/stereo180/spatial stereoscopic projection, eye order, stereo depth, seam/nadir, spatial audio channel convention",
+      "consumer_boundary": "Check actual target device, horizon comfort, eye alignment and metadata, not flat monitor only."
+    },
+    "livestream-event-production": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/livestream-event-production/SKILL.md",
+      "subject": "program continuity",
+      "data": "run-of-show, program/clean feed, ISO recordings, switch/audio/graphics/captions, fallback transport and comms",
+      "consumer_boundary": "Use provider-native switcher/encoder and independent local recording; actual go/no-go and recovery evidence."
+    },
+    "music-video-production": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/music-video-production/SKILL.md",
+      "subject": "song structure",
+      "data": "song map: verse/chorus/bridge/instrumental, actual tempo/beat anchors, performance/choreo and lyric rights",
+      "consumer_boundary": "Preserve locked song timing; verify actual mouth playback and lyric visibility."
+    },
+    "podcast-production": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/podcast-production/SKILL.md",
+      "subject": "episode audio-first contract",
+      "data": "speaker roles, structure, pronunciation and voice continuity, actual chapter/transcript/RSS metadata",
+      "consumer_boundary": "Check editorial meaning, missing/repeated phrases, full delivered audio; disclosure for synthetic performance."
+    },
+    "product-ad-production": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/product-ad-production/SKILL.md",
+      "subject": "evidence-centred proposition",
+      "data": "proof, outcome, CTA and approved claim wording; variant changes one actual creative hypothesis",
+      "consumer_boundary": "Test demonstration against supported limits and CTA destination; no unsupported performance metric."
+    },
+    "real-estate-content-production": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/real-estate-content-production/SKILL.md",
+      "subject": "property state truth",
+      "data": "original condition/fixtures/measurements, virtually staged vs renovation concept, privacy and exact listing references",
+      "consumer_boundary": "Do not change permanent property features or imply unsupported location claims."
+    },
+    "saas-product-demo-production": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/saas-product-demo-production/SKILL.md",
+      "subject": "demo environment",
+      "data": "tenant/reset procedure, permission scope, mock fixture data, actual UI state and supported claims",
+      "consumer_boundary": "Show proof of intended flow, not generated imitation of unverified functionality."
+    },
+    "screen-demo-production": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/screen-demo-production/SKILL.md",
+      "subject": "capture truth mode",
+      "data": "actual browser/window capture versus fixture-validated synthetic terminal/UI; source transcript and deterministic reset",
+      "consumer_boundary": "Protect traces/HAR/credentials, preserve real action order, validate output independently."
+    },
+    "social-short-production": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/social-short-production/SKILL.md",
+      "subject": "self-contained short",
+      "data": "opening promise, minimum context, payoff/proof, platform overlay occlusion and actual aspect-specific rendition",
+      "consumer_boundary": "Use actual retention evidence if optimizing; don't invent hook timing universal rule."
+    },
+    "talking-head-podcast-recut": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/talking-head-podcast-recut/SKILL.md",
+      "subject": "context preservation",
+      "data": "source-time mapping, complete claim and context, authentic reaction, meaning-preserving cutaway",
+      "consumer_boundary": "Do not use music, reaction or caption to fabricate agreement or change chronology."
+    },
+    "ugc-ad-production": {
+      "source": "https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/ugc-ad-production/SKILL.md",
+      "subject": "testimonial provenance",
+      "data": "real talent/release, actual experience and material-connection disclosure, objective claim evidence vs opinion",
+      "consumer_boundary": "Synthetic presenter cannot be represented as real customer; variant offer and landing page truth."
+    }
+  }
+}

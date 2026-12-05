@@ -1,0 +1,9 @@
+# Shared native file drop — initial KDE adapter
+
+Source reference: prior desktop app reference src/app.rs and Cargo.toml (X11-only eframe). The network application frontend-handoff branch has no file-drop handler in app.rs; do not conflate packet drops with desktop DnD.
+
+`tzaim-window::file_drop::FileDrop` consumes OS paths once per UI frame; application owns filtering, placement, file operations and visual feedback. Default feature uses egui/winit native events (X11/Windows). Optional Linux `wayland-drop` adds a KDE-only compatibility receiver over a borrowed live native surface, for winit 0.30.13, via already-used wayland-client 0.31.15. No XWayland forced mode, external fork or subprocess. Receive text/uri-list with Copy only, bounded asynchronous reader, reject remote schemes/hosts, preserve Unix filename bytes, never mutate files or take clipboard ownership.
+
+Lifetime: unsafe attach after the host creates the native window; detach before window destruction/host transfer, poll on UI thread. Foreign queue must be dispatched; 75ms repaint while active is the initial tradeoff; real idle CPU and compositor behavior remain to be measured. Other compositors are intentionally disabled to avoid second-device clipboard conflict documented in rust-windowing/winit#4729 and emilk/egui#8657. Replace compatibility receiver with the upstream single-device path when released. No outgoing file drag yet.
+
+Acceptance: native X11, KDE Wayland Dolphin file/folder drops, non-ASCII names, multiple files, unsupported paths, rapid enter/leave/drop, blank and occupied windows, clipboard copy/paste before and after drop, host teardown. Native test example: cargo run -p tzaim-window --features glow,wayland-drop --example window. CI and real desktop acceptance are distinct; no desktop success claimed yet.

@@ -1,0 +1,126 @@
+{
+  "schema": "rustify/numeric-snapshot@1",
+  "role": "original",
+  "capture_method": "authored_fixture",
+  "source_ref": "fixtures/translate/project-numeric-signed-zero/state.ts",
+  "corpus_id": "r3.15-signed-zero-authored",
+  "cases": [
+    {
+      "id": "negative",
+      "symbol": "readNegative",
+      "input_id": "no-args",
+      "outcome": {
+        "kind": "number",
+        "bits": "0x8000000000000000"
+      }
+    },
+    {
+      "id": "preserved",
+      "symbol": "readPreserved",
+      "input_id": "no-args",
+      "outcome": {
+        "kind": "number",
+        "bits": "0x8000000000000000"
+      }
+    },
+    {
+      "id": "positive-again",
+      "symbol": "readPositiveAgain",
+      "input_id": "no-args",
+      "outcome": {
+        "kind": "number",
+        "bits": "0x0000000000000000"
+      }
+    },
+    {
+      "id": "from-cell",
+      "symbol": "readFromCell",
+      "input_id": "no-args",
+      "outcome": {
+        "kind": "number",
+        "bits": "0x8000000000000000"
+      }
+    },
+    {
+      "id": "negative-infinity",
+      "symbol": "readNegativeInfinity",
+      "input_id": "no-args",
+      "outcome": {
+        "kind": "number",
+        "bits": "0xfff0000000000000"
+      }
+    },
+    {
+      "id": "positive-infinity",
+      "symbol": "readPositiveInfinity",
+      "input_id": "no-args",
+      "outcome": {
+        "kind": "number",
+        "bits": "0x7ff0000000000000"
+      }
+    },
+    {
+      "id": "smallest",
+      "symbol": "readSmallest",
+      "input_id": "no-args",
+      "outcome": {
+        "kind": "number",
+        "bits": "0x0000000000000001"
+      }
+    },
+    {
+      "id": "negative-smallest",
+      "symbol": "readNegativeSmallest",
+      "input_id": "no-args",
+      "outcome": {
+        "kind": "number",
+        "bits": "0x8000000000000001"
+      }
+    },
+    {
+      "id": "multiply-negative-zero",
+      "symbol": "readNegativeByMultiply",
+      "input_id": "no-args",
+      "outcome": {
+        "kind": "number",
+        "bits": "0x8000000000000000"
+      }
+    },
+    {
+      "id": "cancelled",
+      "symbol": "readCancelled",
+      "input_id": "no-args",
+      "outcome": {
+        "kind": "number",
+        "bits": "0x0000000000000000"
+      }
+    },
+    {
+      "id": "reset",
+      "symbol": "reset",
+      "input_id": "no-args",
+      "outcome": {
+        "kind": "number",
+        "bits": "0x8000000000000000"
+      }
+    },
+    {
+      "id": "add-zero",
+      "symbol": "addSignedZero",
+      "input_id": "no-args",
+      "outcome": {
+        "kind": "number",
+        "bits": "0x8000000000000000"
+      }
+    },
+    {
+      "id": "subtract-zero",
+      "symbol": "subtractSignedZero",
+      "input_id": "no-args",
+      "outcome": {
+        "kind": "number",
+        "bits": "0x0000000000000000"
+      }
+    }
+  ]
+}

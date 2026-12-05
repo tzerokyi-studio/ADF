@@ -1,0 +1,654 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "media",
+  "entries": [
+    {
+      "id": "media.timebase.animation-clock",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Exact finite sampled-animation lookup by output frame, rate and end policy; no IO.",
+      "entry": {
+        "label": "Media candidate",
+        "target": "packages/media/README.md#mediatimebaseanimation-clock-analyze--金"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/animation.py",
+          "symbol": "AnimationClock.from_durations",
+          "scope": "Construct clock from exact measured positive durations"
+        },
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/animation.py",
+          "symbol": "AnimationClock.sample",
+          "scope": "Sample an already validated clock at exact frame/rate/end policy"
+        }
+      ],
+      "domain": "media"
+    },
+    {
+      "id": "media.timebase.keep-plan",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Immutable exact source/output frame and audio-sample intervals for bounded aligned CFR cuts; no IO.",
+      "entry": {
+        "label": "Media candidate",
+        "target": "packages/media/README.md#mediatimebasekeep-plan-analyze--金"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/timebase.py",
+          "symbol": "keep_plan",
+          "scope": "Exact aligned zero-origin CFR keep plan using positive integer/ratio text and ordered lists of integer half-open intervals; no media IO"
+        }
+      ],
+      "domain": "media"
+    },
+    {
+      "id": "media.timebase.project-interval",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Split and project an exact timed event through a trusted keep-plan; no text/render IO.",
+      "entry": {
+        "label": "Media candidate",
+        "target": "packages/media/README.md#mediatimebaseproject-interval-analyze--金"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/retime.py",
+          "symbol": "project_interval",
+          "scope": "Project interval through trusted immutable keep plan"
+        }
+      ],
+      "domain": "media"
+    },
+    {
+      "id": "preset.media-distribution",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Channel-specific media preparation and authorized per-target delivery/reconciliation; no publication grant.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/media-distribution.md"
+      },
+      "route": "presets/media-distribution.json",
+      "quarks": [
+        "presets/media-distribution.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        }
+      ],
+      "domain": "media"
+    },
+    {
+      "id": "preset.media-edit-proof",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Compose measured media, exact mapping, selected provider transform and output proof where needed.",
+      "entry": {
+        "label": "recipe",
+        "target": "presets/media-edit-proof.md"
+      },
+      "route": "presets/media-edit-proof.json",
+      "quarks": [
+        "presets/media-edit-proof.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select only explicit classified domain effect needs; input binding, owner proof and provider execution remain separate"
+        }
+      ],
+      "domain": "media"
+    },
+    {
+      "id": "preset.reference-style-edit",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Scoped reference measurement reuse, target edit and decoded comparison; optional separately authorized generation.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/reference-style-edit.md"
+      },
+      "route": "presets/reference-style-edit.json",
+      "quarks": [
+        "presets/reference-style-edit.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        }
+      ],
+      "domain": "media"
+    },
+    {
+      "id": "media.animation.audio-mux",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Mux an accepted exact-duration PCM mix to a 30fps picture while checking preserved picture packets and decode.",
+      "entry": {
+        "label": "Media candidate",
+        "target": "packages/media/README.md#accepted-animation-job-owners"
+      },
+      "implementation": {
+        "label": "existing implementation",
+        "target": "packages/media/chain/animation/mux.py"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/chain/animation/mux.py",
+          "symbol": "mux",
+          "scope": "Existing picture, PCM16 mix, fresh output and exact frame count; no inferred mix or retime"
+        }
+      ],
+      "domain": "media"
+    },
+    {
+      "id": "media.animation.graph-render",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Render accepted graph data using the existing Pillow scene and exact 30fps output proof.",
+      "entry": {
+        "label": "Media candidate",
+        "target": "packages/media/README.md#accepted-animation-job-owners"
+      },
+      "implementation": {
+        "label": "existing implementation",
+        "target": "packages/media/chain/graph/render.py"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/chain/graph/render.py",
+          "symbol": "render",
+          "scope": "Accepted graph spec, fresh output directory, approved font paths; no upstream skill"
+        }
+      ],
+      "domain": "media"
+    },
+    {
+      "id": "media.animation.scene-render",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Render a selected compact scene or trusted authored cartoon shots using an explicit job and approved local browser dependencies.",
+      "entry": {
+        "label": "Media candidate",
+        "target": "packages/media/README.md#accepted-animation-job-owners"
+      },
+      "implementation": {
+        "label": "existing implementation",
+        "target": "packages/media/chain/animation/batch.cjs"
+      },
+      "domain": "media"
+    },
+    {
+      "id": "media.speech.recognize",
+      "roles": [
+        "Explore"
+      ],
+      "effect": "Observe transcript and word-start candidates using local Parakeet; not accepted word ends.",
+      "entry": {
+        "label": "Media candidate",
+        "target": "packages/media/README.md#optional-local-speech-providers-candidate"
+      },
+      "implementation": {
+        "label": "existing implementation",
+        "target": "packages/media/speech/local.py"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/speech/local.py",
+          "symbol": "recognize",
+          "scope": "Authorized local English audio and provisioned recognition environment"
+        }
+      ],
+      "domain": "media"
+    },
+    {
+      "id": "media.speech.synthesize",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Produce local English speech WAV from approved text using the provisioned Kokoro model.",
+      "entry": {
+        "label": "Media candidate",
+        "target": "packages/media/README.md#optional-local-speech-providers-candidate"
+      },
+      "implementation": {
+        "label": "existing implementation",
+        "target": "packages/media/speech/local.py"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/speech/local.py",
+          "symbol": "synthesize",
+          "scope": "Approved English text and local model environment; no automatic installation"
+        }
+      ],
+      "domain": "media"
+    },
+    {
+      "id": "preset.animation-production",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Create an animated scene or narrated explainer from accepted data or a new topic; compose scene authoring, narration and actual render proof.",
+      "entry": {
+        "label": "experimental candidate",
+        "target": "presets/animation-production.md"
+      },
+      "route": "presets/animation-production.json",
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing media effects; actual authoring, dependencies, input binding and authority remain at their owners"
+        }
+      ],
+      "domain": "media",
+      "quarks": [
+        "presets/animation-production.json"
+      ]
+    },
+    {
+      "id": "media.frame.observe-selected",
+      "roles": [
+        "Explore"
+      ],
+      "effect": "Observe selected decoded video frames, timestamps and source identity through the existing local provider.",
+      "entry": {
+        "label": "Media candidate",
+        "target": "packages/media/README.md#media-frame-observe-selected"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/frame_observation.py",
+          "symbol": "sample_frames",
+          "scope": "Authorized local source, selected indices or bounded sample count; no inferred profile"
+        }
+      ],
+      "domain": "media"
+    },
+    {
+      "id": "media.color.measure",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Measure normalized RGB color distribution, shape and optional region; no inferred camera profile or creative target.",
+      "entry": {
+        "label": "Media candidate",
+        "target": "packages/media/README.md#media-color-measure"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/color_grade_fit.py",
+          "symbol": "measure",
+          "scope": "Observed normalized RGB samples"
+        },
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/color_grade_fit.py",
+          "symbol": "footage_shape",
+          "scope": "Observed samples; declared profile remains separate"
+        },
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/color_grade_io.py",
+          "symbol": "region_stats",
+          "scope": "Observed raster geometry and half-open region"
+        }
+      ],
+      "domain": "media"
+    },
+    {
+      "id": "media.color.fit",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Fit an improving candidate color correction against approved targets or corresponding reference, with variability and guard conditions.",
+      "entry": {
+        "label": "Media candidate",
+        "target": "packages/media/README.md#media-color-fit"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/color_grade_fit.py",
+          "symbol": "fit_frames",
+          "scope": "Approved common display space and explicit targets, variability and guard policy"
+        },
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/color_grade_fit.py",
+          "symbol": "match_frames",
+          "scope": "Authorized reference and source observations with common declared space"
+        },
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/color_grade.py",
+          "symbol": "fit_patch_match",
+          "scope": "Corresponding source/reference patches and linear-gain guard policy"
+        }
+      ],
+      "domain": "media",
+      "quarks": [
+        "packages/media/color_grade_presets.json"
+      ]
+    },
+    {
+      "id": "media.color.prepare-look",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Compose an approved ordered grade or authorized conversion plus grade into one identity-bound immutable LUT.",
+      "entry": {
+        "label": "Media candidate",
+        "target": "packages/media/README.md#media-color-prepare-look"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/color_grade_io.py",
+          "symbol": "prepare_look",
+          "scope": "Approved chain, declared input/output profile, optional authorized conversion LUT; returns PreparedLook"
+        }
+      ],
+      "domain": "media",
+      "quarks": [
+        "packages/media/color_grade_presets.json"
+      ]
+    },
+    {
+      "id": "media.color.export-look",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Persist an already prepared LUT at a fresh authorized output path.",
+      "entry": {
+        "label": "Media candidate",
+        "target": "packages/media/README.md#media-color-consume-look"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/color_grade_io.py",
+          "symbol": "export_look",
+          "scope": "Trusted PreparedLook and fresh destination; returns path and digest"
+        }
+      ],
+      "domain": "media"
+    },
+    {
+      "id": "media.color.render-look-preview",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Render a preview frame from an already prepared LUT using local FFmpeg and return output identity.",
+      "entry": {
+        "label": "Media candidate",
+        "target": "packages/media/README.md#media-color-consume-look"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/color_grade_io.py",
+          "symbol": "render_look",
+          "scope": "Trusted PreparedLook, authorized source and new preview destination; decoded acceptance separate"
+        }
+      ],
+      "domain": "media"
+    },
+    {
+      "id": "media.sound.contact-start",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Resolve an observed asset contact to a whole-asset placement on an exact output sample grid.",
+      "entry": {
+        "label": "Media candidate",
+        "target": "packages/media/README.md#sound-craft-domain-resources-and-exact-cue-effects-candidates"
+      },
+      "implementation": {
+        "label": "existing implementation",
+        "target": "packages/media/sound_edit.py"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/sound_edit.py",
+          "symbol": "contact_start",
+          "scope": "Accepted target, observed onset and exact asset/output extents; no audio IO"
+        }
+      ],
+      "domain": "media",
+      "quarks": [
+        "packages/media/quarks/foley.json"
+      ]
+    },
+    {
+      "id": "media.sound.cue-ducks",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Map accepted cue intents to immutable sample-addressed attenuation windows and unresolved cues.",
+      "entry": {
+        "label": "Media candidate",
+        "target": "packages/media/README.md#sound-craft-domain-resources-and-exact-cue-effects-candidates"
+      },
+      "implementation": {
+        "label": "existing implementation",
+        "target": "packages/media/sound_edit.py"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/sound_edit.py",
+          "symbol": "cue_ducks",
+          "scope": "Exact output sample clock and explicit policy; no inferred intent"
+        }
+      ],
+      "domain": "media",
+      "quarks": [
+        "packages/media/quarks/score-direction.json"
+      ]
+    },
+    {
+      "id": "media.sound.apply-ducks",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Apply accepted sample-addressed attenuation windows to an approved normalized PCM channel without limiting or mixing.",
+      "entry": {
+        "label": "Media candidate",
+        "target": "packages/media/README.md#sound-craft-domain-resources-and-exact-cue-effects-candidates"
+      },
+      "implementation": {
+        "label": "existing implementation",
+        "target": "packages/media/sound_edit.py"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/sound_edit.py",
+          "symbol": "apply_ducks",
+          "scope": "Approved normalized finite PCM channel and immutable Duck tuple"
+        }
+      ],
+      "domain": "media"
+    },
+    {
+      "id": "media.sound.automate-bed",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Compose cue-window planning and PCM attenuation; block unresolved cue policies without modifying source.",
+      "entry": {
+        "label": "Media candidate",
+        "target": "packages/media/README.md#sound-craft-domain-resources-and-exact-cue-effects-candidates"
+      },
+      "implementation": {
+        "label": "existing implementation",
+        "target": "packages/media/sound_edit.py"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/sound_edit.py",
+          "symbol": "automate_bed",
+          "scope": "Accepted PCM, cues, rate and intent policies; typed window handoff"
+        }
+      ],
+      "domain": "media",
+      "quarks": [
+        "packages/media/quarks/score-direction.json"
+      ]
+    },
+    {
+      "id": "media.caption.cue-check",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Check parsed caption extent, order, overlap policy and reading-load warnings on accepted visible lines.",
+      "entry": {
+        "label": "Media candidate",
+        "target": "packages/media/README.md#sound-craft-domain-resources-and-exact-cue-effects-candidates"
+      },
+      "implementation": {
+        "label": "existing implementation",
+        "target": "packages/media/caption_qc.py"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/caption_qc.py",
+          "symbol": "check_cues",
+          "scope": "Accepted parsed cues, exact millisecond duration and explicit reading limits"
+        }
+      ],
+      "domain": "media"
+    },
+    {
+      "id": "media.render.comfy-graph-check",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Check observed ComfyUI API prompt nodes, typed links, output indexes and graph cycles against independently bound class contracts.",
+      "entry": {
+        "label": "Media candidate",
+        "target": "packages/media/README.md#renderer-contract-preflights-candidates"
+      },
+      "implementation": {
+        "label": "existing implementation",
+        "target": "packages/media/render_preflight.py"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/render_preflight.py",
+          "symbol": "comfy_api_graph",
+          "scope": "Approved API graph and observed class input/output contracts; no execution or schema discovery"
+        }
+      ],
+      "domain": "media",
+      "quarks": [
+        "packages/media/quarks/runtime-contracts.json"
+      ]
+    },
+    {
+      "id": "media.render.clip-metadata-check",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Check accepted timed clip metadata against one exact frame grid and composition extent.",
+      "entry": {
+        "label": "Media candidate",
+        "target": "packages/media/README.md#renderer-contract-preflights-candidates"
+      },
+      "implementation": {
+        "label": "existing implementation",
+        "target": "packages/media/render_preflight.py"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "packages/media/render_preflight.py",
+          "symbol": "exact_clip_metadata",
+          "scope": "Observed parsed clip records, rational FPS and total frames; no DOM/render proof"
+        }
+      ],
+      "domain": "media",
+      "quarks": [
+        "packages/media/quarks/runtime-contracts.json"
+      ]
+    },
+    {
+      "id": "media.animation.blender-project-entry",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Before authored Blender previs/storyboard modeling or rendering, resolve canonical editable project, shared asset ownership, independent scenes, protected approvals and bounded latest-video output policy; block expensive render until shot-specific camera-to-subject occlusion/framing preflight passes after any correction.",
+      "entry": {
+        "label": "Media candidate authoring gate",
+        "target": "packages/media/README.md#blender-previs-project-entry-gate-candidate"
+      },
+      "domain": "media"
+    }
+  ]
+}

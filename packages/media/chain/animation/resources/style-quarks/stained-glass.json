@@ -1,0 +1,28 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "stained-glass",
+  "effect": "Transmitted colored light",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/stained-glass/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Use glass color/transmission masks and separate opaque lead structure; add directional colored illumination",
+    "Maintain chroma under exposure mapping until deliberate highlight shoulder; project transmitted color to nearby surfaces"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "inkOverprint"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "exposureShoulder"
+    }
+  ],
+  "acceptance": "Check lead occlusion, colored spill and stable pane grain.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

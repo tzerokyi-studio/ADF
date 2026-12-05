@@ -1,0 +1,6 @@
+{
+  "compact_label": "flex min-w-0 items-center gap-2; label min-w-0 whitespace-nowrap truncate; controls shrink-0",
+  "long_token": "min-w-0 wrap-anywhere",
+  "collection": "flex flex-wrap gap-2",
+  "heading": "max-w-xl text-balance"
+}

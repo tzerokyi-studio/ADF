@@ -1,0 +1,24 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "gilded-illumination",
+  "effect": "Selective gold leaf reflection",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/gilded-illumination/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Build each leaf square with fixed variation and seams; separate pigment and metal masks",
+    "Animate lighting on metal alone and cap highlight strength to keep surface detail"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "exposureShoulder"
+    }
+  ],
+  "acceptance": "Check pigment stays matte while gold changes under light.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

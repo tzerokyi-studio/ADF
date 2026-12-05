@@ -1,0 +1,28 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "hologram-hud",
+  "effect": "Depth-faded technical wireframe",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/hologram-hud/STYLE.md",
+    "reviewed": "bounded excerpt of materials/rendering section"
+  },
+  "methods": [
+    "Use connected actual geometry, depth-scaled line brightness and separate scan highlight",
+    "Use grazing-angle face glow and layered telemetry; reserve readable dark text regions"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "fresnelWeight"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "scanEnvelope"
+    }
+  ],
+  "acceptance": "Check connected geometry and truthful telemetry.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

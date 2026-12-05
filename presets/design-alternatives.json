@@ -1,0 +1,30 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.design-alternatives",
+  "rules": [
+    {
+      "when": "external_alternative_evidence_missing",
+      "select": [
+        "preset.discovery-research"
+      ]
+    },
+    {
+      "when": "quantitative_comparison_claim",
+      "select": [
+        "preset.measured-improvement"
+      ]
+    },
+    {
+      "when": "scope_alignment_needed",
+      "select": [
+        "preset.spec-scope"
+      ]
+    },
+    {
+      "when": "documentation_alignment_needed",
+      "select": [
+        "preset.documentation-reconcile"
+      ]
+    }
+  ]
+}

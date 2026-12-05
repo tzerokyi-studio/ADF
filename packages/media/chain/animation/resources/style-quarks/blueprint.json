@@ -1,0 +1,24 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "blueprint",
+  "effect": "Cyanotype engineering drawing",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/blueprint/STYLE.md",
+    "reviewed": "bounded excerpt of materials/rendering section"
+  },
+  "methods": [
+    "Use sheet-anchored paper texture and distinct outline/detail/hidden/centerline strokes",
+    "Draw opaque paper fill before contours; section hatching and shadows share geometry"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "scaledStroke"
+    }
+  ],
+  "acceptance": "Check line hierarchy, dash convention and occlusion.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

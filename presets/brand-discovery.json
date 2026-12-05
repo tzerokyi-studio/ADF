@@ -1,0 +1,30 @@
+{
+  "schema": "adf/conditional-route@1",
+  "owner": "preset.brand-discovery",
+  "rules": [
+    {
+      "when": "interview_state_missing",
+      "select": [
+        "preset.context-handoff"
+      ]
+    },
+    {
+      "when": "consequential_owner_decision_missing",
+      "select": [
+        "preset.intent-clarification"
+      ]
+    },
+    {
+      "when": "source_voice_observation_missing",
+      "select": [
+        "preset.source-voice-adaptation"
+      ]
+    },
+    {
+      "when": "continuity_checkpoint_needed",
+      "select": [
+        "preset.context-handoff"
+      ]
+    }
+  ]
+}

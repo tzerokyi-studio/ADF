@@ -1,0 +1,28 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "pop-art",
+  "effect": "Layered color dots and key outline",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/pop-art/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Keep independently printable density plates, a solid key layer and optional spot colors",
+    "Distinguish overprint and knockout; use inverse camera mapping to fix dot pattern to page, fade unresolved cells into tone"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "halftoneDot"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "inkOverprint"
+    }
+  ],
+  "acceptance": "Check print registration, density and distant anti-moiré treatment.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

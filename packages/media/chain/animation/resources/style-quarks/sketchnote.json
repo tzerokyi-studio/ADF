@@ -1,0 +1,28 @@
+{
+  "schema": "media.style-recipe.candidate.v1",
+  "id": "sketchnote",
+  "effect": "Notebook drawing and lettering",
+  "source": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "path": "styles/sketchnote/STYLE.md",
+    "reviewed": "materials/rendering section only"
+  },
+  "methods": [
+    "Reveal fineliner paths in sequence, then clipped broad marker hatches and consistent offset shading",
+    "Use paper-filled occluding shapes and genuine glyph centerline data rather than a whole-word wipe"
+  ],
+  "available_helpers": [
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "brushRibbon"
+    },
+    {
+      "path": "../style-effects.mjs",
+      "symbol": "inkOverprint"
+    }
+  ],
+  "acceptance": "Check visible stroke order and foreground/background separation.",
+  "status": "UNVERIFIED",
+  "boundary": "Independently authored technical recipe; full style render, assets and source-free parity not established. Existing media renderer owns output."
+}

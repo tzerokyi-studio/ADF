@@ -1,0 +1,30 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "ui-svelte",
+  "entries": [
+    {
+      "id": "svelte.dom-action",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Attach parameterized Svelte DOM behavior",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/svelte.md#dom-action"
+      },
+      "domain": "ui-svelte"
+    },
+    {
+      "id": "svelte.key-remount",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Reset a Svelte subtree by identity",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/svelte.md#key-remount"
+      },
+      "domain": "ui-svelte"
+    }
+  ]
+}

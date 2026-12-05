@@ -1,0 +1,62 @@
+{
+  "schema": "adf/skill-parity@1",
+  "contract": {
+    "source_sha256": "cfdebd29fe47d45913ed83c1f13c19500ac44ae864b9d6eb3880ee5c91111fb0",
+    "candidate_sha256": "f46dc340067620ac0ed2412d92adb0def2a1f3cc13ca4b0ace01042b49f5494c",
+    "environment_sha256": "d14990bba5b500055affda6f112709439908da626a0f9f0d71d6cc6ebca92357",
+    "grader_sha256": "b8561d07250ccf489508dcc5e613350dbd81b470482201131d586082132595e0",
+    "required_effects": [
+      "abfs.clean-subtree-prefetch-selection"
+    ],
+    "cases": [
+      {
+        "id": "prefetch-selection",
+        "task_sha256": "091973d5f3d2b03d1ab04c3771328c5fc2a086313a0d795dbab7d604bd2fabf0",
+        "trials": 1,
+        "criteria": [
+          {
+            "id": "known-answer",
+            "effect": "abfs.clean-subtree-prefetch-selection",
+            "requirement": "finite outputs equal independently established answers"
+          }
+        ]
+      }
+    ]
+  },
+  "observations": [
+    {
+      "case": "prefetch-selection",
+      "trial": 1,
+      "arm": "source",
+      "contract_sha256": "138a9686dbc1f699a746b64fb31a0fa52f3dcbac7bf7b522ff6ed3f5760d6cde",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/prefetch-selection/source",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-prefetch-selection-source",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION prefetch-selection source"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "prefetch-selection",
+      "trial": 1,
+      "arm": "candidate",
+      "contract_sha256": "138a9686dbc1f699a746b64fb31a0fa52f3dcbac7bf7b522ff6ed3f5760d6cde",
+      "run_id": "https://example.invalid/adf/actions/runs/redacted/1/prefetch-selection/candidate",
+      "artifact": "https://example.invalid/adf/actions/runs/redacted#ABFS_OBSERVATION-prefetch-selection-candidate",
+      "obligations": [
+        {
+          "gate": "known-answer",
+          "verdict": "PASS",
+          "sources": [
+            "https://example.invalid/adf/actions/runs/redacted ABFS_OBSERVATION prefetch-selection candidate"
+          ]
+        }
+      ]
+    }
+  ]
+}

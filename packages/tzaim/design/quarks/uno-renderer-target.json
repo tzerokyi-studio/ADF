@@ -1,0 +1,13 @@
+{
+  "uno": {
+    "framework_examples": [
+      "net10.0-desktop",
+      "net10.0-browserwasm"
+    ],
+    "host_types": [
+      "UnoPlatformHostBuilder",
+      "Uno.Extensions.Hosting"
+    ],
+    "feature_property": "UnoFeatures"
+  }
+}

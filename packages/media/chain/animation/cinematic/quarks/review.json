@@ -1,0 +1,34 @@
+{
+  "recipes": {
+    "flash_scan": {
+      "group": "qa",
+      "source": "skills/still-to-film/scripts/flash_check.py",
+      "parameters": {
+        "sample": [
+          64,
+          64
+        ],
+        "white_mean": 200,
+        "jump": 40,
+        "window": 9,
+        "peak_percentile": 95,
+        "peak": 250,
+        "peak_jump_multiplier": 0.6
+      },
+      "operation": "Decode every frame; flag white or mean rise above local median.",
+      "failure_boundary": "Heuristic, not photosensitivity certification."
+    },
+    "contact_sheet": {
+      "group": "qa",
+      "source": "skills/still-to-film/scripts/contact_sheet.py",
+      "parameters": {
+        "count": 24,
+        "cols": 6,
+        "thumb_width": 320,
+        "explicit_times": true
+      },
+      "operation": "Extract timestamped review frames.",
+      "failure_boundary": "Not playback or listening proof."
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "rust-binary",
+  "entries": [
+    {
+      "id": "rustify.gate",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Combine finite comparison with independently established unported/fallback counts; not release proof.",
+      "entry": {
+        "label": "preserved library candidate",
+        "target": "packages/rustify/README.md#finite-observation-and-gate"
+      },
+      "adapters": [
+        {
+          "language": "rust",
+          "mode": "callable",
+          "path": "packages/rustify/crates/rustify-gate/src/lib.rs",
+          "symbol": "assess"
+        }
+      ],
+      "domain": "rust-binary"
+    },
+    {
+      "id": "rustify.oracle.diff",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Compare trusted finite recorded CLI observations, not source execution or whole-program parity.",
+      "entry": {
+        "label": "preserved library candidate",
+        "target": "packages/rustify/README.md#finite-observation-and-gate"
+      },
+      "adapters": [
+        {
+          "language": "rust",
+          "mode": "callable",
+          "path": "packages/rustify/crates/rustify-oracle/src/lib.rs",
+          "symbol": "diff"
+        }
+      ],
+      "domain": "rust-binary"
+    },
+    {
+      "id": "verify.legacy-literal",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Check removal of a baseline-anchored literal from the committed tree.",
+      "entry": {
+        "label": "contract",
+        "target": "tools/verify/LEGACY_REFS.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "cli",
+          "path": "tools/verify/legacy_refs.py",
+          "symbol": "main",
+          "argv": [
+            "python3",
+            "tools/verify/legacy_refs.py"
+          ]
+        }
+      ],
+      "domain": "rust-binary"
+    },
+    {
+      "id": "verify.rust-obligations",
+      "roles": [
+        "Verify"
+      ],
+      "effect": "Check inherited Rust obligations; local route composes the typed change observer.",
+      "entry": {
+        "label": "contract",
+        "target": "tools/verify/RUST_GATE.md"
+      },
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/verify/rust_gate.py",
+          "symbol": "evaluate"
+        },
+        {
+          "language": "python",
+          "mode": "cli",
+          "path": "tools/verify/rust_gate.py",
+          "symbol": "main",
+          "argv": [
+            "python3",
+            "tools/verify/rust_gate.py"
+          ]
+        }
+      ],
+      "domain": "rust-binary"
+    },
+    {
+      "id": "rustify.artifact-reconstruction",
+      "roles": [
+        "Analyze",
+        "Transform",
+        "Verify"
+      ],
+      "effect": "Recover bounded authorized shipped CLI behavior through REA runtime or selected native ELF observations and compare a reconstructed Rust candidate; scoped packaged application investigation through the same provider.",
+      "entry": {
+        "label": "scoped direct route",
+        "target": "packages/rustify/README.md#authorized-artifact-reconstruction"
+      },
+      "domain": "rust-binary"
+    },
+    {
+      "id": "preset.rust-change-evidence",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Combine actual Git change scope and matching Rust verification evidence.",
+      "entry": {
+        "label": "recipe",
+        "target": "presets/rust-change-evidence.md"
+      },
+      "quarks": [
+        "tools/verify/inherited_obligations.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/verify/rust_gate.py",
+          "symbol": "mission_with_rust",
+          "scope": "Compose actual Rust owner result into same-scope parent; explicit selected owner obligations remain additive"
+        },
+        {
+          "language": "python",
+          "mode": "cli",
+          "path": "tools/verify/rust_gate.py",
+          "symbol": "main",
+          "argv": [
+            "python3",
+            "tools/verify/rust_gate.py"
+          ],
+          "scope": "Existing scoped Rust verification; optional --mission consumes observed change and selected CI lane into parent closure"
+        }
+      ],
+      "domain": "rust-binary"
+    },
+    {
+      "id": "preset.rust-cross-platform",
+      "roles": [
+        "Preset"
+      ],
+      "effect": "Port existing Rust apps across Windows/Linux/macOS, native host seams and target/runtime/package evidence without forking shared behavior.",
+      "entry": {
+        "label": "recipe",
+        "target": "presets/rust-cross-platform.md"
+      },
+      "route": "presets/rust-cross-platform.json",
+      "quarks": [
+        "presets/rust-cross-platform.json"
+      ],
+      "adapters": [
+        {
+          "language": "python",
+          "mode": "callable",
+          "path": "tools/analyze/structural_path.py",
+          "symbol": "routes",
+          "scope": "Select classified missing effect candidates only; remaining semantic, provider and authority obligations stay at their owners"
+        }
+      ],
+      "domain": "rust-binary"
+    },
+    {
+      "id": "rustify.native-elf-symbols",
+      "roles": [
+        "Explore"
+      ],
+      "effect": "Observe ELF64 x86-64 ordinary function symbols and file-backed body bytes; no stripped discovery or execution.",
+      "entry": {
+        "label": "existing library candidate",
+        "target": "packages/rustify/README.md#direct-native-elf-symbol-observation-candidate"
+      },
+      "adapters": [
+        {
+          "language": "rust",
+          "mode": "callable",
+          "path": "packages/rustify/crates/rustify-engine/src/native_elf.rs",
+          "symbol": "inspect",
+          "scope": "Bounded caller-owned ELF64 little-endian x86-64 bytes and ordinary symbol table only"
+        }
+      ],
+      "domain": "rust-binary"
+    },
+    {
+      "id": "rustify.native-body-correspondence",
+      "roles": [
+        "Analyze"
+      ],
+      "effect": "Compare native function body correspondence from complete observed bytes and ordered ranges; retain duplicate ambiguity, no acquisition or equivalence.",
+      "entry": {
+        "label": "existing library candidate",
+        "target": "packages/rustify/README.md#source-free-native-body-correspondence-candidate"
+      },
+      "adapters": [
+        {
+          "language": "rust",
+          "mode": "callable",
+          "path": "packages/rustify/crates/rustify-engine/src/native_correspondence.rs",
+          "symbol": "match_bodies",
+          "scope": "Finite independently observed unmatched per-side bodies with caller-bound provenance"
+        }
+      ],
+      "domain": "rust-binary"
+    }
+  ]
+}

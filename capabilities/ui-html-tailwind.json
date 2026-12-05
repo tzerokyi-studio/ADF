@@ -1,0 +1,108 @@
+{
+  "schema": "adf/capability-domain@1",
+  "domain": "ui-html-tailwind",
+  "entries": [
+    {
+      "id": "html-tailwind.layer-order",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve CSS stacking and fixed-layer scope",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/html-tailwind.md#layer-order"
+      },
+      "domain": "ui-html-tailwind"
+    },
+    {
+      "id": "html-tailwind.text-flow",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve resilient web text wrapping",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/html-tailwind.md#text-flow"
+      },
+      "domain": "ui-html-tailwind",
+      "quarks": [
+        "packages/tzaim/design/quarks/tailwind-layout-examples.json"
+      ]
+    },
+    {
+      "id": "html-tailwind.focus-style",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind CSS interaction focus/disabled feedback",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/html-tailwind.md#focus-style"
+      },
+      "domain": "ui-html-tailwind"
+    },
+    {
+      "id": "html-tailwind.hit-geometry",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve CSS control target geometry",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/html-tailwind.md#hit-geometry"
+      },
+      "domain": "ui-html-tailwind"
+    },
+    {
+      "id": "html-tailwind.surface-style",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Apply role-scoped CSS surface",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/html-tailwind.md#surface-style"
+      },
+      "domain": "ui-html-tailwind"
+    },
+    {
+      "id": "html-tailwind.utility-build",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Resolve Tailwind compiler source coverage",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/html-tailwind.md#utility-build"
+      },
+      "domain": "ui-html-tailwind",
+      "quarks": [
+        "packages/tzaim/design/quarks/tailwind-compiler-versions.json"
+      ]
+    },
+    {
+      "id": "html-tailwind.gradient-style",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind intended CSS gradient",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/html-tailwind.md#gradient-style"
+      },
+      "domain": "ui-html-tailwind"
+    },
+    {
+      "id": "html-tailwind.dependent-style",
+      "roles": [
+        "Transform"
+      ],
+      "effect": "Bind CSS dependent interaction style",
+      "entry": {
+        "label": "atom candidate",
+        "target": "packages/tzaim/design/domains/html-tailwind.md#dependent-style"
+      },
+      "domain": "ui-html-tailwind"
+    }
+  ]
+}
